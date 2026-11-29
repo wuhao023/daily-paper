@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-28T15:47:23+00:00",
-  "day": "2026-11-28",
+  "updated": "2026-11-29T15:48:32+00:00",
+  "day": "2026-11-29",
   "days_back": 45,
-  "total": 307,
+  "total": 299,
   "labs": [
     {
       "name": "UC Berkeley",
@@ -966,62 +966,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2610.20606",
-              "title": "Modeling and Understanding Neural Weights of Humanoid Policies with Diffusion",
-              "authors": [
-                "Huixuan Cheng",
-                "Bike Zhang",
-                "Shankar Sastry",
-                "Koushil Sreenath"
-              ],
-              "abstract": "Recent advances in robot learning have driven rapid progress in humanoid control, enabling increasingly agile behaviors in the real world. However, humanoid control networks are typically obtained through conventional training procedures, while comparatively little attention has been given to directly modeling the distribution of their learned weights and generating functional networks in weight space. In this work, we investigate whether high-performing humanoid control networks can be generatively modeled directly through their weights. We adopt a latent diffusion framework that couples a linear autoencoder with a Diffusion Transformer. The autoencoder compresses actor network parameters into a compact latent space, and the Diffusion Transformer models the distribution of these latents. Trained on networks collected from reinforcement learning for the Unitree G1 robot, our approach generates deployable networks that perform various motions in the real world, including walking, dancing, and spin kick. Beyond generation, we further study the learned weight space to better understand the structure captured by these humanoid control networks. We identify a structural principle in the first-layer weights that consistently reflects the robot's kinematic prior. Notably, this kinematic prior emerges under both Reinforcement Learning (RL) and Imitation Learning (IL) training, suggesting that it is not specific to a particular optimization process but may instead reflect common knowledge associated with humanoid embodiment. Together, these results demonstrate the feasibility of generative modeling in humanoid network weight space, while providing initial insights into the information encoded by their learned weights. Additional results are available on our project website: https://humanoid-weight-diffusion.github.io/",
-              "categories": [
-                "cs.RO",
-                "cs.AI",
-                "cs.LG"
-              ],
-              "published": "2026-10-14T17:59:52Z",
-              "url": "https://arxiv.org/abs/2610.20606",
-              "pdf_url": "https://arxiv.org/pdf/2610.20606v1",
-              "comment": "Project page: https://humanoid-weight-diffusion.github.io/",
-              "figure_url": "https://arxiv.org/html/2610.20606v1/figure/motion3x4.png",
-              "figure_caption": "Fig. 1 : Real-world deployment of networks with generated weights. Top: A walking motion. Middle: A dancing motion. Bottom: A spin kick motion. For each motion, the corresponding network weights are denoised by a motion-specific diffusion model and subsequently deployed zero shot in the real world.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://humanoid-weight-diffusion.github.io/"
-              }
-            },
-            {
-              "id": "2610.20429",
-              "title": "When Do Discrete Actions Make Good Continuous Controllers?",
-              "authors": [
-                "Zeji Yi",
-                "Soham Dasgupta",
-                "Xinyang Zhang",
-                "Koushil Sreenath",
-                "Guannan Qu",
-                "Xi Chen",
-                "Max Simchowitz",
-                "Guanya Shi"
-              ],
-              "abstract": "Though modern AI models like LLMs predict discrete tokens, today's robotic foundation models represent actions as continuous vectors. In this paper, we challenge this common consensus by asking if continuous action parametrizations are superior to their discrete counterparts. We conduct an extensive comparison of single-step regression and multi-step flow variants of both continuous and discrete policies in both from-scratch single-task and multi-task VLA training, in both simulation and on real hardware. In all regimes, we find that discrete action prediction, even the most naive, uniform-bin quantization, can match or even outperform continuous-action policies in task success rate. Moreover, we find that the challenge to discrete action policies is not action precision, but rather factorization error introduced by product-distribution predictions across time and action dimensions. We show that, when paired with the correct interventions (iterative computation through discrete flows, or distribution sharpening through classifier-free guidance), discrete flow policies can turn this weakness into a strength, enabling more responsive action changes during a predicted action chunk. Lastly, we show that attempts to explicitly inject geometric information into discrete policies, e.g. through corruption processes that emulate continuous flow matching, do not yield consistent improvements. Taken together, our findings question existing assumptions that robotic action prediction requires distinct design decisions compared to other AI domains, and motivate the possibility of discrete action prediction as a compelling alternative to today's continuous action parametrizations. Project page: https://iscoyizj.github.io/discrete-action-website/",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-14T16:20:58Z",
-              "url": "https://arxiv.org/abs/2610.20429",
-              "pdf_url": "https://arxiv.org/pdf/2610.20429v2",
-              "comment": "53 pages (12 main text), 19 figures, 12 tables. Project page: https://iscoyizj.github.io/discrete-action-website/",
-              "figure_url": "https://arxiv.org/html/2610.20429v2/state_responsiveness.png",
-              "figure_caption": "Figure 3 : State responsiveness on held-out RoboCasa demonstrations: each head’s median change in its mean predicted chunk, divided by the expert’s median chunk change, for frame pairs four steps apart (1.00 matches the expert). Other lags are in Tab. 10 .",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://iscoyizj.github.io/discrete-action-website/"
-              }
             }
           ]
         },
@@ -1187,39 +1131,11 @@
               "links": {
                 "project": "https://agima.net/"
               }
-            },
-            {
-              "id": "2610.21179",
-              "title": "Judging the Judges: Confidence and Disagreement in Rubrics as Rewards",
-              "authors": [
-                "Michael Tian-Yue Liu",
-                "Anne Harrington",
-                "Trevor Darrell",
-                "Yutong Bai"
-              ],
-              "abstract": "Rubrics as Rewards (RaR) extends reinforcement learning to non-verifiable domains by using an LLM judge to score responses against a structured rubric. Prior work has focused on improving the rubric or strengthening the single judge, with comparatively little attention to how different single or multiple judges might be used during RaR training. We first show that judge identity alone produces a substantial spread in scores when training Qwen3-4B-Base on RaR-Medicine and RaR-Science across five frontier and open-weight judges. Building on this, we propose RaRE (Rubrics as Rewards with Ensembles), a novel judge ensemble strategy for RaR with two mechanisms: a soft-Likert reward that uses judge logprobs to weight more confident judges more heavily, and a drop-on-disagreement mask that excludes high-disagreement rollouts from the GRPO update. We find that this design is critical: while a naive average of judge scores fails to outperform the best single judge, RaRE outperforms every single-judge RaR variant on both HealthBench and GPQA Diamond, with per-theme analysis showing that it inherits the complementary strengths of its constituent judges. Our findings establish judge ensembling as a compelling axis for improving RaR.",
-              "categories": [
-                "cs.LG",
-                "cs.AI",
-                "cs.CL"
-              ],
-              "published": "2026-10-15T03:35:00Z",
-              "url": "https://arxiv.org/abs/2610.21179",
-              "pdf_url": "https://arxiv.org/pdf/2610.21179v1",
-              "comment": "Project page: https://anneharrington.github.io/judging-the-judges/ Code: https://github.com/michael-tyl/RaRE",
-              "figure_url": "https://arxiv.org/html/2610.21179v1/teaser_pptx.png",
-              "figure_caption": "Figure 1: Overview of RaRE (Rubrics as Rewards with Ensembles), instantiated with two judges. (1) Inputs: the user prompt, rubric, and a model rollout sampled from the policy (Qwen3-4B-Base) are passed to the judges. (2) Two-judge ensemble: we use an ensemble of two diverse LLM judges (selected from",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://anneharrington.github.io/judging-the-judges/",
-                "code": "https://github.com/michael-tyl/RaRE"
-              }
             }
           ]
         }
       ],
-      "total": 39
+      "total": 36
     },
     {
       "name": "Stanford",
@@ -2724,74 +2640,11 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2610.21266",
-              "title": "TRACER: A Multimodal Harness for Patient Care in Hospitals",
-              "authors": [
-                "Zane Durante",
-                "Paul Tang",
-                "Keshigeyan Chandrasegaran",
-                "Amit Kaushal",
-                "Shrinidhi Kowshika Lakshmikanth",
-                "Feolu Kolawole",
-                "Yu Jun Zheng",
-                "Yifan Geng",
-                "Shobhit Agarwal",
-                "Kevin Schulman",
-                "Juan Carlos Niebles",
-                "Ehsan Adeli",
-                "Arnold Milstein",
-                "Li Fei-Fei"
-              ],
-              "abstract": "Continuous video and clinical records provide complementary information for understanding how patient behavior evolves over a hospital stay. A central challenge is how to represent behavior across the entire stay while preserving access to fine-grained visual and clinical evidence. We introduce TRACER, a training-free multimodal harness that constructs minute-level action records from video and combines them with clinical records into hourly reports. The harness equips an LLM agent with tools to query this hierarchy, inspect relevant video, and retrieve clinical records. To evaluate TRACER, we construct two benchmarks. The first contains 397 annotated one-minute clips spanning 15 atomic actions; the second poses 144 clinician-informed multiple-choice questions, grounded in 264 hours of video and clinical records from two ICU patients. TRACER achieves up to 84.8% accuracy for action detection and 61.0% QA accuracy versus 49.3% for the strongest baseline using the same backbone. Across 280 patients spanning approximately 60,000 camera-hours, TRACER identifies significantly less purposeful activity in patients with a positive delirium assessment during their stay than in those without (p < 0.0001). Our results show that combining continuous video with clinical records can support understanding of patient behavior over time and across patient cohorts without training on protected health data.",
-              "categories": [
-                "cs.CV",
-                "cs.AI"
-              ],
-              "published": "2026-10-15T05:00:47Z",
-              "url": "https://arxiv.org/abs/2610.21266",
-              "pdf_url": "https://arxiv.org/pdf/2610.21266v1",
-              "comment": "37 pages, 4 figures. Code: https://github.com/zanedurante/tracer-harness",
-              "figure_url": "https://arxiv.org/html/2610.21266v1/figure_harness.png",
-              "figure_caption": "Figure 1: Overview of TRACER. TRACER equips an agent model with hierarchical behavioral representations and tools for understanding multi-day ICU patient trajectories. Vision–language models analyze one-minute bedside video segments to detect atomic actions defined by a clinically informed taxonomy ",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "code": "https://github.com/zanedurante/tracer-harness"
-              }
-            },
-            {
-              "id": "2610.20533",
-              "title": "Generative Representation Learning for Scalable Latent Tokenization",
-              "authors": [
-                "Alan Baade",
-                "Kyle Sargent",
-                "Vincent Sitzmann",
-                "Eric Ryan Chan",
-                "Justin Johnson",
-                "Li Fei-Fei",
-                "Gordon Wetzstein"
-              ],
-              "abstract": "We introduce an approach for self-supervised representation learning designed to be used as a tokenizer for generative modeling. Our objective supervises a representation loss by factorizing the pointwise mutual information of the data, which we estimate by taking information differences between conditional predictions from a learned generative model. We justify our algorithm theoretically and empirically, demonstrating that our generative approach to representation learning avoids dimensional collapse and feature suppression in cases where commonly used methods like DINO and LeJEPA fail. Moreover, we show our representation learning technique is scalable; expending more compute leads to predictably better latent tokenization. For the first time, we perform a careful analysis of the combined flop efficiency of tokenizer and generative model and demonstrate that our approach is a compute-optimal improvement over direct diffusion for pixel-space generation, obtaining an FID-50K of 2.18 with JiT-L. Applied to ImageNet and the text-to-image dataset GPIC, we show tokenizer encoder scaling laws for diffusability, where extrapolating our approach achieves representations in 7x fewer FLOPs than DINOv2 on ImageNet and 8x fewer FLOPs than WebSSL on GPIC.",
-              "categories": [
-                "cs.LG",
-                "cs.CV"
-              ],
-              "published": "2026-10-14T17:29:09Z",
-              "url": "https://arxiv.org/abs/2610.20533",
-              "pdf_url": "https://arxiv.org/pdf/2610.20533v1",
-              "comment": "22 pages, 8 figures",
-              "figure_url": "https://arxiv.org/html/2610.20533v1/figures/ImageNet_Uncurated.png",
-              "figure_caption": "Figure 6: Uncurated class-conditional Imagenet Generations, from our compute optimal JiT-L.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         }
       ],
-      "total": 45
+      "total": 43
     },
     {
       "name": "Carnegie Mellon University",
@@ -3552,35 +3405,6 @@
               "links": {
                 "project": "https://stopwatch-nav.github.io"
               }
-            },
-            {
-              "id": "2610.20429",
-              "title": "When Do Discrete Actions Make Good Continuous Controllers?",
-              "authors": [
-                "Zeji Yi",
-                "Soham Dasgupta",
-                "Xinyang Zhang",
-                "Koushil Sreenath",
-                "Guannan Qu",
-                "Xi Chen",
-                "Max Simchowitz",
-                "Guanya Shi"
-              ],
-              "abstract": "Though modern AI models like LLMs predict discrete tokens, today's robotic foundation models represent actions as continuous vectors. In this paper, we challenge this common consensus by asking if continuous action parametrizations are superior to their discrete counterparts. We conduct an extensive comparison of single-step regression and multi-step flow variants of both continuous and discrete policies in both from-scratch single-task and multi-task VLA training, in both simulation and on real hardware. In all regimes, we find that discrete action prediction, even the most naive, uniform-bin quantization, can match or even outperform continuous-action policies in task success rate. Moreover, we find that the challenge to discrete action policies is not action precision, but rather factorization error introduced by product-distribution predictions across time and action dimensions. We show that, when paired with the correct interventions (iterative computation through discrete flows, or distribution sharpening through classifier-free guidance), discrete flow policies can turn this weakness into a strength, enabling more responsive action changes during a predicted action chunk. Lastly, we show that attempts to explicitly inject geometric information into discrete policies, e.g. through corruption processes that emulate continuous flow matching, do not yield consistent improvements. Taken together, our findings question existing assumptions that robotic action prediction requires distinct design decisions compared to other AI domains, and motivate the possibility of discrete action prediction as a compelling alternative to today's continuous action parametrizations. Project page: https://iscoyizj.github.io/discrete-action-website/",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-14T16:20:58Z",
-              "url": "https://arxiv.org/abs/2610.20429",
-              "pdf_url": "https://arxiv.org/pdf/2610.20429v2",
-              "comment": "53 pages (12 main text), 19 figures, 12 tables. Project page: https://iscoyizj.github.io/discrete-action-website/",
-              "figure_url": "https://arxiv.org/html/2610.20429v2/state_responsiveness.png",
-              "figure_caption": "Figure 3 : State responsiveness on held-out RoboCasa demonstrations: each head’s median change in its mean predicted chunk, divided by the expert’s median chunk change, for frame pairs four steps apart (1.00 matches the expert). Other lags are in Tab. 10 .",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://iscoyizj.github.io/discrete-action-website/"
-              }
             }
           ]
         },
@@ -3614,7 +3438,7 @@
           ]
         }
       ],
-      "total": 27
+      "total": 26
     },
     {
       "name": "MIT",
@@ -7728,59 +7552,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2610.21735",
-              "title": "Uni-PNP: Unified Prehensile and Non-prehensile Policy Learning for Generalizable Object Pose Reaching",
-              "authors": [
-                "Wenxuan Zhu",
-                "Yuze Wang",
-                "Jiangran Lyu",
-                "Jiayi Chen",
-                "Yixin Zheng",
-                "Mi Yan",
-                "Li Yi",
-                "Zhizheng Zhang",
-                "He Wang"
-              ],
-              "abstract": "Object manipulation often requires combining non-prehensile actions with grasping. However, existing approaches typically develop these capabilities separately and integrate them by sequencing distinct primitives through prescribed intermediate objectives, limiting the coordination of contact motions and grasping. Their integration also remains sensitive to object and gripper geometry and depends on particular environmental supports, complicating real-world deployment. We present Uni-PNP, a unified policy that jointly learns prehensile and non-prehensile manipulation for object pose reaching across diverse objects and grippers. To achieve this, we first pretrain a geometry encoder to predict contact-induced object motion using a contact-dynamics dataset constructed from simulated interactions between diverse objects and grippers. We then train the policy in a two-stage reinforcement learning curriculum from graspable objects to ungraspable peers, encouraging the discovery of non-prehensile interactions and their integration with grasping. Experiments show 76.39% success on hundreds of seen objects with grippers, and 57.91% on unseen peers, outperforming the strongest pose-reaching baseline by 20.52 and 17.79 percentage points, respectively. We also analyze emergent behaviors, including nonprehensile and prehensile repositioning, grasp acquisition that requires grasping after tipping, and table-assisted reorientation while grasping, and transfer to the real-world scenario. Project page available at lgswdn.github.io/Uni-PNP.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-15T11:53:10Z",
-              "url": "https://arxiv.org/abs/2610.21735",
-              "pdf_url": "https://arxiv.org/pdf/2610.21735v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2610.21735v1/framew.png",
-              "figure_caption": "Fig. 2: Overview of Uni-PNP. We pretrain a geometry encoder to predict contact-induced object motion from object–gripper geometry and gripper actions. The pretrained encoder is then frozen during actor–critic policy learning with a two-stage curriculum.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
-            },
-            {
-              "id": "2610.21349",
-              "title": "CQDC-Warp: GPU-Accelerated Differentiable Quasi-Dynamic Simulation for Contact-Rich Manipulation",
-              "authors": [
-                "Yanchen Ding",
-                "Jiayi Chen",
-                "Jianfeng Xu",
-                "Wei Zhao",
-                "Li Yi",
-                "He Wang"
-              ],
-              "abstract": "Efficient synthesis of contact-rich manipulation trajectories is essential for downstream robot learning. Gradient-based planning offers a promising approach, but jointly optimizing motion and contact decisions remains challenging. Meanwhile, many existing planners run on CPUs with limited throughput. We present CQDC-Warp, a GPU-accelerated differentiable quasi-dynamic simulator for batched model predictive control (MPC). We use it to study contact-guided trajectory optimization, in which intended robot--object contacts are specified before planning and encouraged through soft costs, while the simulated dynamics determine contact geometry and frictional response without a prescribed contact-mode schedule. Across $17{,}408$ trials on the $17$-object Allegro in-hand rotation benchmark, our framework achieves $79.8%$ success, compared with $73.7%$ for CFree and $65.2%$ for IMPACT, and reduces mean trajectory-generation time by factors of $27.0$ and $50.2$, respectively. On a single NVIDIA RTX 4090 with $2{,}048$ parallel worlds, forward and backward throughput reach $2.06\\times10^5$ and $2.25\\times10^5$ world-steps per second, respectively. Further experiments cover manipulation with LEAP and Shadow hands, environmental contact exploitation, bimanual manipulation, whole-body control, and real-world trajectory replay on a Sharpa hand.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-15T06:30:20Z",
-              "url": "https://arxiv.org/abs/2610.21349",
-              "pdf_url": "https://arxiv.org/pdf/2610.21349v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2610.21349v1/teaser.png",
-              "figure_caption": "Fig. 1 : CQDC-Warp. A differentiable contact simulator for GPU-parallel trajectory generation on versatile robotic tasks.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -8290,39 +8061,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2610.21095",
-              "title": "Can World and Action Modeling Benefit Each Other under Unified Causal Training?",
-              "authors": [
-                "Yue Su",
-                "Bokai Lin",
-                "Xinkai Wang",
-                "Chubin Zhang",
-                "Xiangnan Wu",
-                "Kuan Zhang",
-                "Weiyang Jin",
-                "Jiwen Yu",
-                "Yiming Li",
-                "Cewu Lu",
-                "Lixin Yang",
-                "Xihui Liu"
-              ],
-              "abstract": "World and action modeling are closely related, yet their reciprocal benefits under unified causal training remain unclear. We introduce OneWM, a simple framework for unified causal training that treats actions as both conditions for world prediction and targets for policy learning within a shared video-action architecture. Using this framework, we investigate whether learning forward dynamics conditioned on specified actions improves action learning, and whether learning to generate actions in turn improves action-conditioned world modeling. We use LIBERO, LIBERO-Plus, and RoboCasa365 as embodied testbeds to evaluate both policy learning and world modeling, complemented by real-world policy experiments. Learning the visual consequences of specified actions improves policy performance and generalization across changing scenes. In turn, action learning improves multi-view world-prediction fidelity under the same architecture. Together, these results answer both questions positively, supporting reciprocal benefits between world modeling and action generation under unified causal training.",
-              "categories": [
-                "cs.CV"
-              ],
-              "published": "2026-10-15T01:53:07Z",
-              "url": "https://arxiv.org/abs/2610.21095",
-              "pdf_url": "https://arxiv.org/pdf/2610.21095v1",
-              "comment": "Project page: https://selen-suyue.github.io/OneWMNet",
-              "figure_url": "https://arxiv.org/html/2610.21095v1/onewm-method-pipeline.png",
-              "figure_caption": "Figure 1 : \\CaptionLead Overview of OneWM. A VAE encodes frames into latents; the observed prefix remains clean, and the video expert denoises future latents. Action chunks are embedded for the action expert. Causal joint attention couples the two experts, each receiving instruction ℓ \\ell through i",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://selen-suyue.github.io/OneWMNet"
-              }
             }
           ]
         },
@@ -8455,7 +8193,7 @@
           ]
         }
       ],
-      "total": 55
+      "total": 52
     },
     {
       "name": "工业界研究团队",
@@ -10607,40 +10345,11 @@
               "links": {
                 "project": "https://stopwatch-nav.github.io"
               }
-            },
-            {
-              "id": "2610.20429",
-              "title": "When Do Discrete Actions Make Good Continuous Controllers?",
-              "authors": [
-                "Zeji Yi",
-                "Soham Dasgupta",
-                "Xinyang Zhang",
-                "Koushil Sreenath",
-                "Guannan Qu",
-                "Xi Chen",
-                "Max Simchowitz",
-                "Guanya Shi"
-              ],
-              "abstract": "Though modern AI models like LLMs predict discrete tokens, today's robotic foundation models represent actions as continuous vectors. In this paper, we challenge this common consensus by asking if continuous action parametrizations are superior to their discrete counterparts. We conduct an extensive comparison of single-step regression and multi-step flow variants of both continuous and discrete policies in both from-scratch single-task and multi-task VLA training, in both simulation and on real hardware. In all regimes, we find that discrete action prediction, even the most naive, uniform-bin quantization, can match or even outperform continuous-action policies in task success rate. Moreover, we find that the challenge to discrete action policies is not action precision, but rather factorization error introduced by product-distribution predictions across time and action dimensions. We show that, when paired with the correct interventions (iterative computation through discrete flows, or distribution sharpening through classifier-free guidance), discrete flow policies can turn this weakness into a strength, enabling more responsive action changes during a predicted action chunk. Lastly, we show that attempts to explicitly inject geometric information into discrete policies, e.g. through corruption processes that emulate continuous flow matching, do not yield consistent improvements. Taken together, our findings question existing assumptions that robotic action prediction requires distinct design decisions compared to other AI domains, and motivate the possibility of discrete action prediction as a compelling alternative to today's continuous action parametrizations. Project page: https://iscoyizj.github.io/discrete-action-website/",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-14T16:20:58Z",
-              "url": "https://arxiv.org/abs/2610.20429",
-              "pdf_url": "https://arxiv.org/pdf/2610.20429v2",
-              "comment": "53 pages (12 main text), 19 figures, 12 tables. Project page: https://iscoyizj.github.io/discrete-action-website/",
-              "figure_url": "https://arxiv.org/html/2610.20429v2/state_responsiveness.png",
-              "figure_caption": "Figure 3 : State responsiveness on held-out RoboCasa demonstrations: each head’s median change in its mean predicted chunk, divided by the expert’s median chunk change, for frame pairs four steps apart (1.00 matches the expert). Other lags are in Tab. 10 .",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://iscoyizj.github.io/discrete-action-website/"
-              }
             }
           ]
         }
       ],
-      "total": 19
+      "total": 18
     },
     {
       "name": "RGMT 合作作者",
