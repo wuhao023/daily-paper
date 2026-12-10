@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-09T21:34:23+00:00",
-  "day": "2026-12-09",
+  "updated": "2026-12-10T23:21:24+00:00",
+  "day": "2026-12-10",
   "days_back": 45,
-  "total": 345,
+  "total": 350,
   "labs": [
     {
       "name": "UC Berkeley",
@@ -12,6 +12,30 @@
         {
           "name": "Sergey Levine",
           "papers": [
+            {
+              "id": "2612.13865",
+              "title": "HARP: Hindsight Reflection Autonomously Improves Robot Policies",
+              "authors": [
+                "Catherine Glossop",
+                "Celine Tan",
+                "Surya Krishnapillai",
+                "Kyle Stachowicz",
+                "Sergey Levine"
+              ],
+              "abstract": "Real-world robot policies must operate in unseen settings and perform tasks beyond the support of their training data. While scaling up pretraining has enabled broadly capable robot policies, learning autonomously from experience allows policies to continually improve as they encounter new scenarios. A central challenge to achieving this is incorporating prior knowledge into the learning process, allowing robots to interpret their mistakes and determine how to improve their behavior with the benefit of hindsight. To address this, we introduce HARP, a general framework for autonomous improvement of language-conditioned robot policies through hindsight reflection. HARP uses the prior knowledge and semantic reasoning capabilities of a vision-language model to reflect on robot experience, determining which decisions led to successful outcomes, caused failures, or introduced risks even when no failure occurred. This feedback is converted into subtask-level corrections, aligned with an overall task strategy. These corrections supervise ongoing updates to a high-level policy, improving its ability to guide the language-conditioned low-level policy through subsequent interactions. To incorporate prior-knowledge guidance at inference time, we apply best-of-N using a VLM-based foresight critic, which we term FLUTE, that judges the policy's outputs and selects the most promising candidate. We instantiate HARP and FLUTE for autonomous driving. Combined, they yield an 8.5% improvement over the base policy in driving performance on a challenging subset of the Bench2Drive benchmark and a 17.5% improvement on a subset of the Fail2Drive benchmark. For code, checkpoints, and more examples, please visit our website: harp-flute.github.io",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-08T19:03:52Z",
+              "url": "https://arxiv.org/abs/2612.13865",
+              "pdf_url": "https://arxiv.org/pdf/2612.13865v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.13865v1/method.png",
+              "figure_caption": "Figure 2 : HARP uses hindsight reflection to autonomously improve policies. FLUTE selects suitable actions at test-time. We deploy the policy to be improved, collecting experience. Then, we generate correction labels for risky or bad behaviors. The high-level policy is updated on these corrected sam",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2611.39249",
               "title": "Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction",
@@ -1214,7 +1238,7 @@
               ],
               "published": "2026-10-27T02:51:20Z",
               "url": "https://arxiv.org/abs/2610.36539",
-              "pdf_url": "https://arxiv.org/pdf/2610.36539v1",
+              "pdf_url": "https://arxiv.org/pdf/2610.36539v2",
               "comment": "Project webpage: https://card-retargeting.github.io/",
               "figure_url": "https://arxiv.org/html/2610.36539v1/fig_source_data.png",
               "figure_caption": "Figure 2 : CARD overview. Video, glove, and motion capture are converted into a unified hand–contact representation, a MANO mesh with one contact force target per semantic link ( Sec. 3.1 ). Geometric initialization maps human joint angles to the robot skeleton, followed by contact-anchored retarget",
@@ -1229,6 +1253,30 @@
         {
           "name": "Koushil Sreenath",
           "papers": [
+            {
+              "id": "2612.14156",
+              "title": "geomech: Symbolic Dynamics and Control on Configuration Manifolds",
+              "authors": [
+                "Prasanth Kotaru",
+                "Avinash Siravuru",
+                "Ayush Agrawal",
+                "Koushil Sreenath"
+              ],
+              "abstract": "Geometric controllers for pendulums, spacecraft and aerial vehicles use models on the two-sphere and the rotation group, whose derivation by hand is lengthy and prone to errors. However, existing symbolic tools either describe the configuration in local coordinates or stop at the equations of motion. We present geomech, an open-source Python library that turns a Lagrangian and its virtual work into equations of motion, simulation code and a linear controller. The configuration space is any product of $\\mathbb{R}$, $\\mathbb{R}^3$, the circle $S^1$, $S^2$ and $SO(3)$. We apply the Lagrange-d'Alembert principle symbolically, with the variations taken on the manifold, and obtain one coordinate-free equation per configuration variable. On $S^2$, we vary the angular velocity with its full variation, including the part normal to the sphere that the equations need when the Lagrangian is written in the angular velocity. The derivation extends to a symbolic number of bodies, such as chains of $n$ links and teams of $n$ quadrotors. We compute the variation-based linearization of the derived equations and generate NumPy and CasADi code. We verify the equations with a finite-difference Euler-Lagrange check, the models with an independent model of each system, and both against published equations where they exist. Finally, we present a catalog of the 38 library systems, from the planar pendulum to a floating humanoid, a hand and a six-joint arm; five of its models are also derived with a symbolic number of bodies. We design a linear-quadratic regulator (LQR) from the variation-based linearization of 34 systems, all but the three robots and a walker in flight: 30 linearizations are stabilizable and their closed loops converge on the nonlinear model, three spacecraft are stabilized on their controllable subspace and converge, and a cart with a spherical pendulum has an unstable uncontrollable mode.",
+              "categories": [
+                "cs.SC",
+                "cs.RO"
+              ],
+              "published": "2026-12-09T01:28:40Z",
+              "url": "https://arxiv.org/abs/2612.14156",
+              "pdf_url": "https://arxiv.org/pdf/2612.14156v1",
+              "comment": "",
+              "figure_url": "thumbs/2612.14156.jpg",
+              "figure_caption": "论文首页预览",
+              "figure_source": "pdf",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.03087",
               "title": "Safety-Conditioned Motion Tracking for Humanoid Robots",
@@ -1757,7 +1805,7 @@
           ]
         }
       ],
-      "total": 48
+      "total": 50
     },
     {
       "name": "Stanford",
@@ -3563,6 +3611,33 @@
           "name": "Katerina Fragkiadaki",
           "papers": [
             {
+              "id": "2612.15479",
+              "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
+              "authors": [
+                "Pang-Chi Lo",
+                "Kashu Yamazaki",
+                "Yash Jangir",
+                "Brian Yang",
+                "Yidi Zhang",
+                "Katerina Fragkiadaki"
+              ],
+              "abstract": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena$\\infty$ 360, a framework for scalable, simulation-native evaluation of robot policies. Given a single image of a real manipulation environment, RobotArena$\\infty$ 360 constructs a fully 3D interactive digital twin by combining generative Gaussian reconstruction with metric alignment and collision-aware geometry, supporting arbitrary camera viewpoints including wrist cameras and exposing privileged physical state for evaluation. RobotArena$\\infty$ 360 further introduces agentic scoring: rather than using foundation models to evaluate rollout videos directly, we harness a coding agent to translate natural-language tasks into deterministic programs over simulator state. These programs decompose tasks into interpretable physical milestones and measure both binary success and continuous progress without model inference at evaluation time. We instantiate 20 environments from DROID and benchmark six state-of-the-art policies spanning diverse architectures. Our experiments uncover substantial performance differences obscured by binary success alone and show that agent-generated evaluators align more closely with human judgment than VLM-based scoring does. We also pinpoint key sources of simulation-evaluation mismatch, including shadows, controller dynamics, and inference latency. Together, RobotArena$\\infty$ 360 turns existing robot datasets into programmable evaluation platforms even under limited camera views or lack of complete environment or object scans, while substantially reducing human effort and cost.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-09T18:55:23Z",
+              "url": "https://arxiv.org/abs/2612.15479",
+              "pdf_url": "https://arxiv.org/pdf/2612.15479v1",
+              "comment": "Project page: https://robotarena360.github.io/",
+              "figure_url": "https://arxiv.org/html/2612.15479v1/methods.png",
+              "figure_caption": "Figure 2 : RobotArena ∞ \\infty 360 synthesizes both sides of a robot benchmark. (a) World reconstruction. Given a single reference image, we reconstruct task-relevant foreground objects and a full 3D background, metrically align them with the robot workspace, and augment reconstructed surfaces with ",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://robotarena360.github.io/"
+              }
+            },
+            {
               "id": "2612.11710",
               "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
               "authors": [
@@ -4007,7 +4082,7 @@
               ],
               "published": "2026-10-27T02:51:20Z",
               "url": "https://arxiv.org/abs/2610.36539",
-              "pdf_url": "https://arxiv.org/pdf/2610.36539v1",
+              "pdf_url": "https://arxiv.org/pdf/2610.36539v2",
               "comment": "Project webpage: https://card-retargeting.github.io/",
               "figure_url": "https://arxiv.org/html/2610.36539v1/fig_source_data.png",
               "figure_caption": "Figure 2 : CARD overview. Video, glove, and motion capture are converted into a unified hand–contact representation, a MANO mesh with one contact force target per semantic link ( Sec. 3.1 ). Geometric initialization maps human joint angles to the robot skeleton, followed by contact-anchored retarget",
@@ -4015,38 +4090,6 @@
               "video_url": null,
               "links": {
                 "project": "https://card-retargeting.github.io/"
-              }
-            },
-            {
-              "id": "2610.35862",
-              "title": "Learning Force-Reactive Humanoid Loco-Manipulation",
-              "authors": [
-                "Sihang Li",
-                "Xiaofeng Guo",
-                "Jinkun Cao",
-                "Charlie Cheng",
-                "Ruihan Yang",
-                "Chen Feng",
-                "Guanya Shi",
-                "Haozhi Qi"
-              ],
-              "abstract": "Many everyday tasks require controlling contact force as well as motion. On a humanoid, this force must often be coordinated across both hands and the whole body, and cannot be specified by kinematic trajectories alone. Therefore, we present FLORE, a framework for learning force-reactive humanoid loco-manipulation. We collect robot-free demonstrations using two force-sensing UMI-style handheld grippers for hand motion and contact wrenches, and wearable trackers for body motion. A force-reactive diffusion policy takes vision, proprioception, and measured wrenches as input, then predicts actions and per-hand force commands. A hybrid compliance whole-body controller with force tracking executes these commands while maintaining balance: an integral of the force error measured by real force/torque (F/T) sensors lets each hand track force accurately along the commanded direction and remain compliant along the others. In simulation, the controller tracks per-hand force commands of varied magnitude and direction, with little loss in whole-body motion accuracy. Across three contact-rich tasks on the robot, the force-reactive policy succeeds in 80% of rollouts, compared with 26.7% for a position-only policy trained on the same demonstrations and executed by the same controller. For more details, please visit our website: https://louis-leee.github.io/FLoRe/.",
-              "categories": [
-                "cs.RO",
-                "cs.AI",
-                "cs.LG",
-                "eess.SY"
-              ],
-              "published": "2026-10-26T17:59:11Z",
-              "url": "https://arxiv.org/abs/2610.35862",
-              "pdf_url": "https://arxiv.org/pdf/2610.35862v1",
-              "comment": "9 pages, 6 figures",
-              "figure_url": "https://arxiv.org/html/2610.35862v1/main.png",
-              "figure_caption": "Fig. 1: Overview of our FLoRe framework. (B) Two handheld UMI-style grippers with F/T sensors and three additional trackers record images, motion, and contact force without a robot. (C) A force-reactive diffusion policy takes images, state and measured force as input and outputs keypoint motion and ",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://louis-leee.github.io/FLoRe/"
               }
             }
           ]
@@ -4685,6 +4728,32 @@
           "name": "Yann LeCun",
           "papers": [
             {
+              "id": "2612.13857",
+              "title": "EgoExoWM: Agent-Environment Factorization for World Models",
+              "authors": [
+                "Raktim Gautam Goswami",
+                "Prashanth Krishnamurthy",
+                "Mike Rabbat",
+                "Farshad Khorrami",
+                "Yann LeCun"
+              ],
+              "abstract": "World models learn system dynamics from observation, typically by training large networks to predict future states from the current state and actions. Most natural systems, however, split into an agent (ego) and the environment (exo) it acts on, such as a robot arm manipulating objects on a table. The full system may be high-dimensional and noisy, but the agent itself is low-dimensional and well defined, and its motion follows well-known deterministic equations. As such, learning the agent's dynamics from data spends capacity on a solved problem. We, therefore, propose EgoExoWM, a world model in which the agent predicts its own future states with a minimal analytical ego model, and these predictions condition a learned model that captures the agent-environment interaction. We show that this reduces the complexity of the dynamics the overall model must learn, so it needs significantly fewer parameters. In fact, on the OGBench Cube and Scene robotic tasks, EgoExoWM outperforms established baselines by 13 percentage points with roughly a third of their predictor parameters. Beyond saving compute, its ego model lets EgoExoWM adapt to changes in the agent, such as controller gains and frequencies, with minimal performance drop. Project Page: https://raktimgg.github.io/egoexowm-website/",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-08T19:01:37Z",
+              "url": "https://arxiv.org/abs/2612.13857",
+              "pdf_url": "https://arxiv.org/pdf/2612.13857v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.13857v1/method.png",
+              "figure_caption": "Figure 2 : EgoExoWM. The analytical ego model rolls the actions a k → k + 𝒦 a_{k\\to k+\\mathcal{K}} forward from r k r_{k} to intended agent states, which condition the environment interaction model to predict e ^ k + 𝒦 \\hat{e}_{k+\\mathcal{K}} and r ^ k + 𝒦 \\hat{r}_{k+\\mathcal{K}} .",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://raktimgg.github.io/egoexowm-website/"
+              }
+            },
+            {
               "id": "2612.06391",
               "title": "DOLA: Latent Action Representation Learning from Delta Observations",
               "authors": [
@@ -4871,6 +4940,52 @@
         {
           "name": "Jia Deng",
           "papers": [
+            {
+              "id": "2612.14830",
+              "title": "CoMo-WM: Conservation-Structured Hybrid World Models for Free-Floating Coupled Manipulation",
+              "authors": [
+                "Zizhe Wang",
+                "Jia Deng",
+                "Yunjian Zhang",
+                "Mengyi Yan"
+              ],
+              "abstract": "Most learned world models assume a fixed base and frictional surfaces. In free-floating coupled manipulation (orbital servicing, underwater ROVs, and aerial manipulators), arm motion drives non-holonomic base recoil via momentum conservation, while slight bumps can eject floating targets. Unstructured models and soft penalties accumulate horizon drift and degrade on out-of-distribution (OOD) mass ratios, whereas smooth physics networks struggle with contact impulses. We present CoMo-WM, a conservation-structured hybrid world model on $SE(3) \\times \\mathfrak{se}(3)^*$ combining coadjoint Strang splitting, a compact-support Newton's Third Law impulse gate, an SPD Schur-complement manipulator inertia, and Differentiable In-Context Conservation Least-Squares (IC-CLS) for label-free base inertia estimation. Across three MuJoCo/MJX domains and a full-CAD NASA CALIPSO + Kinova Gen3 benchmark with four unseen targets, CoMo-WM beats black-box, soft-penalty, and Deep Lagrangian baselines, tracks unseen mass ratios monotonically ($ρ= 1.00$), and extracts a >1 kHz learned Generalized Jacobian controller (CoMo-GJM) matching a fair CAD oracle on SpaceCapture and doubling OOD NASA capture SR over uncoupled GJM.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-09T11:48:22Z",
+              "url": "https://arxiv.org/abs/2612.14830",
+              "pdf_url": "https://arxiv.org/pdf/2612.14830v1",
+              "comment": "13 pages, 7 figures, 6 tables",
+              "figure_url": "https://arxiv.org/html/2612.14830v1/fig_teaser.png",
+              "figure_caption": "Figure 1: Free-floating capture under 2.5 × 2.5\\times -lighter OOD base coupling. On an unseen 16 ​ kg 16\\,\\text{kg} NASA CALIPSO bus with a Kinova Gen3 arm and Robotiq 2F-85 gripper, BlackBox-MLP+MPPI mispredicts base recoil and ejects the tumbling CubeSat ( 55.9 ​ cm 55.9\\,\\text{cm} at 5.4 ​ s 5.4",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
+            {
+              "id": "2612.14717",
+              "title": "FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation",
+              "authors": [
+                "Zizhe Wang",
+                "Yi Huang",
+                "Jia Deng",
+                "Jianing Li"
+              ],
+              "abstract": "Vision-Language-Action (VLA) models built on 10-30 Hz RGB cameras suffer severe motion blur, sensing-and-inference lag, and low-light signal-to-noise ratio (SNR) collapse during dynamic robotic manipulation. Conversely, synchronous event-frame VLA adapters lack physical reliability gating, causing dark-scene RGB noise contamination and global flicker flooding under illumination shocks. We present FlashVLA, an asynchronous Event-VLA that anchors a pretrained Vision-Language backbone onto a 50 Hz 5-bin event voxel stream via Event-Anchored Residual Fusion. We derive a scene-threshold-free, linear-radiance Wiener reliability estimator that self-calibrates a spatial-global RGB gate $g_{rgb} \\in [0,1]$ without privileged labels or scene-dependent thresholds, eliminate proprioceptive causal confusion in flow-matching action experts, enable 10 Hz-VLM / 50 Hz-Event asynchronous control, and introduce 3-line Action-Chunk Glide common-mode rejection (TG-CMR) against lighting strobes. Across four 500 Hz-subframe manipulation benchmarks, FlashVLA achieves 92.4 +/- 7.3% 3-seed grasp success on high-speed/dark interception (77.8 +/- 7.7% at 0.70 m/s vs. 4.4 +/- 3.8% for PUMA), 93.3% catching (100.0% semantic accuracy) on identical moving objects, 92.0% zero-shot 6.25 Hz strobe catching (100.0% dark-to-flash), and 66.7 +/- 9.9% on 3D gravity-accelerated ramps (6.4x PUMA).",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-09T10:16:18Z",
+              "url": "https://arxiv.org/abs/2612.14717",
+              "pdf_url": "https://arxiv.org/pdf/2612.14717v1",
+              "comment": "13 pages, 6 figures, 11 tables, 2 algorithms",
+              "figure_url": "https://arxiv.org/html/2612.14717v1/fig0_teaser_tracks.png",
+              "figure_caption": "Figure 1: Physical Sensing Comparison Across Our Four-Track Dynamic Manipulation Benchmark. Authentic 500 Hz-subframe MuJoCo renders comparing 25 Hz frame RGB (32 ms shutter exposure + CMOS readout noise, top) against 50 Hz Prophesee EVK4 5-bin event voxels (4 ms/bin, > 120 >120 dB HDR, bottom): (a)",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.06251",
               "title": "GlimpseBC: Learning Saccadic Visual Policies from Global View Demonstrations",
@@ -5071,50 +5186,11 @@
               "links": {
                 "code": "https://github.com/IQuestLab/WorkFactory"
               }
-            },
-            {
-              "id": "2610.35013",
-              "title": "Multiscale Policy Optimization for Long-Horizon LLM Agents",
-              "authors": [
-                "Tao Ren",
-                "Hui Yang",
-                "Jia Deng",
-                "Tingyang Chen",
-                "Qiyao Wang",
-                "Shuo Tang",
-                "Ziyang Zeng",
-                "Yuhua Jiang",
-                "Guanghao Li",
-                "Huatong Song",
-                "Yining Li",
-                "Yifan Luo",
-                "Kunbao Ding",
-                "Feng Chang",
-                "Chuan Hao",
-                "Ran Tao",
-                "Bryan Dai",
-                "Jiafeng Liang",
-                "Jinyang Jiang",
-                "Yijie Peng"
-              ],
-              "abstract": "Long-horizon LLM agents interact with their environments through complete assistant turns while generating each action token by token. We observe that critic values vary primarily across turns, motivating optimization anchored at turns with finer credit allocation among tokens. We propose Multiscale Policy Optimization (MPO), combining Multiscale Advantage Estimation (MAE) and turn-level importance sampling to align credit assignment and policy updates at the turn scale. Extensive experiments across search, tool-use, and automation tasks with 4B and 30B-A3B models demonstrate consistent gains over strong RL baselines.",
-              "categories": [
-                "cs.AI"
-              ],
-              "published": "2026-10-26T08:22:11Z",
-              "url": "https://arxiv.org/abs/2610.35013",
-              "pdf_url": "https://arxiv.org/pdf/2610.35013v3",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2610.35013v2/critic_value_population.png",
-              "figure_caption": "Figure 7: Critic-value structure across turns. (a) Within-turn (horizontal) versus between-turn (vertical) RMS deviations, weighted by token count. Each point is a trajectory; the dashed line marks equality. (b) Median between-turn variance share versus training step, with token weighting (blue) and",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         }
       ],
-      "total": 20
+      "total": 22
     },
     {
       "name": "University of Washington",
@@ -5124,6 +5200,39 @@
         {
           "name": "Dieter Fox",
           "papers": [
+            {
+              "id": "2612.14021",
+              "title": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
+              "authors": [
+                "Xinyu Zhang",
+                "Tobias Jülg",
+                "Naman Shah",
+                "Max Argus",
+                "Jason Lee",
+                "Winson Han",
+                "Sumeet Batra",
+                "Rohun Tripathi",
+                "Jiafei Duan",
+                "Dieter Fox"
+              ],
+              "abstract": "Simulation is fundamental to scaling robot learning, yet images rendered in simulation differ significantly from real images. This visual sim-to-real gap limits the use of simulated data. No standardized sim-to-real rendering technique yet exists for robotics. Existing methods generalize poorly beyond specific scenarios, have weak geometric consistency, and lack flexibility across robotics applications. We present RobotDLSS, a one-step diffusion renderer inspired by DLSS for video games. Given simulated images and a few reference real images of target scenes and objects, RobotDLSS synthesizes photorealistic, pixel-aligned video frames grounded in the references. RobotDLSS outperforms existing image-editing, video-generation, and neural-rendering methods on image quality for static and moving cameras over diverse robots, while running at 14.5 FPS on a single H100. We demonstrate two robotics applications: (i) RobotDLSS generates realistic training data. We train diffusion policy, $π_{0.5}$ and MolmoBot entirely on simulated data. They generalize to real-robot manipulation tasks and improve significantly over ray-tracing with texture-swap augmentation. (ii) RobotDLSS enables accurate evaluation of real robot policies in simulation, outperforming hand-tuned visual matching in SIMPLER. Code and models: https://allenai.github.io/RobotDLSS",
+              "categories": [
+                "cs.RO",
+                "cs.AI",
+                "cs.CV"
+              ],
+              "published": "2026-12-08T21:56:12Z",
+              "url": "https://arxiv.org/abs/2612.14021",
+              "pdf_url": "https://arxiv.org/pdf/2612.14021v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.14021v1/method.png",
+              "figure_caption": "Figure 2 : RobotDLSS framework. Input frames from any number of cameras and reference images are encoded into tokens; G-buffers, instance masks and camera parameters are optional inputs (dotted boxes). Each of the N N backbone blocks attends within each view, across views, and to the references, wit",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://allenai.github.io/RobotDLSS"
+              }
+            },
             {
               "id": "2612.12064",
               "title": "RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies",
@@ -5533,7 +5642,7 @@
           "papers": []
         }
       ],
-      "total": 9
+      "total": 10
     },
     {
       "name": "Georgia Tech / UT Austin",
@@ -6308,37 +6417,11 @@
               "links": {
                 "project": "https://lingyunxiao18.github.io/ParallACT/"
               }
-            },
-            {
-              "id": "2610.34799",
-              "title": "Centralized Critics for N-Agent Ad Hoc Teamwork",
-              "authors": [
-                "Andrew McAlinden",
-                "Caroline Wang",
-                "Steven Shi",
-                "Arrasy Rahman",
-                "Elad Liebman",
-                "Peter Stone"
-              ],
-              "abstract": "Centralized training with decentralized execution (CTDE) has become the dominant paradigm in multi-agent reinforcement learning (MARL), motivating extensive study of what privileged information should be made available to the critic during training. While prior work has examined the role of global state in fully cooperative settings, the design of centralized critics for N-agent ad hoc teamwork - in which dynamically varying set of learning agents must coordinate with an arbitrary set of uncontrolled teammates drawn from an unknown distribution - remains poorly understood. We study this question by comparing two natural classes of advantage estimators: controlled history estimators, which condition only on the observation and action histories of the learner's own agents, and joint history estimators, which additionally condition on the histories of the uncontrolled teammates. We prove that both estimators are unbiased and characterize the conditions under which the joint history estimate attains strictly lower variance than its controlled counterpart. Empirically, joint history critics match or outperform controlled history critics across a range of NAHT tasks, yielding improved sample efficiency and final returns. Together, these results provide both a theoretical justification and an empirical recommendation for incorporating uncontrolled agent histories into centralized critics for N-agent ad hoc teamwork.",
-              "categories": [
-                "cs.AI",
-                "cs.LG"
-              ],
-              "published": "2026-10-26T03:41:48Z",
-              "url": "https://arxiv.org/abs/2610.34799",
-              "pdf_url": "https://arxiv.org/pdf/2610.34799v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2610.34799v1/Images/coord_entropy_mat.png",
-              "figure_caption": "(a) Entropy of MAT policies.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         }
       ],
-      "total": 24
+      "total": 23
     },
     {
       "name": "ETH Zürich / TU Darmstadt",
@@ -6348,6 +6431,33 @@
         {
           "name": "Marco Hutter",
           "papers": [
+            {
+              "id": "2612.15247",
+              "title": "LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze",
+              "authors": [
+                "Fan Yang",
+                "David Hoeller",
+                "Mitja Alge",
+                "Dylan Vogel",
+                "Julian Nubert",
+                "Nikita Rudin",
+                "Cesar Cadena",
+                "Marco Hutter"
+              ],
+              "abstract": "Humanoid navigation on rough terrain often uses perception, planning, and locomotion modules with fixed interfaces, or multi-stage teacher-student training. We present LoNG, which learns locomotion, navigation, and gaze in one policy and one training stage, without human motion references, a teacher policy, or pretrained modules. Learning them at once is hard: decisions range from subsecond balance corrections to route choices rewarded seconds later, and no label says where to look. LoNG separates these time scales in the objective: a dense stability channel and a sparse navigation channel each have their own critic and horizon. Navigation is learned from a goal reward that prescribes no path. Gaze is part of the action, guided by a self-supervised hindsight prior that rewards the head for having looked where the robot walked next. Each depth frame is reprojected into a robot-centric height grid that stays aligned as the head moves. In simulation, LoNG reaches 80.9% of goals on terrain with obstacles and mazes, against at most 20.2% with the same reward at a shared horizon. On the robot, one policy walks over stairs, detours around obstacles, and reaches goals beyond 20 m.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-09T16:25:49Z",
+              "url": "https://arxiv.org/abs/2612.15247",
+              "pdf_url": "https://arxiv.org/pdf/2612.15247v1",
+              "comment": "26 pages, 19 figures, including the supplementary material. This work has been submitted to the IEEE for possible publication",
+              "figure_url": "https://arxiv.org/html/2612.15247v1/figures/img/teaser_sim_maze.jpg",
+              "figure_caption": "",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.00607",
               "title": "Perceptive whole-body loco-manipulation in the wild",
@@ -6756,32 +6866,6 @@
               "links": {
                 "code": "https://github.com/ASIG-X/RESPLE2"
               }
-            },
-            {
-              "id": "2610.36270",
-              "title": "Learning Multi-Phase Robot Loco-Manipulation via Phase-Conditioned Policy Optimization",
-              "authors": [
-                "Simone Manni",
-                "Annika Wollschläger",
-                "Dario Bellicoso",
-                "Abel Gawel",
-                "Marco Hutter",
-                "Simon Le Cleac'h",
-                "Jan Brüdigam"
-              ],
-              "abstract": "Complex whole-body loco-manipulation requires executing diverse maneuvers, such as crouching, grasping, and locomotion, within a single long-horizon task. While performing simple pick-and-place behaviors is well-established, scaling to complex, long-horizon tasks remains difficult. Currently, this challenge is addressed by relying on human motion data and correspondingly humanoid platforms, which limits platform independence and introduces substantial data processing overhead. Instead, we extend proximal policy optimization (PPO) to train a single policy for multi-phase tasks across diverse robotic hardware, leveraging prior task structure to shape behavior. Our method adapts PPO using a phase-conditioned critic, phase-gated reward functions, and a multi-phase reset curriculum to guide exploration. To support varied hardware, we employ a decoupled hierarchical control architecture that separates lower-level balancing dynamics from high-level phase execution. We demonstrate multi-stage loco-manipulation skills on hardware on both the Unitree G1 and a Boston Dynamics Spot equipped with a manipulator arm, and validate our design choices through ablations. Our approach enables the acquisition of complex loco-manipulation behaviors purely through environment interaction while directly incorporating high-level task structure into policy learning.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-26T20:44:05Z",
-              "url": "https://arxiv.org/abs/2610.36270",
-              "pdf_url": "https://arxiv.org/pdf/2610.36270v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2610.36270v1/03_wholebody_overview.png",
-              "figure_caption": "Fig. 2 : Overview of the low-level whole-body policy. The policy commands leg and waist joints to execute stable locomotion, low crouching, and crouch-walking. Training stability is achieved via inverse kinematics (IK) keyframe initializations that spawn the robot in valid postures, coupled with a f",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -7437,6 +7521,32 @@
         {
           "name": "Yang Gao",
           "papers": [
+            {
+              "id": "2612.14496",
+              "title": "PRUDENT-Nav: A Deliberative Harness for Reliable Lifelong Embodied Navigation",
+              "authors": [
+                "Mingjie Han",
+                "Tongyun Li",
+                "Mingyang Yin",
+                "Hanzhe Yao",
+                "Jiaao Yu",
+                "Yang Gao",
+                "Yang Li"
+              ],
+              "abstract": "Lifelong embodied navigation requires agents to accomplish successive goals under incomplete scene observations while accumulating and reusing experience across tasks. Although existing navigation systems can retrieve plausible goal candidates from scene memory, such candidates do not necessarily provide appropriate viewpoints for inspection or sufficient evidence for task completion. Moreover, verification failures should inform subsequent decisions rather than merely terminate individual attempts. To address these challenges, we propose PRUDENT-Nav, a deliberative navigation harness that integrates verification feedback into a closed-loop decision-making process. Specifically, a Verification-Gated Decision Loop (VGDL) coordinates candidate assessment, goal-conditioned viewpoint grounding, and arrival validation, where rejection updates candidate eligibility and guides subsequent search and recovery. Dual-Perspective Episodic Memory (DPEM) maintains a Query Bank of confirmed request-stop associations and Scene Notes of candidate-specific verification findings, enabling conditional experience reuse across tasks. Cost-Aware Exploration (CAE) further balances frontier potential against navigation cost to improve exploration efficiency. On GOAT-Bench, PRUDENT-Nav achieves 81.65% SR and 55.50% SPL, surpassing the strongest reported SR among the compared methods by 4.05% . Under the stricter 0.25 m success criterion, it improves the best reported SR and SPL by 13.89% and 10.67%, respectively. PRUDENT-Nav further achieves 81.10% SR on HM3D-v2 and 63.35% SR on HM3D-OVON, exceeding the highest reported SR among the compared methods by 0.30% and 4.05%, respectively. Extensive ablations demonstrate the complementary benefits of verification-driven decisions, episodic memory, and cost-aware exploration.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-09T07:35:59Z",
+              "url": "https://arxiv.org/abs/2612.14496",
+              "pdf_url": "https://arxiv.org/pdf/2612.14496v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.14496v1/overview.png",
+              "figure_caption": "Figure 3: PRUDENT-Nav overview. VGDL coordinates candidate assessment, viewpoint grounding, and arrival validation, with rejection triggering search-state updates. DPEM supports cross-request experience reuse through Query Bank and Scene Notes, while CAE guides frontier selection when further explor",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.10313",
               "title": "PAGen: Policy-Aware Agentic 3D Scene Generation for Embodied Navigation",
@@ -9697,7 +9807,7 @@
           ]
         }
       ],
-      "total": 71
+      "total": 72
     },
     {
       "name": "工业界研究团队",
@@ -9827,6 +9937,29 @@
         {
           "name": "Dhruv Shah",
           "papers": [
+            {
+              "id": "2612.14356",
+              "title": "Koopman Flow Maps: Mode Structure for Flow Map Matching",
+              "authors": [
+                "Dhruv Shah",
+                "Jorge Cortes"
+              ],
+              "abstract": "We exploit the connection between dynamical systems and few-step generative models to introduce Koopman Flow Maps (KFMs), a structured parametrization for flow map matching obtained from a Koopman mode decomposition. KFMs can be trained from scratch and possess several structural advantages. We characterize the class of flow maps that can be represented exactly using a Koopman representation. We show that the standard (Lagrangian, Eulerian, Progressive) loss functions used to train unstructured flow maps all arise from the same self-consistency metric when written through the KFM parametrization. This self-consistency metric closely mirrors the invariance-based objectives minimized in data-driven Koopman approximations of dynamical systems. Empirically, with matched training budgets and backbone architectures, KFMs outperform their unstructured counterparts on image generation, suggesting that the Koopman structure provides a better inductive bias for building few-step generative models. Finally, as in the Koopman analysis of fluid flows, the learned modes and eigenvalues of a KFM decompose a few-step generative model into interpretable components.",
+              "categories": [
+                "cs.LG",
+                "cs.AI",
+                "eess.SY"
+              ],
+              "published": "2026-12-09T05:16:18Z",
+              "url": "https://arxiv.org/abs/2612.14356",
+              "pdf_url": "https://arxiv.org/pdf/2612.14356v1",
+              "comment": "",
+              "figure_url": "thumbs/2612.14356.jpg",
+              "figure_caption": "论文首页预览",
+              "figure_source": "pdf",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.04362",
               "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
@@ -10012,7 +10145,7 @@
           ]
         }
       ],
-      "total": 9
+      "total": 10
     },
     {
       "name": "AMP / SMP 合作作者",
@@ -10580,6 +10713,30 @@
           "name": "Sergey Levine",
           "papers": [
             {
+              "id": "2612.13865",
+              "title": "HARP: Hindsight Reflection Autonomously Improves Robot Policies",
+              "authors": [
+                "Catherine Glossop",
+                "Celine Tan",
+                "Surya Krishnapillai",
+                "Kyle Stachowicz",
+                "Sergey Levine"
+              ],
+              "abstract": "Real-world robot policies must operate in unseen settings and perform tasks beyond the support of their training data. While scaling up pretraining has enabled broadly capable robot policies, learning autonomously from experience allows policies to continually improve as they encounter new scenarios. A central challenge to achieving this is incorporating prior knowledge into the learning process, allowing robots to interpret their mistakes and determine how to improve their behavior with the benefit of hindsight. To address this, we introduce HARP, a general framework for autonomous improvement of language-conditioned robot policies through hindsight reflection. HARP uses the prior knowledge and semantic reasoning capabilities of a vision-language model to reflect on robot experience, determining which decisions led to successful outcomes, caused failures, or introduced risks even when no failure occurred. This feedback is converted into subtask-level corrections, aligned with an overall task strategy. These corrections supervise ongoing updates to a high-level policy, improving its ability to guide the language-conditioned low-level policy through subsequent interactions. To incorporate prior-knowledge guidance at inference time, we apply best-of-N using a VLM-based foresight critic, which we term FLUTE, that judges the policy's outputs and selects the most promising candidate. We instantiate HARP and FLUTE for autonomous driving. Combined, they yield an 8.5% improvement over the base policy in driving performance on a challenging subset of the Bench2Drive benchmark and a 17.5% improvement on a subset of the Fail2Drive benchmark. For code, checkpoints, and more examples, please visit our website: harp-flute.github.io",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-08T19:03:52Z",
+              "url": "https://arxiv.org/abs/2612.13865",
+              "pdf_url": "https://arxiv.org/pdf/2612.13865v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.13865v1/method.png",
+              "figure_caption": "Figure 2 : HARP uses hindsight reflection to autonomously improve policies. FLUTE selects suitable actions at test-time. We deploy the policy to be improved, collecting experience. Then, we generate correction labels for risky or bad behaviors. The high-level policy is updated on these corrected sam",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
+            {
               "id": "2611.39249",
               "title": "Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction",
               "authors": [
@@ -11031,7 +11188,7 @@
           "papers": []
         }
       ],
-      "total": 28
+      "total": 29
     },
     {
       "name": "Hiking in the Wild / Project Instinct 合作作者",
@@ -11425,7 +11582,7 @@
               ],
               "published": "2026-10-27T02:51:20Z",
               "url": "https://arxiv.org/abs/2610.36539",
-              "pdf_url": "https://arxiv.org/pdf/2610.36539v1",
+              "pdf_url": "https://arxiv.org/pdf/2610.36539v2",
               "comment": "Project webpage: https://card-retargeting.github.io/",
               "figure_url": "https://arxiv.org/html/2610.36539v1/fig_source_data.png",
               "figure_caption": "Figure 2 : CARD overview. Video, glove, and motion capture are converted into a unified hand–contact representation, a MANO mesh with one contact force target per semantic link ( Sec. 3.1 ). Geometric initialization maps human joint angles to the robot skeleton, followed by contact-anchored retarget",
@@ -12256,7 +12413,7 @@
               ],
               "published": "2026-10-27T02:51:20Z",
               "url": "https://arxiv.org/abs/2610.36539",
-              "pdf_url": "https://arxiv.org/pdf/2610.36539v1",
+              "pdf_url": "https://arxiv.org/pdf/2610.36539v2",
               "comment": "Project webpage: https://card-retargeting.github.io/",
               "figure_url": "https://arxiv.org/html/2610.36539v1/fig_source_data.png",
               "figure_caption": "Figure 2 : CARD overview. Video, glove, and motion capture are converted into a unified hand–contact representation, a MANO mesh with one contact force target per semantic link ( Sec. 3.1 ). Geometric initialization maps human joint angles to the robot skeleton, followed by contact-anchored retarget",
@@ -12265,43 +12422,11 @@
               "links": {
                 "project": "https://card-retargeting.github.io/"
               }
-            },
-            {
-              "id": "2610.35862",
-              "title": "Learning Force-Reactive Humanoid Loco-Manipulation",
-              "authors": [
-                "Sihang Li",
-                "Xiaofeng Guo",
-                "Jinkun Cao",
-                "Charlie Cheng",
-                "Ruihan Yang",
-                "Chen Feng",
-                "Guanya Shi",
-                "Haozhi Qi"
-              ],
-              "abstract": "Many everyday tasks require controlling contact force as well as motion. On a humanoid, this force must often be coordinated across both hands and the whole body, and cannot be specified by kinematic trajectories alone. Therefore, we present FLORE, a framework for learning force-reactive humanoid loco-manipulation. We collect robot-free demonstrations using two force-sensing UMI-style handheld grippers for hand motion and contact wrenches, and wearable trackers for body motion. A force-reactive diffusion policy takes vision, proprioception, and measured wrenches as input, then predicts actions and per-hand force commands. A hybrid compliance whole-body controller with force tracking executes these commands while maintaining balance: an integral of the force error measured by real force/torque (F/T) sensors lets each hand track force accurately along the commanded direction and remain compliant along the others. In simulation, the controller tracks per-hand force commands of varied magnitude and direction, with little loss in whole-body motion accuracy. Across three contact-rich tasks on the robot, the force-reactive policy succeeds in 80% of rollouts, compared with 26.7% for a position-only policy trained on the same demonstrations and executed by the same controller. For more details, please visit our website: https://louis-leee.github.io/FLoRe/.",
-              "categories": [
-                "cs.RO",
-                "cs.AI",
-                "cs.LG",
-                "eess.SY"
-              ],
-              "published": "2026-10-26T17:59:11Z",
-              "url": "https://arxiv.org/abs/2610.35862",
-              "pdf_url": "https://arxiv.org/pdf/2610.35862v1",
-              "comment": "9 pages, 6 figures",
-              "figure_url": "https://arxiv.org/html/2610.35862v1/main.png",
-              "figure_caption": "Fig. 1: Overview of our FLoRe framework. (B) Two handheld UMI-style grippers with F/T sensors and three additional trackers record images, motion, and contact force without a robot. (C) A force-reactive diffusion policy takes images, state and measured force as input and outputs keypoint motion and ",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://louis-leee.github.io/FLoRe/"
-              }
             }
           ]
         }
       ],
-      "total": 19
+      "total": 18
     },
     {
       "name": "RGMT 合作作者",
@@ -12467,35 +12592,6 @@
               "comment": "8 pages",
               "figure_url": "https://arxiv.org/html/2610.41330v1/fig_teaser.png",
               "figure_caption": "Fig. 1: Hourglass: a body-agnostic world model and the differentiable ego-dynamics with physical parameters 𝜽 \\boldsymbol{\\theta} , which map the commands 𝐮 \\mathbf{u} to the camera ego-motion Δ ​ ξ \\Delta\\xi , are joined only through Δ ​ ξ \\Delta\\xi ; a cross-embodiment generalist policy π \\pi is l",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
-            },
-            {
-              "id": "2610.35727",
-              "title": "TRACE: Memory-Efficient Time Series Class-Incremental Learning via Temporal-Spectral Reconstruction",
-              "authors": [
-                "Junhui Mao",
-                "Junru Zhang",
-                "Liming Ye",
-                "Cheng Peng",
-                "Haoran Shi",
-                "Xiaoli Tang",
-                "Baokun Wang",
-                "Bin Dou",
-                "Yabo Dong",
-                "Han Yu"
-              ],
-              "abstract": "Web-connected sensing applications continuously generate multivariate time series with evolving behavioral categories, making Time Series Class-Incremental Learning (TSCIL) essential for adapting to new classes without forgetting previously acquired knowledge. However, preserving diverse and evolving class distributions under strict privacy and memory constraints remains a fundamental challenge. Existing approaches often face a trade-off between retaining sufficient historical knowledge for accurate recognition and minimizing the memory required for continual adaptation. To address these limitations, we propose TRACE, a memory-efficient, replay-free framework that preserves class-specific knowledge through generative modeling rather than sample rehearsal. TRACE employs a compact, frozen temporal-spectral representation and lightweight class-specific autoencoders to capture complex intra-class variations. By independently preserving each class model, TRACE avoids recursive generation and catastrophic forgetting, while enabling direct classification through reconstruction-based scoring without retaining historical samples or large statistical matrices. Extensive experiments across five TSCIL benchmarks demonstrate that TRACE achieves competitive classification accuracy while reducing mean retained memory by approximately 98.26% compared with TS-ACL, the strongest evaluated analytical baseline, and achieving an approximately 33.43% relative improvement in accuracy on GrabMyo.",
-              "categories": [
-                "cs.LG"
-              ],
-              "published": "2026-10-26T16:45:23Z",
-              "url": "https://arxiv.org/abs/2610.35727",
-              "pdf_url": "https://arxiv.org/pdf/2610.35727v1",
-              "comment": "9 pages, 5 figures, 4 tables",
-              "figure_url": "https://arxiv.org/html/2610.35727v1/vae-feature-mapping.png",
-              "figure_caption": "Figure 4. Raw-series AE (top) and feature AE (ours, bottom) deterministically reconstruct identical validation inputs. Shading shows real density, and dots show paired reconstructions in a shared joint t-SNE diagnostic space per column. All classes are shown for HAR/UWave/DailySports. Six classes se",
               "figure_source": "html",
               "video_url": null,
               "links": {}
@@ -13629,6 +13725,40 @@
               }
             },
             {
+              "id": "2612.13759",
+              "title": "Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery",
+              "authors": [
+                "Chi Zhang",
+                "Pierre Counathe",
+                "Jaydeep Thik",
+                "Jason Kim",
+                "Ziqi Jiang",
+                "Jie Qin",
+                "Wesley Cheung",
+                "Wen Ge",
+                "Bailey Kobuke",
+                "Lewis Warne",
+                "Michael Polino",
+                "Jianzhe Luo",
+                "Pradeep Varma",
+                "Sifeng Lin",
+                "Gayatri Iyengar"
+              ],
+              "abstract": "Accurate estimated time of arrival (ETA) prediction is central to on-demand delivery platforms, yet it must operate under rapid distribution shifts, heterogeneous geographies, merchant partners, and consumers, as well as long-tailed operational edge cases. At marketplace scale, ETAs represent a promise, where even small errors can compound into substantial impacts on consumer experience and operational efficiency. We present DoorDash's next-generation ETA system, built on four contributions. First, a Feature-wise Linear Modulation (FiLM) based Base Model supporting point and probabilistic output heads. Second, a multi-task architecture that jointly produces consistent ETAs across surfaces and geographies. Third, we cast consumer-facing ETA window generation as a constrained optimization problem and decompose it into a two-layer architecture that separates accuracy-focused modeling from business-aware policy. Fourth, we pair probabilistic Base Models with an uncertainty-aware Decision Layer policy. The system is deployed in production at DoorDash's global marketplace scale and validated through large-scale online A/B experiments. Against our historical tree-based baseline, the deployed Base Model iterations reduce prediction mean absolute error by 34.6%, improve on-time accuracy by 19.9%, and improve ETA consistency by 37.6%, accompanied by material annual improvements in Gross Order Value. Layering the uncertainty-aware Decision Layer policy on top raises the error reduction to 35.0% and the on-time-accuracy gain to 20.9% in shadow deployment; online A/B validation of that policy is the next step in its rollout.",
+              "categories": [
+                "cs.LG"
+              ],
+              "published": "2026-11-07T07:07:56Z",
+              "url": "https://arxiv.org/abs/2612.13759",
+              "pdf_url": "https://arxiv.org/pdf/2612.13759v1",
+              "comment": "8 pages, 5 figures, 3 tables",
+              "figure_url": "https://arxiv.org/html/2612.13759v1/eta_anonymized.png",
+              "figure_caption": "Figure 1. Left to right: (a) Consumer app Explore page point ETA. (b) Consumer app checkout page ETA window. (c) Dasher app accept modal point ETA. Three smartphone screenshots showing DoorDash application interfaces: the consumer explore page displays estimated delivery time windows, the checkout p",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
+            {
               "id": "2611.08904",
               "title": "MotionCore: A Latent Neural Simulator for Video Generation with Rigid-Body Dynamics",
               "authors": [
@@ -13735,33 +13865,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.04386",
-              "title": "StepX-OPD: Rethinking Multi-Teacher On-Policy Distillation in Diffusion Models",
-              "authors": [
-                "Chenru Wang",
-                "Xuanyang Zhang",
-                "Yucheng Han",
-                "Wenbo Nie",
-                "Wei Cheng",
-                "Xianfang Zeng",
-                "Gang YU",
-                "Chi Zhang"
-              ],
-              "abstract": "A deployable text-to-image diffusion model must hold several capabilities at once, such as instruction following, text rendering and human preference, and must sample in a few steps. Capabilities and few-step sampling are built in separate stages: a full-step model first consolidates capabilities through multi-teacher on-policy distillation, then serves as a fixed teacher for step distillation. Every full-step model we evaluate scores lower once compressed, and the second stage cannot begin until the first finishes. We introduce StepX-OPD, which merges the two stages: one student acquires every capability while learning to sample in a few steps, so frozen specialists supervise it on the states its own rollout visits rather than on a longer trajectory it never runs. Motivated by a decomposition of the rollout's KL, we also regress the student's velocity on the low-noise part of the rollout. Separately, we find that capability integration makes models write prompt words into images on prompts that never asked for text, and we give a variant that lowers it. We evaluate on SD3.5-Medium and FLUX.1-dev across instruction following, text rendering, image quality and human preference. On both architectures, StepX-OPD attains the highest normalized average score among the four-step methods compared and exceeds the forty-step Flow-OPD model, and on SD3.5-Medium it trains with about 37% fewer GPU-hours than sequential DiffusionOPD followed by step distillation.",
-              "categories": [
-                "cs.CV"
-              ],
-              "published": "2026-11-03T06:16:16Z",
-              "url": "https://arxiv.org/abs/2611.04386",
-              "pdf_url": "https://arxiv.org/pdf/2611.04386v2",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.04386v2/qualitative_comparison_sixmodel.png",
-              "figure_caption": "Figure 2: Qualitative comparison result from benchmark.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -13782,7 +13885,7 @@
           "papers": []
         }
       ],
-      "total": 38
+      "total": 37
     },
     {
       "name": "PGMT 合作作者",
@@ -14703,35 +14806,6 @@
               "links": {
                 "code": "https://github.com/TokenRhythm/API-TAIL"
               }
-            },
-            {
-              "id": "2610.35654",
-              "title": "Improving JEV Entailment Reranking with Span Readouts and Selective Adaptation",
-              "authors": [
-                "Haocheng Mei",
-                "Yuchuan Tian",
-                "Ye Yuan",
-                "Enhua Wu",
-                "Chao Xu",
-                "Allen Chen",
-                "Kai Han",
-                "Yunhe Wang"
-              ],
-              "abstract": "JEV decision models pair a language model backbone with a lightweight scoring head to select among natural-language options. Direct selection compares candidate answers within one request, whereas entailment reranking evaluates each candidate in a separate natural language inference (NLI) request over fixed relation options. We examine whether the readout and adaptation choices used for direct selection remain effective for cross-request reranking. We combine a mean-span readout with selective backbone adaptation. Mean-span pooling replaces the option-ending pointer with an average of the contextualized states inside each NLI option, without adding head parameters. Selective adaptation retains low-rank updates in attention and gated DeltaNet projections while removing feed-forward adapters. On MC11, which averages accuracy over eleven reranking configurations from seven sources, selective adaptation improves NeoHorse-1-4B accuracy over the all-module baseline while cutting trainable parameters by more than half, and mean-span pooling yields further consistent gains at the same parameter count.",
-              "categories": [
-                "cs.CL"
-              ],
-              "published": "2026-10-26T16:02:25Z",
-              "url": "https://arxiv.org/abs/2610.35654",
-              "pdf_url": "https://arxiv.org/pdf/2610.35654v2",
-              "comment": "25 pages, 3 figures. Project page: https://github.com/Mei-TN/Jev-reranking",
-              "figure_url": "thumbs/2610.35654.jpg",
-              "figure_caption": "论文首页预览",
-              "figure_source": "pdf",
-              "video_url": null,
-              "links": {
-                "code": "https://github.com/Mei-TN/Jev-reranking"
-              }
             }
           ]
         },
@@ -15454,6 +15528,32 @@
         {
           "name": "Jan Kautz",
           "papers": [
+            {
+              "id": "2612.15445",
+              "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+              "authors": [
+                "Yuxiao Qu",
+                "David Acuna",
+                "Jan Kautz",
+                "Ruslan Salakhutdinov",
+                "Aviral Kumar"
+              ],
+              "abstract": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermediate decisions can also become overly prescriptive, narrowing what counts as a promising strategy to make progress. In AI research, even obtaining sufficient reliable, not noisy feedback is quite expensive. We introduce PESTO, or \"Paper-Extracted Surrogate Task Optimization\", an approach for improving a model's ability to provide research guidance by learning from focused research tasks from scientific papers. We decompose papers into connected decisions such as identifying literature gaps, proposing methods, designing experiments, and interpreting results, and turn them into shorter-horizon problems with criterion-level rubric rewards. Applying this construction across many papers makes individual decisions easier to evaluate while drawing supervision from a broad range of published research approaches. We train a 27B-parameter model with SFT followed by RL on tasks derived from ICML, ICLR, NeurIPS, and arXiv papers on AI/ML. Training improves performance on held-out research tasks and transfers to more open-ended settings where proposed ideas need to be implemented and evaluated. PESTO improves downstream research outcomes and shows qualitative evidence of broader exploration. In a case study, it develops an extension that improves upon the reproduced baseline of an ICML 2026 oral paper excluded from our training corpus.",
+              "categories": [
+                "cs.AI",
+                "cs.CL",
+                "cs.LG"
+              ],
+              "published": "2026-12-09T18:40:59Z",
+              "url": "https://arxiv.org/abs/2612.15445",
+              "pdf_url": "https://arxiv.org/pdf/2612.15445v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.15445v1/figures/teaser.png",
+              "figure_caption": "Figure 1 : Overview of Paper-Extracted Surrogate Task Optimization ( PESTO ) for training models to guide research. Left: Training directly in research environments requires slow, costly implementation and experimentation to obtain feedback. Prior paper-based approaches instead generate paper-level ",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.06322",
               "title": "Agentic Geometric Perception",
