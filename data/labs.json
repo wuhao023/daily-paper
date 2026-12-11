@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-10T23:21:24+00:00",
-  "day": "2026-12-10",
+  "updated": "2026-12-11T23:54:11+00:00",
+  "day": "2026-12-11",
   "days_back": 45,
-  "total": 350,
+  "total": 343,
   "labs": [
     {
       "name": "UC Berkeley",
@@ -28,7 +28,7 @@
               ],
               "published": "2026-12-08T19:03:52Z",
               "url": "https://arxiv.org/abs/2612.13865",
-              "pdf_url": "https://arxiv.org/pdf/2612.13865v1",
+              "pdf_url": "https://arxiv.org/pdf/2612.13865v2",
               "comment": "",
               "figure_url": "https://arxiv.org/html/2612.13865v1/method.png",
               "figure_caption": "Figure 2 : HARP uses hindsight reflection to autonomously improve policies. FLUTE selects suitable actions at test-time. We deploy the policy to be improved, collecting experience. Then, we generate correction labels for risky or bad behaviors. The high-level policy is updated on these corrected sam",
@@ -1216,37 +1216,6 @@
               "links": {
                 "project": "https://von31.github.io/social-humanoid/"
               }
-            },
-            {
-              "id": "2610.36539",
-              "title": "CARD: Contact-Anchored Retargeting for Dexterous Manipulation",
-              "authors": [
-                "Cunxi Dai",
-                "Botao He",
-                "Francois R Hogan",
-                "Wei Pan",
-                "Rao Fu",
-                "Wen-Han Hsieh",
-                "Ruoshi Liu",
-                "Jitendra Malik",
-                "Guanya Shi",
-                "Akash Sharma"
-              ],
-              "abstract": "Humans are dexterous, but traditional data collection paradigms such as teleoperation, kinesthetic teaching, and wearable exoskeletons force humans to act through the robot embodiment, bottlenecking their dexterity. Retargeting can avoid this. However, existing methods purely translate kinematics and ignore the real-world contact dynamics essential for task success. We present CARD: Contact-Anchored Retargeting for Dexterous Manipulation, a simulator and object-free framework that retargets human demonstrations to robot actions by explicitly preserving contact force targets. CARD unifies human data sources including video, motion capture, and tactile gloves via a shared hand--contact representation and generates explicit contact force targets in addition to kinematics. To maintain these contact targets during hardware open-loop replay, CARD also introduces a tactile tracking controller. For video which does not contain an explicit tactile source, we present Vid-HACO, our video-to-contact model that sets a new state of the art. Across our video, glove, motion-capture data and the GRAB dataset, CARD maintains contact on $43$--$78%$ of contact frames, while kinematic and object-aware retargeting methods maintain contact on $<10%$ and $22.5%$ of the frames respectively. Further, integrating our formulation into physics-based retargeting improves strict task success from 12% to 32% on GRAB dataset. Finally, we show that our tactile tracker is critical to reproduce demonstrated forces during hardware replay. These results establish that contact preservation via CARD is a scalable interface for transferring human dexterity to robots.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-27T02:51:20Z",
-              "url": "https://arxiv.org/abs/2610.36539",
-              "pdf_url": "https://arxiv.org/pdf/2610.36539v2",
-              "comment": "Project webpage: https://card-retargeting.github.io/",
-              "figure_url": "https://arxiv.org/html/2610.36539v1/fig_source_data.png",
-              "figure_caption": "Figure 2 : CARD overview. Video, glove, and motion capture are converted into a unified hand–contact representation, a MANO mesh with one contact force target per semantic link ( Sec. 3.1 ). Geometric initialization maps human joint angles to the robot skeleton, followed by contact-anchored retarget",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://card-retargeting.github.io/"
-              }
             }
           ]
         },
@@ -1805,7 +1774,7 @@
           ]
         }
       ],
-      "total": 50
+      "total": 49
     },
     {
       "name": "Stanford",
@@ -1815,6 +1784,33 @@
         {
           "name": "Chelsea Finn",
           "papers": [
+            {
+              "id": "2612.16126",
+              "title": "Live Imitation: Robot Learning in Minutes",
+              "authors": [
+                "Aneesh Muppidi",
+                "Lars Ankile",
+                "John Hua Yao",
+                "Ajay Sridhar",
+                "Brian Kim",
+                "Chelsea Finn"
+              ],
+              "abstract": "Learning a reliable policy for a new manipulation task still takes hours or days of wall-clock time. Prior research has made significant progress optimizing for sample-efficient rather than time-efficient learning, often by collecting offline demonstrations and then using online human interventions and experience to improve the policy with imitation or reinforcement learning (RL). We find that a strikingly simple algorithm, which we call live imitation, can improve both the time and sample efficiency of learning over more complex prior approaches. Its core principle is to update the policy as quickly as possible: performing gradient steps concurrently with intervention collection and deploying the latest weights at every policy query, even mid-episode. We start this process from a randomly initialized policy, bypassing offline demonstration collection and pretraining. When precise human corrections are hard to provide, the data collected during live imitation can also seed residual RL, again without offline data. Across nine real-world bimanual tasks, live imitation, with optional RL, reaches 88 to 100% success on seven tasks in 17 to 40 minutes from robot power-on, and 63 to 69% on the two hardest tasks within an hour. On three of the four tasks where we compare against prior methods, it reaches high success before they even begin online learning. With the same online learning time, live imitation, with optional RL, outperforms prior human-in-the-loop imitation and RL methods by 12 to 25 percentage points with comparable or fewer online samples, even though these past methods use significant offline data and training.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-10T04:54:16Z",
+              "url": "https://arxiv.org/abs/2612.16126",
+              "pdf_url": "https://arxiv.org/pdf/2612.16126v1",
+              "comment": "https://aneeshers.github.io/live-imitation/",
+              "figure_url": "https://arxiv.org/html/2612.16126v1/fig1_teaser_grid.png",
+              "figure_caption": "Figure 1: Live imitation learns bimanual manipulation tasks to high success in under an hour from robot power-on, while prior methods (offline imitation and online HG-DAgger) incur substantial wall-clock costs from demonstration collection and offline training. We evaluate on nine real-world bimanua",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://aneeshers.github.io/live-imitation/"
+              }
+            },
             {
               "id": "2612.09497",
               "title": "EXPO2: Performant Expressive Policy RL That Works Out of the Box",
@@ -2131,6 +2127,36 @@
         {
           "name": "Jiajun Wu",
           "papers": [
+            {
+              "id": "2612.17324",
+              "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+              "authors": [
+                "Jieneng Chen",
+                "Ruihong Shen",
+                "Chengxin Qian",
+                "Evans Han",
+                "Haowen Zhou",
+                "Sean Wu",
+                "Joshua B. Tenenbaum",
+                "Zhanpeng He",
+                "James Zou",
+                "Jiajun Wu"
+              ],
+              "abstract": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills when tilted, details a robot can learn only by trying. We present PhysHow, which grounds written procedures into simulation environments where such details become physical experience. From a guide, a coding agent writes the scene, subgoals with safety constraints, and physical interaction rules, and revises them from simulation diagnostics until the environment passes a physical fail-to-pass check. The goal must stay unmet when the robot stays still, and a closed-loop expert must reach it in every sampled scene, so environments are verified without human inspection. PhysHow achieves over 90% physical validity and produces PhysHow-Studio, a collection of 500 environments. Frontier agentic policies achieve at most 28.9% success on the evaluation set, revealing their limited ability to handle the diverse physical tasks. Practice in PhysHow-Studio raises average success across two models on unseen tasks from 25.0% to 37.5%, while expert demonstrations improve a $π_{0.5}$ policy from 0% to 14.5% without human teleoperation. Surprisingly, PhysHow-derived experience also improves real-world robot execution without live human guidance: on tube insertion, two agentic models each succeed in all five trials, compared with three of five for a human-guided baseline, while more than halving mean trial duration. PhysHow paves a way for robots to turn written procedures into physical experience at scale.",
+              "categories": [
+                "cs.RO",
+                "cs.AI"
+              ],
+              "published": "2026-12-10T18:58:45Z",
+              "url": "https://arxiv.org/abs/2612.17324",
+              "pdf_url": "https://arxiv.org/pdf/2612.17324v1",
+              "comment": "physhow.github.io",
+              "figure_url": "https://arxiv.org/html/2612.17324v1/pipeline.png",
+              "figure_caption": "Figure 2 : Overview of PhysHow. Just as fail-to-pass unit tests verify digital agent tasks at scale ( top ), PhysHow brings automatic verification to physical manipulation ( bottom ). From a written guide, a coding agent authors the objects and scene distribution ( O , 𝒮 O,{\\mathcal{S}} ), goal pred",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.07444",
               "title": "Building New York City with Agents",
@@ -3399,7 +3425,7 @@
           ]
         }
       ],
-      "total": 45
+      "total": 47
     },
     {
       "name": "Carnegie Mellon University",
@@ -4060,37 +4086,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2610.36539",
-              "title": "CARD: Contact-Anchored Retargeting for Dexterous Manipulation",
-              "authors": [
-                "Cunxi Dai",
-                "Botao He",
-                "Francois R Hogan",
-                "Wei Pan",
-                "Rao Fu",
-                "Wen-Han Hsieh",
-                "Ruoshi Liu",
-                "Jitendra Malik",
-                "Guanya Shi",
-                "Akash Sharma"
-              ],
-              "abstract": "Humans are dexterous, but traditional data collection paradigms such as teleoperation, kinesthetic teaching, and wearable exoskeletons force humans to act through the robot embodiment, bottlenecking their dexterity. Retargeting can avoid this. However, existing methods purely translate kinematics and ignore the real-world contact dynamics essential for task success. We present CARD: Contact-Anchored Retargeting for Dexterous Manipulation, a simulator and object-free framework that retargets human demonstrations to robot actions by explicitly preserving contact force targets. CARD unifies human data sources including video, motion capture, and tactile gloves via a shared hand--contact representation and generates explicit contact force targets in addition to kinematics. To maintain these contact targets during hardware open-loop replay, CARD also introduces a tactile tracking controller. For video which does not contain an explicit tactile source, we present Vid-HACO, our video-to-contact model that sets a new state of the art. Across our video, glove, motion-capture data and the GRAB dataset, CARD maintains contact on $43$--$78%$ of contact frames, while kinematic and object-aware retargeting methods maintain contact on $<10%$ and $22.5%$ of the frames respectively. Further, integrating our formulation into physics-based retargeting improves strict task success from 12% to 32% on GRAB dataset. Finally, we show that our tactile tracker is critical to reproduce demonstrated forces during hardware replay. These results establish that contact preservation via CARD is a scalable interface for transferring human dexterity to robots.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-27T02:51:20Z",
-              "url": "https://arxiv.org/abs/2610.36539",
-              "pdf_url": "https://arxiv.org/pdf/2610.36539v2",
-              "comment": "Project webpage: https://card-retargeting.github.io/",
-              "figure_url": "https://arxiv.org/html/2610.36539v1/fig_source_data.png",
-              "figure_caption": "Figure 2 : CARD overview. Video, glove, and motion capture are converted into a unified hand–contact representation, a MANO mesh with one contact force target per semantic link ( Sec. 3.1 ). Geometric initialization maps human joint angles to the robot skeleton, followed by contact-anchored retarget",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://card-retargeting.github.io/"
-              }
             }
           ]
         },
@@ -4124,7 +4119,7 @@
           ]
         }
       ],
-      "total": 24
+      "total": 23
     },
     {
       "name": "MIT",
@@ -5152,45 +5147,11 @@
               "figure_source": "pdf",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2610.37161",
-              "title": "WorkFactory: Turning Professional Intents into Executable Work for Scalable Agent Training",
-              "authors": [
-                "Ziyang Zeng",
-                "Tingyang Chen",
-                "Jia Deng",
-                "Qiyao Wang",
-                "Shuo Tang",
-                "Yike Yang",
-                "Tao Ren",
-                "Wayne Xin Zhao",
-                "Feng Chang",
-                "Jujie He",
-                "Chuan Hao",
-                "Ran Tao",
-                "Bryan Dai"
-              ],
-              "abstract": "Scaling supervised fine-tuning for working agents requires not only broad coverage of professional tasks, but also expert demonstrations that faithfully carry out professional workflows to completion. However, missing or inconsistent task information can disrupt expert demonstrations, weakening the resulting supervision. We introduce WorkFactory, a scalable task-construction framework that turns professional intents into executable task environments through hybrid intent sourcing, semantic workflow planning, and execution-based repair. Starting from these intents, WorkFactory constructs a Semantic Workflow Graph that explicitly represents information requirements, dependencies, and locations within the task environment. The graph guides the instantiation of task environments, while an adversarial execution-refinement loop exposes missing or inconsistent information and steers targeted repairs that preserve the original intent. Using WorkFactory, we construct 112,686 tasks spanning 612 occupations and train the WorkPilot family at 4B, 27B, and 35B-A3B scales on the resulting teacher trajectories. All three models improve over their respective base models across four professional-work benchmarks, with WorkPilot-35B-A3B rising from 879 to 1565 Elo on GDPval-AA v2.1. Scaling experiments with up to 110k tasks further show that larger models benefit more from additional task data but exhibit diminishing returns at smaller data scales, while WorkPilot's long-horizon execution evolves from verbose trajectories toward more efficient task completion. Controlled component studies quantify the negative effects of task-environment defects on downstream performance and show how semantic workflow planning and execution-based repair yield downstream gains through improved task-environment quality. The subset of data are available at https://github.com/IQuestLab/WorkFactory.",
-              "categories": [
-                "cs.AI"
-              ],
-              "published": "2026-10-27T12:54:16Z",
-              "url": "https://arxiv.org/abs/2610.37161",
-              "pdf_url": "https://arxiv.org/pdf/2610.37161v3",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2610.37161v3/fig_benchmark_scores.png",
-              "figure_caption": "Figure 1 : WorkPilot-35B-A3B consistently outperforms its Qwen3.6-35B-A3B base model across four professional-work benchmarks, with representative models shown for context.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "code": "https://github.com/IQuestLab/WorkFactory"
-              }
             }
           ]
         }
       ],
-      "total": 22
+      "total": 21
     },
     {
       "name": "University of Washington",
@@ -5778,37 +5739,6 @@
               "video_url": null,
               "links": {
                 "project": "https://doubleblind-sae-pi05.github.io"
-              }
-            },
-            {
-              "id": "2610.36823",
-              "title": "TAPESTRY: A Single Backbone for Video Generation and Robot Control",
-              "authors": [
-                "Jeremy A. Collins",
-                "Seungjae Lee",
-                "Rachanon Wachakorn",
-                "Krishnan Srinivasan",
-                "Animesh Garg",
-                "Vitor Campagnolo Guizilini",
-                "Paarth Shah"
-              ],
-              "abstract": "Pretrained video generation models encode rich priors about physical interactions, but leveraging them for robot control typically requires either resource-intensive video generation at test time or action heads trained from scratch that do not fully utilize the pretrained backbone. We introduce Tokenizing Actions as Video Patches in a Shared Transformer Policy (TAPESTRY), a world action model that repurposes a pretrained video diffusion transformer into a robotic policy without requiring video generation at inference. Our key idea is to treat robot actions as single-patch tokens in the video model's latent space. A lightweight linear projection maps each action timestep to the patch dimensions of the pretrained VAE, and the resulting tokens are processed by the same patchifying layers and transformer backbone used for video. The shared backbone is optimized through three diffusion objectives sampled per minibatch element: Video diffusion uses VAE latents from robot and human videos to establish dynamics priors. Joint video+action diffusion trains on robot demonstrations using a coupled diffusion timestep and an asymmetric attention mask. Action-only diffusion denoises actions conditioned on clean image latents. At test time, the model generates a compact action token sequence in a single DDIM step from pure noise, producing smooth action chunks at 84 ms per action chunk on consumer hardware and avoiding the cost of full video generation. Across simulation benchmarks and real-robot experiments, TAPESTRY achieves strong performance with substantially lower inference cost than comparable joint video--action policies. More information can be found at https://tapestry-wam.github.io.",
-              "categories": [
-                "cs.RO",
-                "cs.AI",
-                "cs.CV",
-                "cs.LG"
-              ],
-              "published": "2026-10-27T08:23:30Z",
-              "url": "https://arxiv.org/abs/2610.36823",
-              "pdf_url": "https://arxiv.org/pdf/2610.36823v1",
-              "comment": "Accepted to Conference on Robot Learning (CoRL) 2026",
-              "figure_url": "https://arxiv.org/html/2610.36823v1/headliner_v7.png",
-              "figure_caption": "Figure 1: Tapestry overview. The model is trained across video, joint video/action, and action-only diffusion. At deployment, it bypasses heavy video decoding to predict actions in a single step, delivering the speed and memory efficiency required for real-time robotic control.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://tapestry-wam.github.io"
               }
             }
           ]
@@ -6421,7 +6351,7 @@
           ]
         }
       ],
-      "total": 23
+      "total": 22
     },
     {
       "name": "ETH Zürich / TU Darmstadt",
@@ -6838,34 +6768,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2610.37602",
-              "title": "RESPLE2: Inertial-Informed Recursive Non-Uniform Spline Estimation for Multi-Sensor Odometry with Global Refinement",
-              "authors": [
-                "Ziyu Cao",
-                "William Talbot",
-                "Song Li",
-                "Pakpong Chirarattananon",
-                "Fredrik Gustafsson",
-                "Marco Hutter",
-                "Kailai Li"
-              ],
-              "abstract": "We present RESPLE2, a recursive multi-sensor state estimation framework using non-uniform B-splines for 6-DoF motion representation. By exploiting the knot-clamping boundary property, we propose a theoretically grounded mechanism for exact control-point prediction directly informed by inertial kinematics along the trajectory, with knot placement adapted to motion and measurement availability. Within an iterated extended Kalman filter, we perform this prediction using a subset of inertial measurements. A subsequent reset step preserves trajectory consistency as the knots extend. The update step further incorporates heterogeneous sensor measurements at their native timestamps through continuous-time observation models, supporting flexible combinations of LiDARs, cameras, inertial measurement units, and leg kinematics. We further develop a lightweight global optimization module that directly refines non-uniform B-spline control points by incorporating loop-closure constraints derived from LiDAR-visual cues. We conduct extensive evaluations on public and experimental datasets across handheld, tracked, legged, and hybrid aerial-legged platforms, covering highly dynamic maneuvers with extreme accelerations. Compared with state-of-the-art multi-sensor odometry systems, RESPLE2 achieves competitive or superior estimation accuracy and robustness in the corresponding sensor configurations, particularly under aggressive motion, while maintaining real-time operation. We publicly release our code and experimental datasets at https://github.com/ASIG-X/RESPLE2.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-27T17:33:19Z",
-              "url": "https://arxiv.org/abs/2610.37602",
-              "pdf_url": "https://arxiv.org/pdf/2610.37602v1",
-              "comment": "18 pages",
-              "figure_url": "https://arxiv.org/html/2610.37602v1/fig/front.png",
-              "figure_caption": "Fig. 1: RESPLE2 enables multi-sensor odometry across diverse scenarios on ANYmal D (a, b) and Unitree Go2 (e) legged robots, a tracked vehicle (c), a hybrid legged quadcopter (d), and handheld platforms (f, g, h). The Boxi sensor payload [ 10 ] was deployed for the ANYmal D and tracked vehicle.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "code": "https://github.com/ASIG-X/RESPLE2"
-              }
             }
           ]
         },
@@ -7174,92 +7076,6 @@
               "links": {
                 "project": "https://tangrambench.org/"
               }
-            },
-            {
-              "id": "2610.37215",
-              "title": "Retrieve to Act: Motion Primitive Graph Retrieval for Robust VLA Execution",
-              "authors": [
-                "Pham Tri Quang",
-                "Bao-Ngoc Dao",
-                "Minh Duc Nguyen",
-                "Duc-Duy Nguyen",
-                "Hung T. Ho",
-                "Linh Dang Le",
-                "Trong-Bao Ho",
-                "Thien-Loc Ha",
-                "Tan Q. Nguyen",
-                "Tuan Dam",
-                "Vu N. Duong",
-                "Daniel Sonntag",
-                "Ngan Le",
-                "Khoa D. Doan",
-                "Jan Peters",
-                "An Thai Le",
-                "Duy M. H. Nguyen",
-                "Vien Anh Ngo"
-              ],
-              "abstract": "Vision-Language-Action (VLA) policies demonstrate remarkable semantic generalization, yet remain highly vulnerable to out-of-distribution (OOD) visual shifts during execution. While existing test-time methods attempt to suppress spurious visual cues, they fundamentally overlook the rich, uncorrupted kinematic priors embedded in the policy's own training experience. We introduce Retrieve to Act (R2A), a test-time scaling framework that formulates OOD robustness purely as a geometric motion primitive retrieval problem. R2A bypasses fragile visual features by structuring successful training demonstrations into an offline spatiotemporal motion primitive graph. During inference, a query-dependent Graph Neural Network dynamically localizes the robot's ongoing execution within this graph, retrieving structurally compatible future motion primitives. These retrieved geometric priors are then seamlessly harmonized with the frozen VLA's predicted actions via a learned, dimension-wise gating mechanism, adaptively rectifying erroneous spatial trajectories while preserving the policy's local reactivity. Extensive experiments across three state-of-the-art VLA architectures, GR00T N1.7, $π_{0.5}$, and StableVLA, demonstrate that R2A consistently and significantly enhances robustness against diverse contextual perturbations. R2A achieves absolute success rate improvements of up to +12% in simulation benchmarks (LIBERO-Plus, RoboTwin2.0-Plus) and +40% in real-world deployments, without requiring any finetuning of the base policies. Project page: https://retrieve2act.github.io/r2a/",
-              "categories": [
-                "cs.RO",
-                "cs.AI"
-              ],
-              "published": "2026-10-27T13:28:33Z",
-              "url": "https://arxiv.org/abs/2610.37215",
-              "pdf_url": "https://arxiv.org/pdf/2610.37215v1",
-              "comment": "20 pages, 9 figures, 7 tables",
-              "figure_url": "https://arxiv.org/html/2610.37215v1/R2A_v7.png",
-              "figure_caption": "Figure 1: R2A organizes offline training demonstrations into a pure kinematic motion primitive graph. At test time, it projects OOD initial states back to the training manifold via diffusion, continuously retrieves context-aligned geometric priors 𝐀 t ref \\mathbf{A}_{t}^{\\text{ref}} via a kinematic ",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://retrieve2act.github.io/r2a/"
-              }
-            },
-            {
-              "id": "2610.37203",
-              "title": "Remember Where You Walk: Learning Spatial Memory for End-to-End Legged Robot Exploration",
-              "authors": [
-                "Leon Magnus",
-                "Nico Bohlinger",
-                "Jan Peters",
-                "Oleg Arenz"
-              ],
-              "abstract": "Humanoids and other legged robots operating in complex environments must remember information that leaves their field of view and only becomes relevant much later. Reinforcement learning policies address this using memory networks such as LSTMs that are trained end-to-end with the policy to memorize such task-relevant aspects. Yet, such architectures often fail to preserve sufficient information over long horizons. In this work, we propose a network architecture based on Hadamard memory that specifically targets robot navigation. Our Local Spatial Matrix Memory (LSMM) enables RL agents to store generic task-relevant information at specific, position-based memory cells, enabling flexible and spatially grounded memorization. We evaluate LSMM on the task of autonomous maze exploration, where it matches the maze coverage of strong recurrent and finite-history baselines while being the only architecture that remembers the maze layout, reducing the reconstruction error threefold.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-27T13:22:51Z",
-              "url": "https://arxiv.org/abs/2610.37203",
-              "pdf_url": "https://arxiv.org/pdf/2610.37203v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2610.37203v1/real_figure.png",
-              "figure_caption": "Fig. 1 : (a) The Unitree Go2 autonomously explores a previously unseen 5 × 5 ​ m 5\\times 5\\,\\mathrm{m} outdoor maze. The red line shows the walked path. (b) The matrix memory at the end of the run. The policy has written into the cells along its path, shown with the three memory channels interpreted",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
-            },
-            {
-              "id": "2610.36452",
-              "title": "Whole-Body Humanoid Control via Stochastic Motion Tokenization",
-              "authors": [
-                "Michael Drolet",
-                "Oleg Arenz",
-                "Jan Peters"
-              ],
-              "abstract": "While velocity-commanded RL policies are effective for controlling quadrupeds, they are a limited interface for humanoids that need to perform complex whole-body motions. Furthermore, RL tracking policies for whole-body motions typically have limited information about the desired future motion, preventing them from performing controlled deviations to achieve long-term task success; such information is particularly relevant when a controller must prepare for transitions between behaviors. We address these challenges using concise motion representations that can be generated by a high-level controller, given a behavior label or text command. These representations can be fed directly into a tracking policy to provide a detailed motion reference. Our method exhibits a high degree of flexibility in performing real-world robot motions such as dancing, fighting, or walking based on conditional information. At matched capacity, our adopted stochastic motion tokenizer reconstructs motions from the Unitree G1 at a level that exceeds state-of-the-art approaches such as finite scalar quantization (FSQ) and the vector-quantized autoencoder (VQ-VAE). The resulting discrete interface conditions whole-body tracking policies that execute generated dance, fight, and walk motions lasting 16.8 s each and a 35 s fight-to-dance sequence on a physical Unitree G1.",
-              "categories": [
-                "cs.RO",
-                "cs.LG"
-              ],
-              "published": "2026-10-27T00:58:02Z",
-              "url": "https://arxiv.org/abs/2610.36452",
-              "pdf_url": "https://arxiv.org/pdf/2610.36452v1",
-              "comment": "Accepted to the 2026 IEEE-RAS International Conference on Humanoid Robots (Humanoids 2026). (c) 2026 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses",
-              "figure_url": "https://arxiv.org/html/2610.36452v1/robot_behaviors.png",
-              "figure_caption": "Fig. 1: The Unitree G1 executing behaviors synthesized by our three-stage, next-token-prediction framework and tracked by a single policy.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -7484,34 +7300,11 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2610.37557",
-              "title": "Learning Visuomotor Quadrotor Flight Through Dynamic Narrow Gaps via Differentiable Simulation",
-              "authors": [
-                "Riccardo Bianco",
-                "Yunfan Ren",
-                "Jiaxu Xing",
-                "Davide Scaramuzza"
-              ],
-              "abstract": "Threading a quadrotor through a moving narrow gap is a demanding test of agile flight, requiring centimeter-level spatial alignment and precise temporal execution. We address this challenge using a control policy that operates directly on onboard visual and inertial measurements to output collective thrust and body-rate commands. The task is difficult because success lies on a thin feasible manifold: small errors in timing, position, attitude, or visual observability cause collision. Prior planning and learning methods rely on privileged state, teachers, planners, or distillation; learning dynamic narrow-gap traversal directly, from scratch, remains open. We introduce a differentiable moving-gap formulation that gates centering, alignment, and smooth collision terms by signed distance to a time-varying gap plane, turning a sparse traversal event into a dense pathwise objective. We integrate this formulation into a visual-feature-to-command policy trained in one stage from random initialization, without a teacher, planner, or distillation. We validate our approach in both synthetic and real-world experiments. In controlled benchmarks, we demonstrate that pathwise gradients significantly outperform score-function gradients for precision-critical tasks, yielding a 99.3% success rate in simulation after only a few minutes of training on a single GPU. Furthermore, the policy transfers directly to a real quadrotor, successfully crossing a dynamic narrow gap from varied initial conditions using onboard sensing and inertial measurements, achieving an 80% success rate over 10 physical trials.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-27T17:05:05Z",
-              "url": "https://arxiv.org/abs/2610.37557",
-              "pdf_url": "https://arxiv.org/pdf/2610.37557v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2610.37557v1/test.png",
-              "figure_caption": "Figure 1: Traversal of a narrow moving gap using onboard sensing and inertial measurements. The policy is trained with differentiable simulation and transferred zero-shot in the real world.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         }
       ],
-      "total": 39
+      "total": 34
     },
     {
       "name": "清华 / 北大 / 上交",
@@ -7521,6 +7314,87 @@
         {
           "name": "Yang Gao",
           "papers": [
+            {
+              "id": "2612.16579",
+              "title": "REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation",
+              "authors": [
+                "Wolin Liang",
+                "Yirui Yuan",
+                "Chenxu Zhang",
+                "Zhoutou Liu",
+                "Yang Gao",
+                "Zhanpeng Jin"
+              ],
+              "abstract": "A dexterous hand can change how it holds a tool after picking it up, and tool use often requires it: a claw hammer picked for striking must be rotated in the hand before it can pry, closed scissors must be opened before cutting, and a pencil held eraser-end forward must be flipped before writing. Task-oriented grasping chooses a grasp once, before the pick; in-hand reorientation is given its goal. Neither judges whether the grasp already in the hand fits the instructed use. We study task-conditioned in-hand regrasping: given the use and the current grasp, judge whether the grasp affords the use, and if not, change it in hand. We present REUSE (REgrasping for USE) and a simulated benchmark with three tools. A vision-language model (VLM), fine-tuned on grasp states labeled by simulator predicates, makes the judgment from a third-person and a wrist view; reinforcement-learning teachers, chained backward from the final use, pick, regrasp, and use the tools; and the regrasp is distilled into a vision-language-action (VLA) policy. We test the step by the use that follows it. From grasps that a teacher delivers, using the tool directly succeeds from 50.2% of the hammer and 46.7% of the pencil starts, and always regrasping from 50.0% and 44.3%; judging first raises this to 99.7% and 89.7%, within 1.3 points of an oracle decision. The hammer is always delivered in the strike grasp, so the instruction alone decides; the pencil grasp must be read from the images, and without the wrist view the pencil falls to 42.8%. When the VLA takes the step by itself, the use succeeds from 97.0% and 75.9%. For scissors, whose regrasp is harmless when it is not needed, always opening the jaw is best (98.9% against 94.3% without the step). A general-purpose multimodal model answers 28.9% of the planner's test questions, the planner 77.1%.",
+              "categories": [
+                "cs.RO",
+                "cs.AI",
+                "cs.CV",
+                "cs.LG"
+              ],
+              "published": "2026-12-10T11:38:35Z",
+              "url": "https://arxiv.org/abs/2612.16579",
+              "pdf_url": "https://arxiv.org/pdf/2612.16579v1",
+              "comment": "10 pages, 5 figures. Supplementary material included as ancillary file",
+              "figure_url": "https://arxiv.org/html/2612.16579v1/teaser_real.png",
+              "figure_caption": "Figure 1 : Pick is not use. The grasp that picks a tool is often not the grasp that uses it. A claw hammer picked for striking must be rotated by 180 ∘ 180^{\\circ} about its handle to pry; scissors that are closed after the pick must be opened in hand before cutting; a pencil picked eraser-end first",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
+            {
+              "id": "2612.16065",
+              "title": "Hold with a Plate, Act with Two Digits: An Asymmetric Hand for Supported Dexterity",
+              "authors": [
+                "Yirui Yuan",
+                "Chenxu Zhang",
+                "Wolin Liang",
+                "Zhanpeng Jin",
+                "Yang Gao"
+              ],
+              "abstract": "Robot hand design has long been framed as a question of how many degrees of freedom a hand needs. We ask instead where the actuators should go. We identify supported dexterity: tasks in which one part of the hand holds an object steady while another part acts on it. Current hands are poorly matched to this regime. Across 59 audited hands (of 184 surveyed), five-finger designs with 6 to 22 actuators assign 50-60% of them to the middle, ring, and little fingers; yet across six human hand datasets these are the fingers whose motion is most compressible ($R^2 \\approx 0.85$ under a single shared command), whereas thumb and index motion is nearly independent. We hypothesize that, at a fixed actuator budget, concentrating independent actuation in the thumb and index finger and replacing these three fingers with an actively posed wide support preserves supported dexterity. We instantiate this hypothesis in HASP (Hold-and-Act with a Support Plate), an 11-actuator hand with a 4+4+3 allocation whose geometry is searched for thumb-index dexterity and support-based holding, report first simulation results (7 of 10 teleoperated hold-and-pull trials, against 3 and 1 for two baselines), and specify tests that could falsify it, including a predicted failure boundary at tools that require an independent middle finger.",
+              "categories": [
+                "cs.RO",
+                "cs.AI",
+                "cs.AR"
+              ],
+              "published": "2026-12-10T03:52:39Z",
+              "url": "https://arxiv.org/abs/2612.16065",
+              "pdf_url": "https://arxiv.org/pdf/2612.16065v1",
+              "comment": "6 pages, 3 figures, 4 tables. Yirui Yuan and Chenxu Zhang contributed equally and share first authorship",
+              "figure_url": "https://arxiv.org/html/2612.16065v1/task_map.png",
+              "figure_caption": "Fig. 1: Representative embodied tasks placed by dexterity and stability demand; markers give the task type. Supported dexterity (dashed) lies between grippers and high-DoF anthropomorphic hands.",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
+            {
+              "id": "2612.16033",
+              "title": "The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian",
+              "authors": [
+                "Chenxu Zhang",
+                "Yirui Yuan",
+                "Chenyang Zheng",
+                "Wolin Liang",
+                "Chen Li",
+                "Zhanpeng Jin",
+                "Yang Gao"
+              ],
+              "abstract": "Latent world models plan by predicting action outcomes, but in a new environment, physical properties such as mass and friction cannot be read from images, and predictions degrade. Existing adaptation methods can raise planning success without reliably using evidence from the current environment. We ask what a world model lacks. Analyzing trained models, we find that it lacks conditions, not laws: adjusting only the environment condition of a frozen predictor is comparable to retraining it and recovers the error reduction obtained with the true physical parameters, and the model's own local response to the condition indicates how to correct it. JaCA uses the model's Jacobian with respect to an environment latent to turn each prediction residual into a linear constraint, aggregates the constraints into a closed-form Gaussian estimate, and conditions the full nonlinear predictor on it. Training through this inference shapes the model's sensitivities for identification, without a separate context encoder or physical labels. The resulting adaptation is order-invariant and improves as evidence accumulates. Across Reacher, Two-Puck, PushT, and PointMaze, JaCA reaches mean planning success of 58.2% and 60.5% with two and four interactions, exceeding the strongest baseline by 7.9 and 9.6 points, respectively. With four interactions on Reacher, it recovers 96.6% of the prediction gain available with known physics.",
+              "categories": [
+                "cs.CV",
+                "cs.AI"
+              ],
+              "published": "2026-12-10T03:19:31Z",
+              "url": "https://arxiv.org/abs/2612.16033",
+              "pdf_url": "https://arxiv.org/pdf/2612.16033v1",
+              "comment": "34 pages, 14 figures, including Appendices A-C. Chenxu Zhang, Yirui Yuan, and Chenyang Zheng contributed equally and share first authorship",
+              "figure_url": "https://arxiv.org/html/2612.16033v1/teaser.png",
+              "figure_caption": "Figure 1 : Adaptation as physical inference. Visually identical environments can differ in hidden physics, such as the centre of mass. JaCA reads each interaction through the world model’s own Jacobian and adds it to a closed-form belief over the physical variable. As evidence accumulates, the belie",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.14496",
               "title": "PRUDENT-Nav: A Deliberative Harness for Reliable Lifelong Embodied Navigation",
@@ -9807,7 +9681,7 @@
           ]
         }
       ],
-      "total": 72
+      "total": 75
     },
     {
       "name": "工业界研究团队",
@@ -10187,65 +10061,6 @@
               "links": {
                 "project": "https://muscleman-robot.github.io"
               }
-            },
-            {
-              "id": "2610.38027",
-              "title": "METATRON: A Promptable Whole-Body Execution Layer for Humanoids",
-              "authors": [
-                "Chen Tessler",
-                "Yifeng Jiang",
-                "Alec Otto",
-                "Yi Shi",
-                "Umar Iqbal",
-                "Gal Chechik",
-                "Xue Bin Peng"
-              ],
-              "abstract": "Humanoid controllers often require task-specific training despite sharing the need for balance and whole-body coordination. We present Metatron, a promptable whole-body execution layer combining a generative base policy with a programmable skill layer. The base policy receives partial goals, collectively called a prompt, that can combine timed body-part targets, velocity commands, and style cues. It produces diverse whole-body motions consistent with these goals. Training combines motion capture, synthetic recovery trajectories, and retargeted scene-interaction motions. After training, the policy is frozen. Stateful programs called skills express task intent as prompts at each control step, drawing rough geometric sketches that the policy turns into coordinated movement. Skills are ordinary code, refined by coding agents that analyze motion data and fit compact rules without task-specific policy training. On the physical Unitree G1, one frozen checkpoint supports walking, recovery, teleoperated object pickup, and sitting on furniture. Comparative evaluations show higher reaching success and push robustness than the tested reference-tracking pipelines. The same recipe produces climbing and acrobatics on a simulated character. Metatron enables coding agents to turn learned motor capabilities into new skills through code, without further policy training.",
-              "categories": [
-                "cs.RO",
-                "cs.AI"
-              ],
-              "published": "2026-10-27T22:26:59Z",
-              "url": "https://arxiv.org/abs/2610.38027",
-              "pdf_url": "https://arxiv.org/pdf/2610.38027v1",
-              "comment": "Project page: https://research.nvidia.com/labs/par/projects/metatron/",
-              "figure_url": "https://arxiv.org/html/2610.38027v1/figures/teaser_network_compact_originals.png",
-              "figure_caption": "Fig. 1 : One frozen controller per embodiment, diverse behaviors. Partial prompts specify goals; each controller provides whole-body coordination across tasks without task-specific training. Teal and gray blocks indicate specified and unspecified goal components, respectively.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://research.nvidia.com/labs/par/projects/metatron/"
-              }
-            },
-            {
-              "id": "2610.36859",
-              "title": "ActiveAlign: Aligning Egocentric Manipulation via Active Perception",
-              "authors": [
-                "Ri-Zhao Qiu",
-                "Bowen Wen",
-                "Yifeng Jiang",
-                "Chen Tessler",
-                "Eric Heiden",
-                "Xue Bin Peng",
-                "Xiaolong Wang",
-                "Stan Birchfield",
-                "Erwin Coumans"
-              ],
-              "abstract": "Real-to-Sim-to-Real (Real2Sim2Real) enables structured world representations for planning, interpretability, and safe execution. Most existing approaches rely on passive perception, which creates real2sim gaps due to imperfect observation. Inspired by how humans perceive actively through actions, we propose ActiveAlign, a framework that leverages active perception to align the Real2Sim2Real gap from interactions. ActiveAlign introduces two complementary modules: (i) ActiveAlign-Waving, which performs hand-eye calibration by exploiting active hand motions and differentiable rendering, and (ii) ActiveAlign-Touching, which refines object alignment through tactile feedback to achieve millimeter-level precision. Together, these capabilities enable strong real2sim alignment. We demonstrate that ActiveAlign-Waving can be used to curate simulation environments for open-sourced uncalibrated robot manipulation datasets, and demonstrate on a real Unitree G1 robot that ActiveAlign enables fine manipulation of millimeter-scale objects such as pressing buttons and moving sliders.",
-              "categories": [
-                "cs.RO",
-                "cs.AI",
-                "cs.CV"
-              ],
-              "published": "2026-10-27T08:54:27Z",
-              "url": "https://arxiv.org/abs/2610.36859",
-              "pdf_url": "https://arxiv.org/pdf/2610.36859v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2610.36859v1/figs/overview_v4.png",
-              "figure_caption": "Figure 2 : Method Overview. The pipeline is separated into two stages. During the offline stage, static scene and object reconstructions are collected. During inference-time (online, real time), various real2sim modules turn RGB-D observations into structured simulation models for downstream action ",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -10728,7 +10543,7 @@
               ],
               "published": "2026-12-08T19:03:52Z",
               "url": "https://arxiv.org/abs/2612.13865",
-              "pdf_url": "https://arxiv.org/pdf/2612.13865v1",
+              "pdf_url": "https://arxiv.org/pdf/2612.13865v2",
               "comment": "",
               "figure_url": "https://arxiv.org/html/2612.13865v1/method.png",
               "figure_caption": "Figure 2 : HARP uses hindsight reflection to autonomously improve policies. FLUTE selects suitable actions at test-time. We deploy the policy to be improved, collecting experience. Then, we generate correction labels for risky or bad behaviors. The high-level policy is updated on these corrected sam",
@@ -11043,61 +10858,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2610.38027",
-              "title": "METATRON: A Promptable Whole-Body Execution Layer for Humanoids",
-              "authors": [
-                "Chen Tessler",
-                "Yifeng Jiang",
-                "Alec Otto",
-                "Yi Shi",
-                "Umar Iqbal",
-                "Gal Chechik",
-                "Xue Bin Peng"
-              ],
-              "abstract": "Humanoid controllers often require task-specific training despite sharing the need for balance and whole-body coordination. We present Metatron, a promptable whole-body execution layer combining a generative base policy with a programmable skill layer. The base policy receives partial goals, collectively called a prompt, that can combine timed body-part targets, velocity commands, and style cues. It produces diverse whole-body motions consistent with these goals. Training combines motion capture, synthetic recovery trajectories, and retargeted scene-interaction motions. After training, the policy is frozen. Stateful programs called skills express task intent as prompts at each control step, drawing rough geometric sketches that the policy turns into coordinated movement. Skills are ordinary code, refined by coding agents that analyze motion data and fit compact rules without task-specific policy training. On the physical Unitree G1, one frozen checkpoint supports walking, recovery, teleoperated object pickup, and sitting on furniture. Comparative evaluations show higher reaching success and push robustness than the tested reference-tracking pipelines. The same recipe produces climbing and acrobatics on a simulated character. Metatron enables coding agents to turn learned motor capabilities into new skills through code, without further policy training.",
-              "categories": [
-                "cs.RO",
-                "cs.AI"
-              ],
-              "published": "2026-10-27T22:26:59Z",
-              "url": "https://arxiv.org/abs/2610.38027",
-              "pdf_url": "https://arxiv.org/pdf/2610.38027v1",
-              "comment": "Project page: https://research.nvidia.com/labs/par/projects/metatron/",
-              "figure_url": "https://arxiv.org/html/2610.38027v1/figures/teaser_network_compact_originals.png",
-              "figure_caption": "Fig. 1 : One frozen controller per embodiment, diverse behaviors. Partial prompts specify goals; each controller provides whole-body coordination across tasks without task-specific training. Teal and gray blocks indicate specified and unspecified goal components, respectively.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://research.nvidia.com/labs/par/projects/metatron/"
-              }
-            },
-            {
-              "id": "2610.37951",
-              "title": "Federated Learning for Semantic Communications over Multiple Access Channels",
-              "authors": [
-                "Yalin E. Sagduyu",
-                "Tugba Erpek",
-                "Yi Shi"
-              ],
-              "abstract": "This paper presents a federated learning (FL) framework for semantic communication (SemCom) over the multiple access channel (MAC), where multiple distributed transmitters simultaneously convey semantic information to a common receiver using end-to-end learned semantic representations. Semantic feature extraction, compression, wireless transmission, and semantic inference are jointly optimized through FL-based SemCom. Unlike conventional SemCom systems that train users independently, simultaneous semantic transmissions over the MAC enable concurrent training of multiple transmitters within the same transmission interval, thereby reducing training overhead and channel usage. Federated semantic aggregation is incorporated with shared and personalized encoder components, allowing transmitters with limited local training data to benefit from semantic representations learned from transmitters possessing larger datasets while preserving local adaptation. Evaluated using the CIFAR-10 dataset over fading channels, the proposed approach maintains high semantic inference accuracy under shared wireless access and significantly improves performance under severe data imbalance. In the meantime, simultaneous semantic transmissions can significantly reduce training overhead while preserving robust semantic performance across distributed transmitters with heterogeneous local datasets. These results highlight the potential of combining FL and SemCom to support scalable and communication-efficient edge intelligence in future wireless networks.",
-              "categories": [
-                "cs.IT",
-                "cs.DC",
-                "cs.LG",
-                "cs.NI",
-                "eess.SP"
-              ],
-              "published": "2026-10-27T20:36:42Z",
-              "url": "https://arxiv.org/abs/2610.37951",
-              "pdf_url": "https://arxiv.org/pdf/2610.37951v1",
-              "comment": "",
-              "figure_url": "thumbs/2610.37951.jpg",
-              "figure_caption": "论文首页预览",
-              "figure_source": "pdf",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -11188,7 +10948,7 @@
           "papers": []
         }
       ],
-      "total": 29
+      "total": 25
     },
     {
       "name": "Hiking in the Wild / Project Instinct 合作作者",
@@ -11560,39 +11320,7 @@
         },
         {
           "name": "Cunxi Dai",
-          "papers": [
-            {
-              "id": "2610.36539",
-              "title": "CARD: Contact-Anchored Retargeting for Dexterous Manipulation",
-              "authors": [
-                "Cunxi Dai",
-                "Botao He",
-                "Francois R Hogan",
-                "Wei Pan",
-                "Rao Fu",
-                "Wen-Han Hsieh",
-                "Ruoshi Liu",
-                "Jitendra Malik",
-                "Guanya Shi",
-                "Akash Sharma"
-              ],
-              "abstract": "Humans are dexterous, but traditional data collection paradigms such as teleoperation, kinesthetic teaching, and wearable exoskeletons force humans to act through the robot embodiment, bottlenecking their dexterity. Retargeting can avoid this. However, existing methods purely translate kinematics and ignore the real-world contact dynamics essential for task success. We present CARD: Contact-Anchored Retargeting for Dexterous Manipulation, a simulator and object-free framework that retargets human demonstrations to robot actions by explicitly preserving contact force targets. CARD unifies human data sources including video, motion capture, and tactile gloves via a shared hand--contact representation and generates explicit contact force targets in addition to kinematics. To maintain these contact targets during hardware open-loop replay, CARD also introduces a tactile tracking controller. For video which does not contain an explicit tactile source, we present Vid-HACO, our video-to-contact model that sets a new state of the art. Across our video, glove, motion-capture data and the GRAB dataset, CARD maintains contact on $43$--$78%$ of contact frames, while kinematic and object-aware retargeting methods maintain contact on $<10%$ and $22.5%$ of the frames respectively. Further, integrating our formulation into physics-based retargeting improves strict task success from 12% to 32% on GRAB dataset. Finally, we show that our tactile tracker is critical to reproduce demonstrated forces during hardware replay. These results establish that contact preservation via CARD is a scalable interface for transferring human dexterity to robots.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-27T02:51:20Z",
-              "url": "https://arxiv.org/abs/2610.36539",
-              "pdf_url": "https://arxiv.org/pdf/2610.36539v2",
-              "comment": "Project webpage: https://card-retargeting.github.io/",
-              "figure_url": "https://arxiv.org/html/2610.36539v1/fig_source_data.png",
-              "figure_caption": "Figure 2 : CARD overview. Video, glove, and motion capture are converted into a unified hand–contact representation, a MANO mesh with one contact force target per semantic link ( Sec. 3.1 ). Geometric initialization maps human joint angles to the robot skeleton, followed by contact-anchored retarget",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://card-retargeting.github.io/"
-              }
-            }
-          ]
+          "papers": []
         },
         {
           "name": "Anssi Kanervisto",
@@ -12391,42 +12119,11 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2610.36539",
-              "title": "CARD: Contact-Anchored Retargeting for Dexterous Manipulation",
-              "authors": [
-                "Cunxi Dai",
-                "Botao He",
-                "Francois R Hogan",
-                "Wei Pan",
-                "Rao Fu",
-                "Wen-Han Hsieh",
-                "Ruoshi Liu",
-                "Jitendra Malik",
-                "Guanya Shi",
-                "Akash Sharma"
-              ],
-              "abstract": "Humans are dexterous, but traditional data collection paradigms such as teleoperation, kinesthetic teaching, and wearable exoskeletons force humans to act through the robot embodiment, bottlenecking their dexterity. Retargeting can avoid this. However, existing methods purely translate kinematics and ignore the real-world contact dynamics essential for task success. We present CARD: Contact-Anchored Retargeting for Dexterous Manipulation, a simulator and object-free framework that retargets human demonstrations to robot actions by explicitly preserving contact force targets. CARD unifies human data sources including video, motion capture, and tactile gloves via a shared hand--contact representation and generates explicit contact force targets in addition to kinematics. To maintain these contact targets during hardware open-loop replay, CARD also introduces a tactile tracking controller. For video which does not contain an explicit tactile source, we present Vid-HACO, our video-to-contact model that sets a new state of the art. Across our video, glove, motion-capture data and the GRAB dataset, CARD maintains contact on $43$--$78%$ of contact frames, while kinematic and object-aware retargeting methods maintain contact on $<10%$ and $22.5%$ of the frames respectively. Further, integrating our formulation into physics-based retargeting improves strict task success from 12% to 32% on GRAB dataset. Finally, we show that our tactile tracker is critical to reproduce demonstrated forces during hardware replay. These results establish that contact preservation via CARD is a scalable interface for transferring human dexterity to robots.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-27T02:51:20Z",
-              "url": "https://arxiv.org/abs/2610.36539",
-              "pdf_url": "https://arxiv.org/pdf/2610.36539v2",
-              "comment": "Project webpage: https://card-retargeting.github.io/",
-              "figure_url": "https://arxiv.org/html/2610.36539v1/fig_source_data.png",
-              "figure_caption": "Figure 2 : CARD overview. Video, glove, and motion capture are converted into a unified hand–contact representation, a MANO mesh with one contact force target per semantic link ( Sec. 3.1 ). Geometric initialization maps human joint angles to the robot skeleton, followed by contact-anchored retarget",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://card-retargeting.github.io/"
-              }
             }
           ]
         }
       ],
-      "total": 18
+      "total": 16
     },
     {
       "name": "RGMT 合作作者",
@@ -12647,6 +12344,52 @@
         {
           "name": "Chi Zhang",
           "papers": [
+            {
+              "id": "2612.17277",
+              "title": "DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection",
+              "authors": [
+                "Qianqi Yan",
+                "Richard Y. Chen",
+                "Chi Zhang",
+                "Daniel Cociorva",
+                "Xin Eric Wang"
+              ],
+              "abstract": "Generative AI has turned document forgery from a craft into a commodity: an amount, a date or a name can be rewritten in the page's own font while every other pixel stays untouched. We argue that measuring forensics in the generative era requires twins: a forged page that differs from a genuine page only by the edits. We present DocTwin, a paired and factorized dataset and evaluation framework built on this principle with 32k/3.7k/7.6k train/val/test samples. DocTwin spans six public corpora of receipts, invoices, multilingual forms and technical documents and three attack scopes, from one spliced field through coupled, semantically consistent edits to a whole regenerated page. One unified evaluation harness asks state-of-the-art vision detectors, general MLLMs and forensics-tuned MLLMs the same questions on the same items: whether the page was altered and which field was, so the two model families can be compared directly on detection and localization. Across twelve zero-shot models, generative document forgery is unsolved: vision detectors are near chance at the page level, and the strongest MLLM flags one genuine page in three. Training on DocTwin lifts both families. A compact vision detector trained on it reaches 0.87 AUC against 0.77 for the best zero-shot model Claude Opus 5, at a fifth of its false-alarm rate (6% against 33%); fine-tuning on the same pages lifts Qwen3-VL-8B from 41% to 75% localization accuracy, above every zero-shot MLLM. As training data, DocTwin carries further than an existing generative training set: at equal size, a detector trained on DocTwin transfers to AIForge-Doc, an outside dataset forged with two unseen generators, while one trained on AIForge-Doc's own training split is at chance on DocTwin.",
+              "categories": [
+                "cs.CV",
+                "cs.AI"
+              ],
+              "published": "2026-12-10T18:44:12Z",
+              "url": "https://arxiv.org/abs/2612.17277",
+              "pdf_url": "https://arxiv.org/pdf/2612.17277v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.17277v1/teaser.png",
+              "figure_caption": "Figure 1: Overview of DocTwin. Paired construction creates forged twins of real documents under three controlled attack scopes: whole-page regeneration (F1), single-field splicing (F2), and semantically consistent coupled edits (F3). Frozen edit plans enable matched comparisons across generators, wh",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
+            {
+              "id": "2612.17065",
+              "title": "CurlScore: Non-Conservative Geometry for OOD Detection in Diffusion Models",
+              "authors": [
+                "Chi Zhang",
+                "Wei Wang"
+              ],
+              "abstract": "Out-of-distribution (OOD) detection with the pre-trained diffusion model is attractive since it requires neither data labels nor OOD data. However, how to extract a reliable OOD signal from such models remains an open question. Existing methods construct OOD scores from likelihoods, reconstruction errors, or the spectrum of the score Jacobian, reading the learned log-density through its value, gradient, or curvature. However, all of them treat the score as a gradient field, an unenforced property that the diffusion model inherits only where the ID data provides sufficient coverage. Motivated by this intuition, we propose CurlScore, a training-free OOD score given by the largest singular value of the skew-symmetric part of the score Jacobian and estimated with a matrix-free power iteration. Extensive experiments demonstrate that our method achieves state-of-the-art performance on various OOD benchmarks. Moreover, we provide comprehensive ablation studies and theoretical analyses to elucidate the underlying mechanism of our method.",
+              "categories": [
+                "cs.CV"
+              ],
+              "published": "2026-12-10T16:41:21Z",
+              "url": "https://arxiv.org/abs/2612.17065",
+              "pdf_url": "https://arxiv.org/pdf/2612.17065v1",
+              "comment": "Accepted at AAAI 2027. Extended version with a technical appendix",
+              "figure_url": "https://arxiv.org/html/2612.17065v1/teaser.png",
+              "figure_caption": "Figure 1: Overview of our CurlScore . (1) The Jacobian of the learned score uniquely decomposes into a symmetric part S θ S_{\\theta} and a skew-symmetric part A θ A_{\\theta} . Our OOD signal lives in the latter, which is exactly the zero matrix for the ideal ID score (Remark 1 ), and remains provabl",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.12808",
               "title": "vEM-Bench: An End-to-End Agent Benchmark for Cellular Ultrastructure Analysis from Voxels to Conclusions",
@@ -13805,66 +13548,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.06343",
-              "title": "Prism: Bidirectional Self-Teaching for Unified Multimodal Models",
-              "authors": [
-                "Peng Zhang",
-                "Qian Chen",
-                "Xianyin Zhang",
-                "Yimin Tian",
-                "Ruite Fei",
-                "Dongyi Lv",
-                "Lifan Guo",
-                "Chi Zhang",
-                "Shuai Liu"
-              ],
-              "abstract": "Unified Multimodal Models (UMMs) aim to support visual understanding and generation within a single model. Existing post-training methods either use understanding as a fixed teacher to improve generation, or rely on ground-truth trajectories to supervise both understanding and generation. Prism instead derives bidirectional supervision from self-generated interleaved rollouts, constructing training targets according to the reliability of their text and image chains. We propose Prism, a bidirectional self-teaching post-training method for UMMs. Like a prism decomposing mixed light, Prism decouples a coupled interleaved trajectory into a text chain and an image chain, assesses the reliability of each chain, and constructs a corresponding training target from their reliability states. Experiments on both SenseNova-U1 and BAGEL show that Prism improves both understanding and generation. On the generation side, GenEval improves from 85.8 to 89.2 (+3.4), and DPG improves from 86.1 to 87.3 (+1.2) on SenseNova-U1. On the understanding side, the total MME score improves from 2282.6 to 2311.6, and MMVP improves from 58.0 to 62.0. Consistent improvements are observed on BAGEL. These results highlight that Prism enables coordinated improvements in generation and understanding by constructing reliability-guided self-training targets from self-generated trajectories, without relying on an external verifier or externally annotated corrected trajectories during target construction. Code is available at https://github.com/aliyun/qwen-dianjin/tree/master/DianJin-Prism.",
-              "categories": [
-                "cs.CV",
-                "cs.AI"
-              ],
-              "published": "2026-11-04T11:05:07Z",
-              "url": "https://arxiv.org/abs/2611.06343",
-              "pdf_url": "https://arxiv.org/pdf/2611.06343v2",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.06343v2/1_cropped.png",
-              "figure_caption": "Figure 1: Capabilities of Prism. Prism improves both understanding and generation through self-teaching on interleaved text-image trajectories. The base model shows redundant steps on step 2 in the cooking tutorial, while Prism produces a coherent and correct tutorial. It also improves performance o",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "code": "https://github.com/aliyun/qwen-dianjin/tree/master/DianJin-Prism"
-              }
-            },
-            {
-              "id": "2611.04711",
-              "title": "Cycle WAM: Coupling Action and Video through Cycle Consistency",
-              "authors": [
-                "Qinglin Yang",
-                "Jiepeng Wang",
-                "Yuxing Huang",
-                "Haibin Huang",
-                "Kai Xu",
-                "Chi Zhang",
-                "Ruizhen Hu",
-                "Xuelong Li"
-              ],
-              "abstract": "Recent advances in video modeling have driven substantial progress in world action models (WAMs). Existing approaches exploit pretrained video priors by decoding actions from latent representations or inferring them from generated videos. The underlying link is causal: robot actions produce changes in the scene, and video observations of these changes provide evidence for inferring the actions that produced them. However, existing training formulations do not by themselves ensure that actions and their predicted visual consequences are consistent, potentially limiting the use of pretrained capabilities. We treat video and action as paired modalities linked by this causal relationship and learn their correspondence through a unified training framework designed to better exploit pretrained video priors. Cycle WAM first augments video-action co-training with bidirectional conversion to reinforce cross-modal correspondence and recover forward and inverse dynamics. It then introduces a differentiable cycle-reconstruction objective to further couple the two mappings. The resulting model supports both forward and inverse dynamics, with the potential to improve performance through more effective use of pretrained video priors. Cycle WAM achieves state-of-the-art performance among comparable methods on LIBERO-Pro and substantially improves DreamZero on DROID. Comparisons with UWM characterize its inverse-dynamics performance and show sharper visual detail in the displayed forward-dynamics predictions.",
-              "categories": [
-                "cs.CV",
-                "cs.AI",
-                "cs.RO"
-              ],
-              "published": "2026-11-03T11:33:51Z",
-              "url": "https://arxiv.org/abs/2611.04711",
-              "pdf_url": "https://arxiv.org/pdf/2611.04711v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.04711v1/forward_dynamics.png",
-              "figure_caption": "Fig. 3: Forward-dynamics examples on LIBERO: GT, UWM, and Cycle WAM (left to right), with two views per panel. Cycle WAM retains sharper boundaries, but object placement and view composition still differ from GT.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -14777,35 +14460,6 @@
                 "code": "https://github.com/SSRand/From-Lookups-to-Lessons",
                 "project": "https://huggingface.co/RandHan/ResMem-Mistral-7B-v0.3"
               }
-            },
-            {
-              "id": "2610.36801",
-              "title": "API-TAIL: Detecting Model Substitution in LLM APIs through Temperature-Aligned Likelihood Tails",
-              "authors": [
-                "Haocheng Mei",
-                "Yuchuan Tian",
-                "Ye Yuan",
-                "Chao Xu",
-                "Allen Chen",
-                "Kai Han",
-                "Yunhe Wang"
-              ],
-              "abstract": "Commercial language model APIs return only text, allowing a provider to cut costs by quietly routing a fraction of user requests to a cheaper substitute model while billing for the advertised one. Detecting such partial substitution is challenging because honest providers also alter the output distribution through undocumented decoding and serving choices, such as temperature scaling, sampling truncation, repetition and presence penalties, and default system prompts, forcing an audit to test against a composite null of legitimate configurations rather than a single reference. Our key insight is that these legitimate variations primarily shift response typicality across the entire batch, whereas partial substitution injects individual responses that remain anomalous under the claimed model. Building on this, we introduce API-TAIL, a typicality audit that first absorbs batch-level shifts by aligning a single effective temperature to center standardized surprisal scores across the audited batch, and then flags the endpoint if the number of remaining tail responses exceeds a threshold calibrated across legitimate configurations. Evaluated on real-world API responses and constructed substitution mixtures, API-TAIL controls false alarms across diverse honest providers and detects low-rate partial substitution with a small query budget. Under a common composite calibration, it outperforms the adapted rank- and MMD-based audit baselines.",
-              "categories": [
-                "cs.LG",
-                "cs.CL"
-              ],
-              "published": "2026-10-27T08:04:04Z",
-              "url": "https://arxiv.org/abs/2610.36801",
-              "pdf_url": "https://arxiv.org/pdf/2610.36801v2",
-              "comment": "Project page: https://github.com/TokenRhythm/API-TAIL",
-              "figure_url": "thumbs/2610.36801.jpg",
-              "figure_caption": "论文首页预览",
-              "figure_source": "pdf",
-              "video_url": null,
-              "links": {
-                "code": "https://github.com/TokenRhythm/API-TAIL"
-              }
             }
           ]
         },
@@ -15076,33 +14730,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2610.36477",
-              "title": "Proposing Better Rollouts for On-Policy Distillation",
-              "authors": [
-                "Sirui Chen",
-                "Yunzhe Qi",
-                "Haobo Xu",
-                "Jiaru Zou",
-                "Mengting Ai",
-                "Zihao Li",
-                "Jingrui He"
-              ],
-              "abstract": "On-policy distillation (OPD) improves language-model post-training by letting the student learn from its own sampled trajectories under teacher supervision, aligning the training process with inference-time behavior. However, the rollout policy in OPD is usually treated as fixed: each round samples directly from the current student. We show that this choice can create a compounding teacher--student mismatch, because it requires the teacher to provide effective supervision on whichever trajectories the student samples, including ones less reachable by the teacher itself. On such trajectories, teacher supervision can become noisy or even misleading, leading to undesirable student patterns such as repetition. Moreover, since the updated student in turn defines the rollout policy of subsequent rounds, these patterns persist and potentially amplify over training. This failure mode suggests that improving OPD requires treating the rollout policy itself as an optimization target, rather than only modifying the distillation objective. We propose Mixture Proposal On-Policy Distillation (MPOPD), which derives a student-anchored, teacher-guided rollout distribution from a local trust-region objective based on relative teacher support. The resulting target is a geometric mixture of the student and teacher policies, and we introduce a proposal policy that approximates this mixture, enabling rollout generation in a single forward pass. Experiments on 16 math, knowledge, and medical reasoning benchmarks show consistent gains over OPD and recent variants. On math reasoning, our method improves average accuracy by 6.91 over OPD on Qwen3-4B-Base while reducing average generation length by 41%, suggesting that rollout policy design provides an effective way to improve OPD.",
-              "categories": [
-                "cs.LG",
-                "cs.AI"
-              ],
-              "published": "2026-10-27T01:33:51Z",
-              "url": "https://arxiv.org/abs/2610.36477",
-              "pdf_url": "https://arxiv.org/pdf/2610.36477v2",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2610.36477v2/main.png",
-              "figure_caption": "Figure 2 : Overview of MPOPD . Left: Standard on-policy distillation suffers from compounding teacher–student mismatch, where student rollouts continuously drift beyond the teacher-reachable region and receive unreliable supervision. Right: MPOPD derives a tilted target as a geometric mixture of the",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -15151,7 +14778,49 @@
         },
         {
           "name": "Jiefeng Li",
-          "papers": []
+          "papers": [
+            {
+              "id": "2612.15683",
+              "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+              "authors": [
+                "Daniel Zou",
+                "Shalin Jain",
+                "Xianghui Xie",
+                "Ziqiang Huang",
+                "Hang Qiu",
+                "Umar Iqbal",
+                "Jiefeng Li",
+                "Jingrui Yu",
+                "Aleksandr Efitorov",
+                "Xinghao Zhu",
+                "Huihua Zhao",
+                "Jan Kautz",
+                "Yan Chang",
+                "Soha Pouya",
+                "Stan Birchfield",
+                "Hesam Rabeti",
+                "Bowen Wen"
+              ],
+              "abstract": "Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move. Existing 4D HOI datasets, however, remain small, because they rely on markers, wearable sensors, or manual annotation. We introduce FORM-HOI, a large-scale 4D HOI dataset captured without markers or wearable sensors, with 43.6 hours of multiview stereo video of 50 subjects interacting with 96 everyday objects. An automatic pipeline annotates the recordings by fusing per-view predictions of vision foundation models into whole-body motion and metric 6-DoF object trajectories. Automated checks and a lightweight human review then flag failure segments without changing any pose. Against marker-based motion capture, the annotations reach centimeter-level accuracy. We further retarget the interactions onto a humanoid robot and learn loco-manipulation policies in physics simulation, yielding successful policy trajectories for every object. Training with FORM-HOI improves the cross-domain generalization of 4D HOI reconstruction and motion forecasting methods. It also makes humanoid policy learning substantially more reliable. Project page: https://nvidia-isaac.github.io/FORM-HOI/",
+              "categories": [
+                "cs.CV",
+                "cs.AI",
+                "cs.GR",
+                "cs.RO"
+              ],
+              "published": "2026-12-09T19:01:28Z",
+              "url": "https://arxiv.org/abs/2612.15683",
+              "pdf_url": "https://arxiv.org/pdf/2612.15683v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.15683v1/pipeline.png",
+              "figure_caption": "Figure 2 : Per-clip annotation pipeline. Given four synchronized stereo videos, a metric object mesh, and a text prompt naming the object, we annotate the person and the object separately. Detectron2 [ 71 ] and SAM [ 52 , 7 ] segment the person, and SAM3D-Body [ 85 ] predicts per-view MHR [ 15 ] par",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://nvidia-isaac.github.io/FORM-HOI/"
+              }
+            }
+          ]
         },
         {
           "name": "David Minor",
@@ -15529,6 +15198,47 @@
           "name": "Jan Kautz",
           "papers": [
             {
+              "id": "2612.15683",
+              "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+              "authors": [
+                "Daniel Zou",
+                "Shalin Jain",
+                "Xianghui Xie",
+                "Ziqiang Huang",
+                "Hang Qiu",
+                "Umar Iqbal",
+                "Jiefeng Li",
+                "Jingrui Yu",
+                "Aleksandr Efitorov",
+                "Xinghao Zhu",
+                "Huihua Zhao",
+                "Jan Kautz",
+                "Yan Chang",
+                "Soha Pouya",
+                "Stan Birchfield",
+                "Hesam Rabeti",
+                "Bowen Wen"
+              ],
+              "abstract": "Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move. Existing 4D HOI datasets, however, remain small, because they rely on markers, wearable sensors, or manual annotation. We introduce FORM-HOI, a large-scale 4D HOI dataset captured without markers or wearable sensors, with 43.6 hours of multiview stereo video of 50 subjects interacting with 96 everyday objects. An automatic pipeline annotates the recordings by fusing per-view predictions of vision foundation models into whole-body motion and metric 6-DoF object trajectories. Automated checks and a lightweight human review then flag failure segments without changing any pose. Against marker-based motion capture, the annotations reach centimeter-level accuracy. We further retarget the interactions onto a humanoid robot and learn loco-manipulation policies in physics simulation, yielding successful policy trajectories for every object. Training with FORM-HOI improves the cross-domain generalization of 4D HOI reconstruction and motion forecasting methods. It also makes humanoid policy learning substantially more reliable. Project page: https://nvidia-isaac.github.io/FORM-HOI/",
+              "categories": [
+                "cs.CV",
+                "cs.AI",
+                "cs.GR",
+                "cs.RO"
+              ],
+              "published": "2026-12-09T19:01:28Z",
+              "url": "https://arxiv.org/abs/2612.15683",
+              "pdf_url": "https://arxiv.org/pdf/2612.15683v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.15683v1/pipeline.png",
+              "figure_caption": "Figure 2 : Per-clip annotation pipeline. Given four synchronized stereo videos, a metric object mesh, and a text prompt naming the object, we annotate the person and the object separately. Detectron2 [ 71 ] and SAM [ 52 , 7 ] segment the person, and SAM3D-Body [ 85 ] predicts per-view MHR [ 15 ] par",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://nvidia-isaac.github.io/FORM-HOI/"
+              }
+            },
+            {
               "id": "2612.15445",
               "title": "Training LLMs to Guide Research by Studying AI Research Papers",
               "authors": [
@@ -15694,6 +15404,47 @@
           "name": "Yan Chang",
           "papers": [
             {
+              "id": "2612.15683",
+              "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+              "authors": [
+                "Daniel Zou",
+                "Shalin Jain",
+                "Xianghui Xie",
+                "Ziqiang Huang",
+                "Hang Qiu",
+                "Umar Iqbal",
+                "Jiefeng Li",
+                "Jingrui Yu",
+                "Aleksandr Efitorov",
+                "Xinghao Zhu",
+                "Huihua Zhao",
+                "Jan Kautz",
+                "Yan Chang",
+                "Soha Pouya",
+                "Stan Birchfield",
+                "Hesam Rabeti",
+                "Bowen Wen"
+              ],
+              "abstract": "Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move. Existing 4D HOI datasets, however, remain small, because they rely on markers, wearable sensors, or manual annotation. We introduce FORM-HOI, a large-scale 4D HOI dataset captured without markers or wearable sensors, with 43.6 hours of multiview stereo video of 50 subjects interacting with 96 everyday objects. An automatic pipeline annotates the recordings by fusing per-view predictions of vision foundation models into whole-body motion and metric 6-DoF object trajectories. Automated checks and a lightweight human review then flag failure segments without changing any pose. Against marker-based motion capture, the annotations reach centimeter-level accuracy. We further retarget the interactions onto a humanoid robot and learn loco-manipulation policies in physics simulation, yielding successful policy trajectories for every object. Training with FORM-HOI improves the cross-domain generalization of 4D HOI reconstruction and motion forecasting methods. It also makes humanoid policy learning substantially more reliable. Project page: https://nvidia-isaac.github.io/FORM-HOI/",
+              "categories": [
+                "cs.CV",
+                "cs.AI",
+                "cs.GR",
+                "cs.RO"
+              ],
+              "published": "2026-12-09T19:01:28Z",
+              "url": "https://arxiv.org/abs/2612.15683",
+              "pdf_url": "https://arxiv.org/pdf/2612.15683v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.15683v1/pipeline.png",
+              "figure_caption": "Figure 2 : Per-clip annotation pipeline. Given four synchronized stereo videos, a metric object mesh, and a text prompt naming the object, we annotate the person and the object separately. Detectron2 [ 71 ] and SAM [ 52 , 7 ] segment the person, and SAM3D-Body [ 85 ] predicts per-view MHR [ 15 ] par",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://nvidia-isaac.github.io/FORM-HOI/"
+              }
+            },
+            {
               "id": "2612.04937",
               "title": "ArticuLatent: Grounding Articulation in Generative Latent Space",
               "authors": [
@@ -15751,6 +15502,47 @@
         {
           "name": "Umar Iqbal",
           "papers": [
+            {
+              "id": "2612.15683",
+              "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+              "authors": [
+                "Daniel Zou",
+                "Shalin Jain",
+                "Xianghui Xie",
+                "Ziqiang Huang",
+                "Hang Qiu",
+                "Umar Iqbal",
+                "Jiefeng Li",
+                "Jingrui Yu",
+                "Aleksandr Efitorov",
+                "Xinghao Zhu",
+                "Huihua Zhao",
+                "Jan Kautz",
+                "Yan Chang",
+                "Soha Pouya",
+                "Stan Birchfield",
+                "Hesam Rabeti",
+                "Bowen Wen"
+              ],
+              "abstract": "Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move. Existing 4D HOI datasets, however, remain small, because they rely on markers, wearable sensors, or manual annotation. We introduce FORM-HOI, a large-scale 4D HOI dataset captured without markers or wearable sensors, with 43.6 hours of multiview stereo video of 50 subjects interacting with 96 everyday objects. An automatic pipeline annotates the recordings by fusing per-view predictions of vision foundation models into whole-body motion and metric 6-DoF object trajectories. Automated checks and a lightweight human review then flag failure segments without changing any pose. Against marker-based motion capture, the annotations reach centimeter-level accuracy. We further retarget the interactions onto a humanoid robot and learn loco-manipulation policies in physics simulation, yielding successful policy trajectories for every object. Training with FORM-HOI improves the cross-domain generalization of 4D HOI reconstruction and motion forecasting methods. It also makes humanoid policy learning substantially more reliable. Project page: https://nvidia-isaac.github.io/FORM-HOI/",
+              "categories": [
+                "cs.CV",
+                "cs.AI",
+                "cs.GR",
+                "cs.RO"
+              ],
+              "published": "2026-12-09T19:01:28Z",
+              "url": "https://arxiv.org/abs/2612.15683",
+              "pdf_url": "https://arxiv.org/pdf/2612.15683v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.15683v1/pipeline.png",
+              "figure_caption": "Figure 2 : Per-clip annotation pipeline. Given four synchronized stereo videos, a metric object mesh, and a text prompt naming the object, we annotate the person and the object separately. Detectron2 [ 71 ] and SAM [ 52 , 7 ] segment the person, and SAM3D-Body [ 85 ] predicts per-view MHR [ 15 ] par",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://nvidia-isaac.github.io/FORM-HOI/"
+              }
+            },
             {
               "id": "2611.38893",
               "title": "MultiControl: A Geometry-Aware Multi-Agent Egocentric Video World Model with 3D Full-Body Pose Control",
@@ -15819,35 +15611,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2610.38027",
-              "title": "METATRON: A Promptable Whole-Body Execution Layer for Humanoids",
-              "authors": [
-                "Chen Tessler",
-                "Yifeng Jiang",
-                "Alec Otto",
-                "Yi Shi",
-                "Umar Iqbal",
-                "Gal Chechik",
-                "Xue Bin Peng"
-              ],
-              "abstract": "Humanoid controllers often require task-specific training despite sharing the need for balance and whole-body coordination. We present Metatron, a promptable whole-body execution layer combining a generative base policy with a programmable skill layer. The base policy receives partial goals, collectively called a prompt, that can combine timed body-part targets, velocity commands, and style cues. It produces diverse whole-body motions consistent with these goals. Training combines motion capture, synthetic recovery trajectories, and retargeted scene-interaction motions. After training, the policy is frozen. Stateful programs called skills express task intent as prompts at each control step, drawing rough geometric sketches that the policy turns into coordinated movement. Skills are ordinary code, refined by coding agents that analyze motion data and fit compact rules without task-specific policy training. On the physical Unitree G1, one frozen checkpoint supports walking, recovery, teleoperated object pickup, and sitting on furniture. Comparative evaluations show higher reaching success and push robustness than the tested reference-tracking pipelines. The same recipe produces climbing and acrobatics on a simulated character. Metatron enables coding agents to turn learned motor capabilities into new skills through code, without further policy training.",
-              "categories": [
-                "cs.RO",
-                "cs.AI"
-              ],
-              "published": "2026-10-27T22:26:59Z",
-              "url": "https://arxiv.org/abs/2610.38027",
-              "pdf_url": "https://arxiv.org/pdf/2610.38027v1",
-              "comment": "Project page: https://research.nvidia.com/labs/par/projects/metatron/",
-              "figure_url": "https://arxiv.org/html/2610.38027v1/figures/teaser_network_compact_originals.png",
-              "figure_caption": "Fig. 1 : One frozen controller per embodiment, diverse behaviors. Partial prompts specify goals; each controller provides whole-body coordination across tasks without task-specific training. Teal and gray blocks indicate specified and unspecified goal components, respectively.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://research.nvidia.com/labs/par/projects/metatron/"
-              }
             }
           ]
         },
@@ -16253,7 +16016,7 @@
           ]
         }
       ],
-      "total": 52
+      "total": 53
     }
   ]
 }
