@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-16T02:39:13+00:00",
+  "updated": "2026-12-16T17:35:25+00:00",
   "day": "2026-12-16",
   "days_back": 45,
-  "total": 343,
+  "total": 349,
   "labs": [
     {
       "name": "UC Berkeley",
@@ -647,53 +647,6 @@
               "links": {
                 "project": "https://yewr.github.io/epo"
               }
-            },
-            {
-              "id": "2611.01560",
-              "title": "Democratizing Robot-Use Agents: A Unified Harness with Open Models",
-              "authors": [
-                "Jiarui Yuan",
-                "Yuxin Zuo",
-                "Xiaoyu Huang",
-                "Wenbo Zhang",
-                "Kwanyoung Park",
-                "Junlin Yang",
-                "Tianxiang Zhang",
-                "Ruoqu Chen",
-                "Yutao Ouyang",
-                "Bingxiang He",
-                "Xingtai Lv",
-                "Hongjin Wu",
-                "Jiajun Liu",
-                "Jiahao Zhao",
-                "Tianwei Luo",
-                "Haozhan Li",
-                "Cheng Qian",
-                "Jiaxin Ge",
-                "Huan-ang Gao",
-                "Kaisen Yang",
-                "Jiaqi Deng",
-                "Qixin Xu",
-                "Siqiao Huang",
-                "Bowen Zhou",
-                "Mengdi Xu",
-                "Zhiyuan Liu",
-                "Pieter Abbeel",
-                "Ning Ding"
-              ],
-              "abstract": "Robot-use Agents (RUAs) have shown promising zero-shot manipulation capabilities, but reliance on frontier, proprietary models limits research into further training. To democratize RUA research, we introduce uni-robot-agent, a unified harness for competitive open-weight robot use that supports further training. Without privileged inputs, an out-of-the-box Qwen3.8-Flash-Next achieves a RoboDojo Score of 31.39, surpassing the published GPT-6 Astra-RoboProbe result of 28.97 and many VLA/WAM baselines, and performs competitively on 19 real-world tasks. Our analysis across model generations, families, and sizes links effective robot use to four general capabilities, suggesting that future RUA training should develop them jointly.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-11-01T04:32:23Z",
-              "url": "https://arxiv.org/abs/2611.01560",
-              "pdf_url": "https://arxiv.org/pdf/2611.01560v2",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.01560v2/figs/overview/overview.png",
-              "figure_caption": "Figure 1 : uni-robot-agent: results and system overview. Top: shared tools, execution, and feedback connect models to environment adapters, supporting generalizable agentic training across environments. Bottom: Simulation and real-world scores.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -1060,6 +1013,66 @@
         {
           "name": "Jitendra Malik",
           "papers": [
+            {
+              "id": "2612.25045",
+              "title": "NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models",
+              "authors": [
+                "Zeyu Jiang",
+                "Xinhao Liu",
+                "Yubin Kuang",
+                "Yunsheng Tian",
+                "Jiayuan Mao",
+                "Jitendra Malik",
+                "Chen Feng"
+              ],
+              "abstract": "Vision-language models (VLMs) are increasingly used for robot navigation, yet evaluating them in the open world remains difficult: indoor simulations lack real-world visual complexity, real-robot trials are costly to scale, and episode-level success rates hide individual decision errors. We introduce NavMoments, a benchmark that decomposes navigation into step-level decisions across three core questions: where the robot can go now, where it should go next, and whether it remains on track. NavMoments spans six tasks and over 10K questions drawn from both real-world recordings and indoor simulators. To evaluate open-ended path planning without relying on reference trajectories, we annotate about 20K real frames with layered image-space masks of traversable terrain, embodiment-specific obstacles, and occluded ground. Evaluating sixteen proprietary and open-weight VLMs, we find that while simulation broadly preserves model rankings, it obscures critical failure modes that emerge on real footage. In real scenes, only six models outperform image-blind baselines across all tasks, and the strongest open-weight models still trail leading proprietary ones by 14 to 38 percentage points. Even the top-performing models frequently fail on partially occluded paths and need an estimated 6 to 110 seconds per decision, highlighting challenges in accurate open-world reasoning and real-time deployment.",
+              "categories": [
+                "cs.CV",
+                "cs.RO"
+              ],
+              "published": "2026-12-15T18:25:14Z",
+              "url": "https://arxiv.org/abs/2612.25045",
+              "pdf_url": "https://arxiv.org/pdf/2612.25045v1",
+              "comment": "48 pages, including appendix. Project page: https://navmoments.github.io",
+              "figure_url": "https://arxiv.org/html/2612.25045v1/tasks.png",
+              "figure_caption": "Figure 2 : Example questions and ground-truth answer keys across the six tasks. Present: layered traversable masks with a legal model-drawn path (top, dashed where occluded) and a candidate path judged for both embodiments (bottom). Future: identifying true visual frontiers among boundary segments (",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://navmoments.github.io"
+              }
+            },
+            {
+              "id": "2612.23888",
+              "title": "INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real",
+              "authors": [
+                "Sunshine Jiang",
+                "Shuo Cheng",
+                "Francois Robert Hogan",
+                "Matthew Chang",
+                "Tingfan Wu",
+                "Jitendra Malik",
+                "Karen Liu",
+                "Nur Muhammad Mahi Shafiullah",
+                "Akash Sharma"
+              ],
+              "abstract": "Humans know to act consistently across real and simulated environments because they can abstract away visual appearance to what matters for the task. Can robots achieve similar visual invariance? We present INVAR, a visual representation for zero-shot sim-to-real transfer. While classic sim-to-real methods rely on task-specific domain randomization (DR) to train visual encoders and action policies, INVAR distills diverse simulation randomizations into an invariant visual encoder that is self-supervised and scalable. It leverages self-distillation over an unlabeled corpus of simulated play data and robot rollouts without requiring real-world images during representation learning. A policy trained purely on nominal simulation data with a frozen INVAR encoder transfers zero-shot to the real world. INVAR nearly doubles the success rate of identical policies built on state-of-the-art pretrained encoders trained with standard DR, across both dexterous manipulation (0.61 vs. 0.30 mean success) and parallel-gripper manipulation (0.65 vs. 0.32). These results demonstrate that decoupling visual invariance into a task-agnostic encoder unlocks scalable, zero-shot sim-to-real transfer, similar to humans. Our website is available at https://xinyunsunshine.github.io/INVAR/.",
+              "categories": [
+                "cs.RO",
+                "cs.AI"
+              ],
+              "published": "2026-12-15T07:07:42Z",
+              "url": "https://arxiv.org/abs/2612.23888",
+              "pdf_url": "https://arxiv.org/pdf/2612.23888v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.23888v1/teaser-0925-0942.png",
+              "figure_caption": "Figure 1: Prior sim-to-real approaches regenerate randomized simulation data and relearn visual invariance per new task. Invar instead learns a task-agnostic, randomization-invariant visual representation once, enabling policy training on clean (nominal) simulation data with a frozen encoder. The re",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://xinyunsunshine.github.io/INVAR/"
+              }
+            },
             {
               "id": "2612.23433",
               "title": "Semi-Privileged Critics for Real-World RL",
@@ -1928,7 +1941,7 @@
           ]
         }
       ],
-      "total": 54
+      "total": 55
     },
     {
       "name": "Stanford",
@@ -2250,31 +2263,6 @@
               "video_url": null,
               "links": {
                 "project": "https://batch-embodiment.github.io/"
-              }
-            },
-            {
-              "id": "2611.01565",
-              "title": "Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining",
-              "authors": [
-                "Zhanyi Sun",
-                "Max Simchowitz",
-                "Shuran Song"
-              ],
-              "abstract": "In modern robot learning, generative robot policies are first pretrained through supervised learning from demonstrations, then refined through reinforcement learning, supervised finetuning, or other forms of posttraining. Yet conventional pretraining metrics, such as validation loss and average task success, provide an incomplete account of which policies support both effective direct deployment and subsequent posttraining. In this work, we study closed-loop pass@k, which evaluates the probability that k rollouts from the same initial condition attain at least one success. Thus, pass@1 measures mean task success; large-k pass@k measures whether success remains reachable under repeated sampling. Across a wide range of posttraining recipes, we show that large-k pass@k reveals posttraining differences not captured by pass@1. In particular, checkpoints with similar pass@1 but different large-k pass@k have different posttraining performance. Moreover, we show pass@k peaks at different checkpoints during supervised pretraining, revealing a coverage-reliability tradeoff over the course of training. Based on these observations, we propose two practical interventions: (1) a purely offline checkpoint-selection criterion that balances coverage and reliability without closed-loop evaluation, and (2) a generative data augmentation procedure that expands supervision beyond the finite demonstration set, preserving large-k pass@k while maintaining or improving pass@1 and raising the observed coverage-reliability Pareto frontier. Together, our results motivate evaluation, checkpoint selection, and training procedures that explicitly account for posttraining. Blog post, visualizations, and code are available at https://zhanyisun.github.io/robot-policy-learning-dynamics/.",
-              "categories": [
-                "cs.LG",
-                "cs.RO"
-              ],
-              "published": "2026-11-01T04:43:33Z",
-              "url": "https://arxiv.org/abs/2611.01565",
-              "pdf_url": "https://arxiv.org/pdf/2611.01565v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.01565v1/fig1_bc_rl_vs_pretrain_sft.png",
-              "figure_caption": "Figure 1: Later checkpoints trade large- k k pass@ k k for mean task success; checkpoints with similar pass@ 1 1 can lead to different posttraining performance. Left: single-task BC followed by residual RL on two representative MimicGen tasks, with (a) showing pass@ k k during BC and (b) residual RL",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://zhanyisun.github.io/robot-policy-learning-dynamics/"
               }
             }
           ]
@@ -2813,39 +2801,6 @@
               "comment": "Preprint (15 pages, 11 figures, 11 tables)",
               "figure_url": "https://arxiv.org/html/2611.08790v1/Figures/fig_motivation.png",
               "figure_caption": "Figure 1: Motivation for controllable recommendation. (a) Without explicit control, a recommender may return the fixed results regardless of the user’s goals. (b) Ours can steer recommendations toward discovery goals, e.g. , teaming up with friends or trying a scary experience.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
-            },
-            {
-              "id": "2611.01860",
-              "title": "Advances in Agentic Computer Graphics",
-              "authors": [
-                "Hengyu Liu",
-                "Jihyeon Je",
-                "Ruiqi Wang",
-                "Mingxuan Wu",
-                "Haven Feng",
-                "Qixing Huang",
-                "Georgios Pavlakos",
-                "Hao Zhang",
-                "Jiajun Wu",
-                "Maneesh Agrawala",
-                "Leonidas Guibas",
-                "R. Kenny Jones",
-                "Shangzhe Wu",
-                "Guandao Yang"
-              ],
-              "abstract": "Computer graphics is built on code. Large language model (LLM) agents can now generate graphics code and iteratively refine it through various feedback. This capability opens the door to a potentially new paradigm of computer graphics, with graphics algorithms increasingly built around agentic systems to automate progressively complex tasks. Over the past years, research on agentic graphics has expanded rapidly across a diverse range of tasks. This rapid growth makes it increasingly difficult for manual literature reviews to keep pace with new developments. At the same time, similar ideas are often described using different terminology across these tasks, further complicating efforts to develop a systematic understanding of the field. In this report, we address these challenges through two contributions. First, we introduce a unified taxonomy for characterizing agentic systems across diverse computer graphics tasks. Second, we develop an agentic literature system that can assist human researchers in analyzing existing and newly published papers at scale. Building on these contributions, we analyze emerging research trends and discuss open challenges in coordinating agents and tools across graphics tasks, designing interfaces and representations for human-agent collaboration, sustaining long-horizon planning and refinement, and reliably evaluating interactive graphics systems.",
-              "categories": [
-                "cs.CV"
-              ],
-              "published": "2026-11-01T12:52:13Z",
-              "url": "https://arxiv.org/abs/2611.01860",
-              "pdf_url": "https://arxiv.org/pdf/2611.01860v1",
-              "comment": "27 pages, 19 Figures",
-              "figure_url": "https://arxiv.org/html/2611.01860v1/intro1_challenge.png",
-              "figure_caption": "Figure 1: Motivation for organizing the agentic graphics literature. (a) Rapid growth of our collected paper corpus. (b) Different names used across papers for feedback modules (top; Sec. 3.3.2 ) and planning modules (bottom; Sec. 3.3.1 ), motivating a unified taxonomy for comparing system designs.",
               "figure_source": "html",
               "video_url": null,
               "links": {}
@@ -3552,7 +3507,7 @@
           ]
         }
       ],
-      "total": 46
+      "total": 44
     },
     {
       "name": "Carnegie Mellon University",
@@ -5557,6 +5512,34 @@
           "name": "Animesh Garg",
           "papers": [
             {
+              "id": "2612.24470",
+              "title": "Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video",
+              "authors": [
+                "Albert Wilcox",
+                "Carl Brander",
+                "Isar Meijer",
+                "Animesh Garg",
+                "Marc Pollefeys",
+                "Oier Mees"
+              ],
+              "abstract": "A key limitation of current vision-language-action models (VLAs) for mobile manipulation is that even policies that reliably perform a task in familiar environments often fail to generalize to unseen multi-room layouts. We find that providing these policies with oracle spatial guidance largely prevents this degradation. Motivated by this observation, we propose a hierarchical approach in which a high-level policy infers spatial guidance from a single video tour of an unfamiliar environment, enabling a frozen VLA to reuse its navigation and manipulation skills in new layouts. Specifically, we systematically study how to represent the video tour to enable a vision-language model to predict subtasks and the relative locations of navigation targets. We find that the spatial representations that yield the most accurate in-distribution predictions transfer poorly to new environments, whereas explicitly predicting the 3D structure of the environment yields the strongest generalization. Across ten simulated mobile manipulation tasks, our approach more than doubles the performance of two state-of-the-art VLAs, $π_{0.5}$ and XR-1, in our most challenging unseen layouts. With XR-1 as the low-level policy, our approach increases the task success rate from 4.0% to 18.5% and the fraction of completed object placements from 19.5% to 49.6%, matching oracle spatial guidance and more than doubling that of a zero-shot GPT-6 Astra planner. Videos are available at https://pairlab.github.io/know-where-to-go.",
+              "categories": [
+                "cs.RO",
+                "cs.CV"
+              ],
+              "published": "2026-12-15T13:34:05Z",
+              "url": "https://arxiv.org/abs/2612.24470",
+              "pdf_url": "https://arxiv.org/pdf/2612.24470v1",
+              "comment": "37 pages including references and appendix. Project page: https://pairlab.github.io/know-where-to-go",
+              "figure_url": "https://arxiv.org/html/2612.24470v1/architecture.png",
+              "figure_caption": "Figure 3: Our spatially grounded hierarchical VLA. Given a task instruction, a single video tour of an unfamiliar environment, and the robot’s current observations, a high-level VLM predicts subtasks augmented with the distance and direction to navigation targets. These predictions serve as language",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://pairlab.github.io/know-where-to-go"
+              }
+            },
+            {
               "id": "2612.04049",
               "title": "PhysVerse: Deformable Simulation-Ready 4D World Modeling from Monocular Videos",
               "authors": [
@@ -6240,7 +6223,7 @@
           ]
         }
       ],
-      "total": 20
+      "total": 21
     },
     {
       "name": "ETH Zürich / TU Darmstadt",
@@ -6250,6 +6233,30 @@
         {
           "name": "Marco Hutter",
           "papers": [
+            {
+              "id": "2612.24553",
+              "title": "Distillation-Based CTDE for Collaborative Transportation of Unknown Objects Across Team Sizes with Local Collision Avoidance",
+              "authors": [
+                "Francesca Bray",
+                "Cesar Cadena",
+                "Marco Hutter"
+              ],
+              "abstract": "Collaborative carrying is a fundamental activity in everyday life and across a wide range of professional settings. Automating this task with coordinated robot teams can reduce human physical effort and exposure to hazardous working conditions. A key challenge is transporting payloads of diverse shapes and sizes with a varying number of agents while avoiding collisions with the surrounding environment. To address generalisation to unseen payloads, scalability in the team size, and collision avoidance, we propose a Centralised Training with Decentralised Execution (CTDE) algorithm based on teacher-student distillation. A centralised teacher with full-system observations is trained in simulation on a set of two-robot systems carrying bars of different lengths to learn coordinated obstacle-aware behaviour. This policy is then frozen and distilled into a single weight-shared ego-agent student that is executed independently on each robot. During deployment, each of the $N\\geq2$ agents relies only on local onboard observations, including the motion and bearing of the object reference point. Simulation experiments demonstrate scalability to teams of up to $N=10$ robots and generalisation to unknown payloads without pre-specified offsets between the agents' mounting points and the object reference point. Hardware experiments with two and three quadrupedal robots in cluttered environments validate transfer to the real world. We compare our method against Multi-Agent PPO (MAPPO) and a fully centralised controller that is restricted to its $N=2$ training configuration. In simulated experiments with $N>2$, we achieve 100% success across all evaluated baseline scenarios, while MAPPO achieves success rates of 76% and 35% in the two $N=3$ scenarios and fails all $N=4$ trials due to collisions with nearby obstacles.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-15T14:27:43Z",
+              "url": "https://arxiv.org/abs/2612.24553",
+              "pdf_url": "https://arxiv.org/pdf/2612.24553v1",
+              "comment": "8 pages, 6 figures. Supplementary video: https://drive.google.com/file/d/1qXyE1GuVae_YbWmUPaglXLWay1kzT-n2/view?usp=drive_link",
+              "figure_url": "https://arxiv.org/html/2612.24553v1/images/first-page-2obs-goal-path.png",
+              "figure_caption": "Fig. 1 : Three agents collaboratively carrying a triangular frame unseen during training while avoiding two obstacles.",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://drive.google.com/file/d/1qXyE1GuVae_YbWmUPaglXLWay1kzT-n2/view?usp=drive_link"
+              }
+            },
             {
               "id": "2612.18819",
               "title": "DexAnchor: Relation-Space Retargeting for Body-Referenced Geometry on Dexterous Humanoids",
@@ -7145,7 +7152,7 @@
           ]
         }
       ],
-      "total": 32
+      "total": 33
     },
     {
       "name": "清华 / 北大 / 上交",
@@ -7155,6 +7162,33 @@
         {
           "name": "Yang Gao",
           "papers": [
+            {
+              "id": "2612.24377",
+              "title": "MoMA: Query-Anchored Moment Merging for Reusable Video KV Caches",
+              "authors": [
+                "Xiongfeng Ying",
+                "Guang Chen",
+                "Yutao Rao",
+                "Yiwen Ye",
+                "Xiaohai Li",
+                "Xiuheng Wang",
+                "Zhanpeng Jin",
+                "Yang Gao"
+              ],
+              "abstract": "Video assistants often answer multiple questions about the same video, making it useful to retain the video's key-value (KV) cache. However, a long video's cache can be nearly as large as the model itself, e.g., 14.8 GB for 1024 frames at 448x448 resolution on Qwen3-VL-8B, whose weights take about 17.5 GB. Compressing the cache once for unknown future questions is challenging: token selection may discard information needed by later questions, while simple merging cannot adapt to how questions reweight tokens. We propose MoMA (Moment Merging at a query Anchor), which approximates each merged group's attention mass and query-dependent output using attention-weighted moments around a query center calibrated on held-out videos. MoMA requires no per-video fitting and offers two bounded readouts: clipped Taylor (MoMA-Tc) and sigma-point (MoMA-S). We evaluate MoMA on Qwen2.5-VL, Qwen3-VL, and LLaVA-OneVision with Video-MME and OVO-Bench at 4x and 8x compression. MoMA-Tc achieves the lowest mean answer KL divergence among selection and merging methods in 10 of these 12 settings. On OVO-Bench at 4x, it reduces mean KL by 28-43% relative to the strongest question-agnostic selector and outperforms per-video fitting with Attention Matching. With 1024 frames on LVBench, MoMA-S at 8x on 448x448 inputs achieves 53.4% accuracy versus 49.5% for uncompressed 224x224 inputs, while using a smaller stored KV prefix (2.82 versus 4.51 GB). MoMA also combines with quantization: at roughly 8x byte compression, 4-bit MoMA-S improves full-cache answer agreement from 88.4% to 94.2% compared with 2-bit quantization alone.",
+              "categories": [
+                "cs.CV"
+              ],
+              "published": "2026-12-15T12:26:35Z",
+              "url": "https://arxiv.org/abs/2612.24377",
+              "pdf_url": "https://arxiv.org/pdf/2612.24377v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.24377v1/fig0v42.png",
+              "figure_caption": "Figure 1 : One-shot compression for video question answering. MoMA compresses the cache using the center m m and spread S S of past questions on other videos; q q is the query of a new question. Bottom: attention maps and answers at 8 × 8\\times compression.",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.21786",
               "title": "What Should Agents Disclose? A Controlled Study of Cost-Aware Multi-Agent LLM Coordination",
@@ -7981,38 +8015,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.02487",
-              "title": "RecRSI: Mechanism-Guided Discovery of Recommendation Algorithms",
-              "authors": [
-                "Tingran Gan",
-                "Zhouziyue Lu",
-                "Dian Jin",
-                "Tao Li",
-                "Yang Gao",
-                "Ming Liu",
-                "Weiwen Liu",
-                "Jianghao Lin",
-                "Weinan Zhang",
-                "Yong Yu"
-              ],
-              "abstract": "Improving recommendation algorithms for the Web requires coordinating interacting design choices and learning from experiments. We present RecRSI, an LLM-based research framework that uses mechanism hypotheses to organize algorithm discovery. Each hypothesis links a proposed mechanism change to a reference design, a rationale, and an expected observation. MechSpace derives implementable primitives and composition rules from the task source; Research Line uses this space and prior evidence to develop and test hypotheses; Mechanism Feedback carries outcomes and their design context into subsequent research. This organization makes each experiment inform which mechanisms to develop, revise, or combine next. Across four initial recommenders and four datasets, RecRSI yields average relative improvements of 8.48% in NDCG@5 and 6.88% in HR@5 over the initial algorithms, and 2.60% and 2.20%, respectively, over the strongest competing result for each setting and metric. Component and process studies link these gains to coordinated mechanism choices and evidence-guided follow-up. Our code is publicly available at https://github.com/DynamisG210/RecRSI.",
-              "categories": [
-                "cs.IR",
-                "cs.AI"
-              ],
-              "published": "2026-11-02T04:02:13Z",
-              "url": "https://arxiv.org/abs/2611.02487",
-              "pdf_url": "https://arxiv.org/pdf/2611.02487v1",
-              "comment": "13 pages, 4 figures",
-              "figure_url": "thumbs/2611.02487.jpg",
-              "figure_caption": "论文首页预览",
-              "figure_source": "pdf",
-              "video_url": null,
-              "links": {
-                "code": "https://github.com/DynamisG210/RecRSI"
-              }
             }
           ]
         },
@@ -8475,8 +8477,8 @@
               ],
               "published": "2026-11-03T07:47:24Z",
               "url": "https://arxiv.org/abs/2611.04458",
-              "pdf_url": "https://arxiv.org/pdf/2611.04458v1",
-              "comment": "5 pages,4 figures",
+              "pdf_url": "https://arxiv.org/pdf/2611.04458v2",
+              "comment": "5 pages, 4 figures; accepted for publication in IEEE Geoscience and Remote Sensing Letters (IEEE GRSL)",
               "figure_url": "https://arxiv.org/html/2611.04458v1/fig_runtime_box_wall_S1_S4_S6.png",
               "figure_caption": "Fig. 4: Runtime distributions of different algorithms under scenarios S1, S4, and S6.",
               "figure_source": "html",
@@ -9108,6 +9110,55 @@
           "name": "Cewu Lu",
           "papers": [
             {
+              "id": "2612.24999",
+              "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+              "authors": [
+                "Yunsong Zhou",
+                "Kailin Li",
+                "Xiaosong Jia",
+                "Xuekun Jiang",
+                "Hangxu Liu",
+                "Chaojian Shi",
+                "Kaipeng Fang",
+                "Jinchuan Shi",
+                "Kaifeng Zhang",
+                "Yunzhe Pan",
+                "Guanqi He",
+                "Xinyu Chen",
+                "Letian Wang",
+                "Jianyu Chen",
+                "Lixin Xu",
+                "Hongyang Li",
+                "Dong Wang",
+                "Lue Fan",
+                "Lixin Yang",
+                "Hongzi Zhu",
+                "Minyi Guo",
+                "Cewu Lu",
+                "Junchi Yan",
+                "Yugang Jiang",
+                "Zhaoxiang Zhang",
+                "Bin Zhao",
+                "Weinan Zhang"
+              ],
+              "abstract": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied manipulation, whether mounted on humanoid robots or on robot arms. In recent years, simulation-based reinforcement learning, learning from demonstration, and foundation models such as vision-language-action (VLA) models and world action models (WAMs) have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and existing surveys have rarely examined them from a system perspective. This survey divides a dexterous manipulation system into System~2 for task decision-making, System~1 for motion generation, and System~0 for contact execution. We review representative methods at each layer and the interfaces linking adjacent layers, then examine how task annotations, motion trajectories and contact data support training at each layer. On this basis, we put forward three views: a dexterous manipulation system should be layered by responsibility and feedback-loop structure, with System~1 and System~0 separated by the interaction-feedback loop and System~2 and System~1 separated by responsibility; the capability bottleneck of dexterous manipulation is moving down from task understanding at the upper layers to contact execution at the lowest layer; and contact data will become the key resource constraining further progress. Finally, we discuss the construction of a reusable contact-execution layer and the corresponding data and evaluation infrastructure, with the aim of informing future research.",
+              "categories": [
+                "cs.RO",
+                "cs.CV"
+              ],
+              "published": "2026-12-15T18:01:01Z",
+              "url": "https://arxiv.org/abs/2612.24999",
+              "pdf_url": "https://arxiv.org/pdf/2612.24999v1",
+              "comment": "https://sage-physicalai.github.io/dexmanip_survey.github.io/",
+              "figure_url": "https://arxiv.org/html/2612.24999v1/cmu.png",
+              "figure_caption": "Figure 1: Major research routes and the development of dexterous manipulation. Background bands indicate the period in which each route mainly emerged; the routes are not mutually exclusive and later work continues along all of them. Solid lanes place representative methods by the layer they mainly ",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://sage-physicalai.github.io/dexmanip_survey.github.io/"
+              }
+            },
+            {
               "id": "2612.20474",
               "title": "VLAlign: Bridging Navigation and Manipulation through a Learned Alignment Model",
               "authors": [
@@ -9423,7 +9474,7 @@
               ],
               "published": "2026-11-09T18:55:04Z",
               "url": "https://arxiv.org/abs/2611.12870",
-              "pdf_url": "https://arxiv.org/pdf/2611.12870v2",
+              "pdf_url": "https://arxiv.org/pdf/2611.12870v3",
               "comment": "Project page (https://char-lotte-xia.github.io/swam-official/). Paper (https://arxiv.org/abs/2611.12870). Code (https://github.com/shaaaaron/SWAM). Hugging Face paper page and discussion (https://huggingface.co/papers/2611.12870)",
               "figure_url": "https://arxiv.org/html/2611.12870v2/intro_data_model.png",
               "figure_caption": "Figure 2: Multisource data and model overview. (a) Composition of the 47k-hour pretraining data pool. (b) Our world action model architecture, with video and action branches connected through shared masked attention.",
@@ -9619,7 +9670,7 @@
           ]
         }
       ],
-      "total": 78
+      "total": 79
     },
     {
       "name": "工业界研究团队",
@@ -10443,53 +10494,6 @@
               "links": {
                 "project": "https://yewr.github.io/epo"
               }
-            },
-            {
-              "id": "2611.01560",
-              "title": "Democratizing Robot-Use Agents: A Unified Harness with Open Models",
-              "authors": [
-                "Jiarui Yuan",
-                "Yuxin Zuo",
-                "Xiaoyu Huang",
-                "Wenbo Zhang",
-                "Kwanyoung Park",
-                "Junlin Yang",
-                "Tianxiang Zhang",
-                "Ruoqu Chen",
-                "Yutao Ouyang",
-                "Bingxiang He",
-                "Xingtai Lv",
-                "Hongjin Wu",
-                "Jiajun Liu",
-                "Jiahao Zhao",
-                "Tianwei Luo",
-                "Haozhan Li",
-                "Cheng Qian",
-                "Jiaxin Ge",
-                "Huan-ang Gao",
-                "Kaisen Yang",
-                "Jiaqi Deng",
-                "Qixin Xu",
-                "Siqiao Huang",
-                "Bowen Zhou",
-                "Mengdi Xu",
-                "Zhiyuan Liu",
-                "Pieter Abbeel",
-                "Ning Ding"
-              ],
-              "abstract": "Robot-use Agents (RUAs) have shown promising zero-shot manipulation capabilities, but reliance on frontier, proprietary models limits research into further training. To democratize RUA research, we introduce uni-robot-agent, a unified harness for competitive open-weight robot use that supports further training. Without privileged inputs, an out-of-the-box Qwen3.8-Flash-Next achieves a RoboDojo Score of 31.39, surpassing the published GPT-6 Astra-RoboProbe result of 28.97 and many VLA/WAM baselines, and performs competitively on 19 real-world tasks. Our analysis across model generations, families, and sizes links effective robot use to four general capabilities, suggesting that future RUA training should develop them jointly.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-11-01T04:32:23Z",
-              "url": "https://arxiv.org/abs/2611.01560",
-              "pdf_url": "https://arxiv.org/pdf/2611.01560v2",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.01560v2/figs/overview/overview.png",
-              "figure_caption": "Figure 1 : uni-robot-agent: results and system overview. Top: shared tools, execution, and feedback connect models to environment adapters, supporting generalizable agentic training across environments. Bottom: Simulation and real-world scores.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -10952,7 +10956,7 @@
           "papers": []
         }
       ],
-      "total": 28
+      "total": 27
     },
     {
       "name": "Hiking in the Wild / Project Instinct 合作作者",
@@ -11008,6 +11012,36 @@
         {
           "name": "Hang Zhao",
           "papers": [
+            {
+              "id": "2612.24279",
+              "title": "Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
+              "authors": [
+                "Weicheng Zheng",
+                "Qiao Sun",
+                "Bin Zhang",
+                "Baoyun Wang",
+                "Wenbo Wang",
+                "Fei Su",
+                "Yin Zhou",
+                "Hang Zhao"
+              ],
+              "abstract": "Autonomous driving is multimodal, and modern end-to-end planners, including vision-language-action (VLA) models that write plans as text, output trajectory distributions; yet a vehicle executes one plan, so the core problem is extracting the best one. Pointwise averaging is the natural start: the mean minimizes expected squared error, and averaging across diverse models cancels errors that extra samples from one model cannot. When samples split into distinct maneuvers, such as turning left or right, however, the mean is an unsafe compromise. A coding agent with tools judges such scenes well but writes slower, less human-like plans than the VLAs, so we average VLA samples within a mode and let the agent choose across modes: we pool 64 samples from each of five diverse VLA models, and where the mean is far from every sample, the agent investigates the scene via tool calls to pick one maneuver. This lifts test planning from 0.7845 (greedy) to 0.8292; with expanded VQA training (0.8373), our entry ranks 1st at 0.8312.",
+              "categories": [
+                "cs.RO",
+                "cs.CV"
+              ],
+              "published": "2026-12-15T11:34:58Z",
+              "url": "https://arxiv.org/abs/2612.24279",
+              "pdf_url": "https://arxiv.org/pdf/2612.24279v1",
+              "comment": "1st place solution of the nuReasoning Challenge 2026, presented at the NeurIPS 2026 Workshop on World Models in Physical AI. 8 pages, 3 figures. Code: https://github.com/Tsinghua-MARS-Lab/AgenticDrive",
+              "figure_url": "https://arxiv.org/html/2612.24279v1/fig_method.png",
+              "figure_caption": "Figure 1: Planning on a validation clip. (a) Five VLA models sample 64 plans each. (b) Per-model means (thin) and the ensemble mean (blue). (c) The samples form a left and a right group (thick: group means); the mean drives between them, straight toward the closed lane, δ = 0.9 \\delta=0.9 m from its",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "code": "https://github.com/Tsinghua-MARS-Lab/AgenticDrive"
+              }
+            },
             {
               "id": "2611.39356",
               "title": "Intent-Aware Whole-Body Coordination for Human-Humanoid Collaborative Transport",
@@ -11158,7 +11192,7 @@
           ]
         }
       ],
-      "total": 5
+      "total": 6
     },
     {
       "name": "BFM-Zero 合作作者",
@@ -12268,6 +12302,33 @@
         {
           "name": "Chi Zhang",
           "papers": [
+            {
+              "id": "2612.24569",
+              "title": "Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans",
+              "authors": [
+                "Chenxi Song",
+                "YuJie Yan",
+                "Jiuyun Zhang",
+                "Zirui Li",
+                "Minghui Hu",
+                "Chi Zhang"
+              ],
+              "abstract": "Video generation models show strong potential for architectural visualization and interior design, motivating floor-plan-conditioned indoor walkthrough generation from 2D layouts, style prompts, and optional furniture references. However, existing layout- and reference-conditioned generators rely on sparse 2D cues that suffer 3D layout drift under large viewpoint changes, incur cross-object interference under multi-reference conditioning, and lose historical object appearances beyond finite context windows. To address these challenges jointly, we present Design2Real, coupling a coding agent with a pretrained reference-to-video model around a verifiable, editable 3D scene program. First, to enforce view-consistent 3D geometry, agent-driven 3D scene programming converts 2D floor plans into deterministically verified 3D box programs rendered into Depth-UV-Front (DUVF) proxy videos (depth, surface semantics, and front-face orientations), enabling accurate camera/layout control and localized edits. Second, to customize furniture appearances without cross-object interference, region-routed reference conditioning adapts the backbone via LoRA, keeping reference image tokens globally readable while routing each object's text line and reference binding to its 2D projected region under regional supervision. Third, to prevent cross-clip appearance drift, a training-free object-centric revisit memory caches generated furniture appearances by persistent 3D IDs and re-injects them as references upon revisit. Across real indoor captures and 36 floor-plan designs, Design2Real cuts camera pose errors by 42% to 46% and doubles 3D layout mIoU (0.400 vs. 0.199) over the state-of-the-art layout-conditioned generator LIFT, raises floor-plan layout mIoU by up to 48%, and substantially improves multi-object reference fidelity and revisit consistency.",
+              "categories": [
+                "cs.CV"
+              ],
+              "published": "2026-12-15T14:35:10Z",
+              "url": "https://arxiv.org/abs/2612.24569",
+              "pdf_url": "https://arxiv.org/pdf/2612.24569v1",
+              "comment": "Project Page: https://chenxi-song.github.io/design2real/",
+              "figure_url": "https://arxiv.org/html/2612.24569v1/overview_arial_v7.png",
+              "figure_caption": "Fig. 2 : Overview of Design2Real. (a) A coding agent converts a floor plan and furniture requests into a scene program, with deterministic checks returning feedback. (b) The first frame, DUVF proxy video, object references, structured text and projected object regions form the joint inputs. (c) The ",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://chenxi-song.github.io/design2real/"
+              }
+            },
             {
               "id": "2612.20789",
               "title": "CrossExam: A Checklist-Based Benchmark for Diagnosing Perceptual Hallucinations in Multimodal LLMs",
@@ -13445,40 +13506,6 @@
               "links": {
                 "project": "https://duo-v1.github.io/"
               }
-            },
-            {
-              "id": "2612.13759",
-              "title": "Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery",
-              "authors": [
-                "Chi Zhang",
-                "Pierre Counathe",
-                "Jaydeep Thik",
-                "Jason Kim",
-                "Ziqi Jiang",
-                "Jie Qin",
-                "Wesley Cheung",
-                "Wen Ge",
-                "Bailey Kobuke",
-                "Lewis Warne",
-                "Michael Polino",
-                "Jianzhe Luo",
-                "Pradeep Varma",
-                "Sifeng Lin",
-                "Gayatri Iyengar"
-              ],
-              "abstract": "Accurate estimated time of arrival (ETA) prediction is central to on-demand delivery platforms, yet it must operate under rapid distribution shifts, heterogeneous geographies, merchant partners, and consumers, as well as long-tailed operational edge cases. At marketplace scale, ETAs represent a promise, where even small errors can compound into substantial impacts on consumer experience and operational efficiency. We present DoorDash's next-generation ETA system, built on four contributions. First, a Feature-wise Linear Modulation (FiLM) based Base Model supporting point and probabilistic output heads. Second, a multi-task architecture that jointly produces consistent ETAs across surfaces and geographies. Third, we cast consumer-facing ETA window generation as a constrained optimization problem and decompose it into a two-layer architecture that separates accuracy-focused modeling from business-aware policy. Fourth, we pair probabilistic Base Models with an uncertainty-aware Decision Layer policy. The system is deployed in production at DoorDash's global marketplace scale and validated through large-scale online A/B experiments. Against our historical tree-based baseline, the deployed Base Model iterations reduce prediction mean absolute error by 34.6%, improve on-time accuracy by 19.9%, and improve ETA consistency by 37.6%, accompanied by material annual improvements in Gross Order Value. Layering the uncertainty-aware Decision Layer policy on top raises the error reduction to 35.0% and the on-time-accuracy gain to 20.9% in shadow deployment; online A/B validation of that policy is the next step in its rollout.",
-              "categories": [
-                "cs.LG"
-              ],
-              "published": "2026-11-07T07:07:56Z",
-              "url": "https://arxiv.org/abs/2612.13759",
-              "pdf_url": "https://arxiv.org/pdf/2612.13759v1",
-              "comment": "8 pages, 5 figures, 3 tables",
-              "figure_url": "https://arxiv.org/html/2612.13759v1/eta_anonymized.png",
-              "figure_caption": "Figure 1. Left to right: (a) Consumer app Explore page point ETA. (b) Consumer app checkout page ETA window. (c) Dasher app accept modal point ETA. Three smartphone screenshots showing DoorDash application interfaces: the consumer explore page displays estimated delivery time windows, the checkout p",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -14109,6 +14136,36 @@
           "name": "Ye Yuan",
           "papers": [
             {
+              "id": "2612.24657",
+              "title": "CoSearch: Cooperative Estimation across Memory and SSD for Graph-Based Vector Search",
+              "authors": [
+                "Kejing Lu",
+                "Zhenpeng Pan",
+                "Yoshiharu Ishikawa",
+                "Chuan Xiao",
+                "Ye Yuan",
+                "Jianbin Qin"
+              ],
+              "abstract": "SSD-based graph search uses compact in-memory codes to select vector records for retrieval, but longer codes improve routing at the cost of collection-wide memory. We present CoSearch, which combines estimates from point codes in memory and edge codes stored with parent SSD records. CoSearch builds on CoEst, a unified unbiased inner-product estimator with variance and probability bounds that guide codebook design and fusion. As edge information arrives from multiple parents, CoSearch incrementally refines candidate priorities before issuing SSD reads. Independently adjustable point and edge budgets let SSD information compensate for short or absent point codes. With no point codes, CoSearch achieves about twice the geometric-mean QPS of PipeANN at 95% recall for top-100 search while using 60-88% less peak search memory. At matched standard point-code budgets, it performs 15-74% fewer random I/Os than PipeANN.",
+              "categories": [
+                "cs.DB",
+                "cs.AI",
+                "cs.AR",
+                "cs.IR"
+              ],
+              "published": "2026-12-15T15:20:21Z",
+              "url": "https://arxiv.org/abs/2612.24657",
+              "pdf_url": "https://arxiv.org/pdf/2612.24657v1",
+              "comment": "Our code is available at https://github.com/KejingLu-810/CoSearch",
+              "figure_url": "https://arxiv.org/html/2612.24657v1/figure_architecture.png",
+              "figure_caption": "Figure 1. CoSearch architecture. Memory holds the entry graph, point table, and candidate state. SSD node records store vectors, neighbor IDs, and edge payloads. (1) The entry graph supplies initial candidates. (2) Reading parents u 1 , u 2 u_{1},u_{2} supplies edge estimates for candidate x x . (3)",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "code": "https://github.com/KejingLu-810/CoSearch"
+              }
+            },
+            {
               "id": "2612.21337",
               "title": "Vidi3: Toward Fine-grained Perception for Video Understanding and Creation",
               "authors": [
@@ -14494,7 +14551,7 @@
               ],
               "published": "2026-12-13T15:59:04Z",
               "url": "https://arxiv.org/abs/2612.20909",
-              "pdf_url": "https://arxiv.org/pdf/2612.20909v1",
+              "pdf_url": "https://arxiv.org/pdf/2612.20909v2",
               "comment": "Accepted at AAAI 2027. 15 pages including appendices, 4 figures",
               "figure_url": "https://arxiv.org/html/2612.20909v1/quantization-comparison.png",
               "figure_caption": "Figure 1: Comparison between traditional pointwise quantization and our topo-aware quantization for SID generation.",
@@ -14847,6 +14904,31 @@
         {
           "name": "Zi Wang",
           "papers": [
+            {
+              "id": "2612.24352",
+              "title": "Modality-View Collaborative Expert Learning for Multi-Modal Aerial Person Re-Identification: A New Benchmark",
+              "authors": [
+                "Fuhu Wu",
+                "Zhixing He",
+                "Xixi Wan",
+                "Zi Wang",
+                "Aihua Zheng",
+                "Dong Geng"
+              ],
+              "abstract": "Multi-modal aerial person re-identification (ReID) aims to retrieve the same pedestrian across images captured by unmanned aerial vehicles (UAVs) using complementary multi-modal information. Unlike conventional ground multi-modal ReID or single-modal aerial ReID, this task simultaneously faces modality heterogeneity caused by different imaging mechanisms and severe viewpoint variations introduced by dynamic UAV motion. However, existing methods are not designed to handle both challenges jointly. To this end, we propose the Modality-View Collaborative Expert (MVCE) network, a unified framework for multi-modal interaction and aerial viewpoint enhancement. We first design a Modality Mutual Enhancement (MME) block that enhances local fine-grained details and global context across modalities. We then propose a View-Aware Mixture of Experts (VA-MoE) module to model aerial viewpoint variations. VA-MoE applies Feature Rotation Augmentation (FRA) to simulate spatial rotations in the feature space and routes the rotated features to shared and view-specific experts. We also construct MAP1233, a large-scale benchmark dedicated to multi-modal aerial person ReID. It contains 131,628 images in spatially aligned RGB and thermal infrared (TIR) pairs, captured by a UAV with coaxial dual lenses under daytime and nighttime conditions, at different flight altitudes, and from diverse viewpoints. On MAP1233, MVCE achieves 53.1% mAP and 67.0% Rank-1 accuracy, outperforming the best ground multi-modal and UAV single-modal methods by 4.1% and 4.7% mAP, respectively.",
+              "categories": [
+                "cs.CV"
+              ],
+              "published": "2026-12-15T12:15:12Z",
+              "url": "https://arxiv.org/abs/2612.24352",
+              "pdf_url": "https://arxiv.org/pdf/2612.24352v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.24352v1/img/motivation0617.png",
+              "figure_caption": "Fig. 1: (a) MAP1233 is collected using a UAV equipped with multi-modal cameras across different altitude ranges. (b) Representative challenges in MAP1233, including image quality degradation, aerial viewpoint variation, and multi-modal heterogeneity.",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.19630",
               "title": "Prototype-Guided Representation Learning for Open-Set Graph-Level Anomaly Detection",
@@ -15224,6 +15306,39 @@
         {
           "name": "Jan Kautz",
           "papers": [
+            {
+              "id": "2612.24740",
+              "title": "VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images",
+              "authors": [
+                "Ashkan Mirzaei",
+                "Ximing Lu",
+                "Muhammad Khalifa",
+                "Aviral Kumar",
+                "Karan Sapra",
+                "Atefeh Sohrabizadeh",
+                "Yejin Choi",
+                "Jan Kautz",
+                "David Acuna"
+              ],
+              "abstract": "We experimentally identify a limitation of static visual datasets for training multimodal reasoning models with RLVR: each image stays tied to a fixed question that provides learning signal only for some models, and only until they master it. Yet the same images and their annotations can support questions that recover that signal and increase the complexity of the reasoning task. We argue that visual datasets should be represented as a generative process over images, annotations, and reasoning operations, with questions generated during training at the policy's learning frontier, and during evaluation at increasing difficulty until the model fails. We instantiate this vision in VisualReasoningGym, a framework that repurposes existing datasets into adaptive, verifiable RLVR datasets that connect perception to reasoning. It samples atomic visual tasks per image as individual questions and composes their answers using parametric reasoning programs, ranging from algebraic expressions and recurrences to combinatorials. The model must answer each visual question from the image and carry out the reasoning operation on its own answers to get the final answer. Rollout feedback adjusts compositional difficulty dynamically. We evaluate VisualReasoningGym as (1) a source of on-policy RL training data and (2) a benchmark to measure compositional proficiency. During evaluation, even the best of 7 frontier models completes 8 difficulty levels of our benchmark on only 71.4% of images. During training, continuing RLVR from Qwen3-VL-8B raises held-out accuracy by +17.9 points and pass@5 compositional proficiency from 4.68 to 6.07 of 8 levels (within the range of the frontier models evaluated zero-shot). The gains transfer to 11/14 external benchmarks and to another model family, Nemotron-Omni (+7.6 accuracy points).",
+              "categories": [
+                "cs.AI",
+                "cs.CL",
+                "cs.CV",
+                "cs.LG"
+              ],
+              "published": "2026-12-15T15:58:00Z",
+              "url": "https://arxiv.org/abs/2612.24740",
+              "pdf_url": "https://arxiv.org/pdf/2612.24740v1",
+              "comment": "Project website: https://research.nvidia.com/labs/lpr/visualreasoninggym",
+              "figure_url": "https://arxiv.org/html/2612.24740v1/combined_figure.png",
+              "figure_caption": "Figure 3: VisualReasoningGym turns a static image-annotation pair into a RLVR environment. (a) The offline stage extracts metadata M M from the image and its source labels once. The online stage samples atomic visual questions from M M , each with an integer answer, and composes the answers with an ",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://research.nvidia.com/labs/lpr/visualreasoninggym"
+              }
+            },
             {
               "id": "2612.23239",
               "title": "SoloSpec: Turning Any LLM into Its Own Diffusion Drafter",
@@ -16055,7 +16170,7 @@
           ]
         }
       ],
-      "total": 56
+      "total": 59
     }
   ]
 }
