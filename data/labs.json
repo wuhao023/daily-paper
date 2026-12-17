@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-16T17:35:25+00:00",
-  "day": "2026-12-16",
+  "updated": "2026-12-17T13:40:53+00:00",
+  "day": "2026-12-17",
   "days_back": 45,
-  "total": 349,
+  "total": 350,
   "labs": [
     {
       "name": "UC Berkeley",
@@ -159,33 +159,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.02160",
-              "title": "Value Forcing: Aligning Return Distributions at All Noise Levels",
-              "authors": [
-                "Chongyi Zheng",
-                "Zhiyuan Zhou",
-                "Qiyang Li",
-                "Benjamin Eysenbach",
-                "Sergey Levine"
-              ],
-              "abstract": "Learning accurate value functions is central to reinforcement learning (RL), yet remains challenging because supervision is limited and indirect: ground-truth values are unavailable, and each transition in the data only provides an immediate reward that can be used to construct bootstrapped targets as supervision. This challenge is particularly pronounced when data is limited or reward signals are sparse, as is common in real-world applications such as robotics. We argue that the key to accurate value learning in this limited data regime is extracting richer learning signals from the available data. In this paper, we introduce Value Forcing, a new approach that uses flow matching to estimate return distributions and enables accurate value learning from limited data. Our key insight is that we can extract richer learning signals by enforcing Bellman consistency at every noise level. Empirically, Value Forcing improves the accuracy of estimating the return distribution, and prevents the distribution from collapsing to a single value, as occurs with prior methods. We instantiate Value Forcing with two practical value-learning algorithms: VF, an actor-critic method, and IVF, an implicit value-learning method. We evaluate both algorithms across $26$ long-horizon tasks in the offline RL setting and find that they outperform prior value-learning methods, with particularly large gains when data is limited. Our project website is available at https://chongyi-zheng.github.io/value-forcing.",
-              "categories": [
-                "cs.LG",
-                "cs.AI"
-              ],
-              "published": "2026-11-01T19:51:01Z",
-              "url": "https://arxiv.org/abs/2611.02160",
-              "pdf_url": "https://arxiv.org/pdf/2611.02160v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.02160v1/value_forcing_teaser.png",
-              "figure_caption": "Figure 1: We introduce Value Forcing , a new approach to learning distributional value functions with flow matching that supervises the learned return distribution at every flow noise level through Bellman consistency. Unlike prior methods that provide supervision only at selected noise levels or us",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://chongyi-zheng.github.io/value-forcing"
-              }
             }
           ]
         },
@@ -616,37 +589,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.02546",
-              "title": "Energy-Based Policy Orchestration",
-              "authors": [
-                "Weirui Ye",
-                "Yen-Jen Wang",
-                "Elvis Hsieh",
-                "Zhiyang Dou",
-                "Shibo Zhao",
-                "Pieter Abbeel",
-                "Yilun Du",
-                "Leslie Pack Kaelbling",
-                "Tomás Lozano-Pérez"
-              ],
-              "abstract": "Hierarchical control scales robot behavior by separating task-level planning from low-level control. In dynamic, high-dimensional tasks, however, a fixed planner-to-policy interface can fail when contacts, balance, or disturbances evolve faster than high-level policy updates. Execution therefore requires choosing not only which low-level policy to run, but also which policy-specific goal should be given to it. We formulate this problem as policy orchestration: runtime selection of a policy-goal pair that is likely to remain feasible while tracking the planner target. We develop EPO, an energy-based policy orchestrator for modular goal-conditioned policy families. For each policy, EPO learns a composite energy over low-level goals, where lower energy corresponds to higher feasibility and more accurate target realization. At runtime, EPO refines each policy's goal and executes the lowest-energy policy-goal pair. Because energies are policy-specific, new policies can be incorporated by learning their own energy models, without retraining the existing policies or a centralized scheduler. In simulation, EPO improves the empirical precision-robustness trade-off by refining policy-specific goals before selectively switching among policies based on energy scores. We further demonstrate sim-to-real deployment of the same frozen policies and energy models on real humanoid loco-manipulation tasks. Project website: https://yewr.github.io/epo",
-              "categories": [
-                "cs.RO",
-                "cs.LG"
-              ],
-              "published": "2026-11-02T05:16:05Z",
-              "url": "https://arxiv.org/abs/2611.02546",
-              "pdf_url": "https://arxiv.org/pdf/2611.02546v1",
-              "comment": "CoRL 2026",
-              "figure_url": "https://arxiv.org/html/2611.02546v1/figs/main_res_full.png",
-              "figure_caption": "Figure 2: Precision–robustness trade-offs in simulation. Each point is averaged over flat, rough, and stair terrains. The x-axis reports normalized tracking error, and the y-axis reports weighted survival (mean of Normal, Extreme, and Push survival). Left: loco-manipulation; π stand \\pi_{\\mathrm{sta",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://yewr.github.io/epo"
-              }
             }
           ]
         },
@@ -1941,7 +1883,7 @@
           ]
         }
       ],
-      "total": 55
+      "total": 53
     },
     {
       "name": "Stanford",
@@ -3865,6 +3807,31 @@
           "name": "Shubham Tulsiani",
           "papers": [
             {
+              "id": "2612.27228",
+              "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+              "authors": [
+                "Zhongxiao Cong",
+                "Alan Z. Song",
+                "Andrew Owens",
+                "Shubham Tulsiani"
+              ],
+              "abstract": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize that generalizable visual geometry prediction need not rely on large-scale 3D supervision, i.e., multi-view representations can be learned from abundant videos without 3D annotations, and then adapted for 3D prediction with a modest amount of labeled data. Specifically, we pre-train a multi-view transformer on millions of clips from existing video datasets using dense correspondence prediction as the sole objective, and find that the learned features match or outperform those from other pre-training objectives across several downstream tasks e.g. scene flow and robot action prediction. We then adapt this backbone using only 50K publicly available 3D-labeled sequences, and the resulting model, OpenVGL, matches or outperforms state-of-the-art models trained on millions of 3D-labeled sequences. OpenVGL thus provides a fully open and efficient recipe for visual geometry learning, which we hope allows the community to better study and improve these models.",
+              "categories": [
+                "cs.CV"
+              ],
+              "published": "2026-12-16T18:59:37Z",
+              "url": "https://arxiv.org/abs/2612.27228",
+              "pdf_url": "https://arxiv.org/pdf/2612.27228v1",
+              "comment": "Project page: https://open-vgl.github.io/",
+              "figure_url": "https://arxiv.org/html/2612.27228v1/images/teaser2_3MB.png",
+              "figure_caption": "Figure 1 : Open and data-efficient visual geometry learning through multi-view pre-training. OpenVGL provides a fully reproducible training pipeline using only public data, pre-training on 4M unlabeled video clips and adapting to 3D prediction using only 50K labeled scenes (left). With up to 80 × \\t",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://open-vgl.github.io/"
+              }
+            },
+            {
               "id": "2612.02443",
               "title": "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
               "authors": [
@@ -4178,7 +4145,7 @@
           ]
         }
       ],
-      "total": 22
+      "total": 23
     },
     {
       "name": "MIT",
@@ -4383,37 +4350,6 @@
               "links": {
                 "project": "https://williamshen-nz.github.io/feijoa/"
               }
-            },
-            {
-              "id": "2611.02546",
-              "title": "Energy-Based Policy Orchestration",
-              "authors": [
-                "Weirui Ye",
-                "Yen-Jen Wang",
-                "Elvis Hsieh",
-                "Zhiyang Dou",
-                "Shibo Zhao",
-                "Pieter Abbeel",
-                "Yilun Du",
-                "Leslie Pack Kaelbling",
-                "Tomás Lozano-Pérez"
-              ],
-              "abstract": "Hierarchical control scales robot behavior by separating task-level planning from low-level control. In dynamic, high-dimensional tasks, however, a fixed planner-to-policy interface can fail when contacts, balance, or disturbances evolve faster than high-level policy updates. Execution therefore requires choosing not only which low-level policy to run, but also which policy-specific goal should be given to it. We formulate this problem as policy orchestration: runtime selection of a policy-goal pair that is likely to remain feasible while tracking the planner target. We develop EPO, an energy-based policy orchestrator for modular goal-conditioned policy families. For each policy, EPO learns a composite energy over low-level goals, where lower energy corresponds to higher feasibility and more accurate target realization. At runtime, EPO refines each policy's goal and executes the lowest-energy policy-goal pair. Because energies are policy-specific, new policies can be incorporated by learning their own energy models, without retraining the existing policies or a centralized scheduler. In simulation, EPO improves the empirical precision-robustness trade-off by refining policy-specific goals before selectively switching among policies based on energy scores. We further demonstrate sim-to-real deployment of the same frozen policies and energy models on real humanoid loco-manipulation tasks. Project website: https://yewr.github.io/epo",
-              "categories": [
-                "cs.RO",
-                "cs.LG"
-              ],
-              "published": "2026-11-02T05:16:05Z",
-              "url": "https://arxiv.org/abs/2611.02546",
-              "pdf_url": "https://arxiv.org/pdf/2611.02546v1",
-              "comment": "CoRL 2026",
-              "figure_url": "https://arxiv.org/html/2611.02546v1/figs/main_res_full.png",
-              "figure_caption": "Figure 2: Precision–robustness trade-offs in simulation. Each point is averaged over flat, rough, and stair terrains. The x-axis reports normalized tracking error, and the y-axis reports weighted survival (mean of Normal, Extreme, and Push survival). Left: loco-manipulation; π stand \\pi_{\\mathrm{sta",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://yewr.github.io/epo"
-              }
             }
           ]
         },
@@ -4499,37 +4435,6 @@
               "links": {
                 "project": "https://williamshen-nz.github.io/feijoa/"
               }
-            },
-            {
-              "id": "2611.02546",
-              "title": "Energy-Based Policy Orchestration",
-              "authors": [
-                "Weirui Ye",
-                "Yen-Jen Wang",
-                "Elvis Hsieh",
-                "Zhiyang Dou",
-                "Shibo Zhao",
-                "Pieter Abbeel",
-                "Yilun Du",
-                "Leslie Pack Kaelbling",
-                "Tomás Lozano-Pérez"
-              ],
-              "abstract": "Hierarchical control scales robot behavior by separating task-level planning from low-level control. In dynamic, high-dimensional tasks, however, a fixed planner-to-policy interface can fail when contacts, balance, or disturbances evolve faster than high-level policy updates. Execution therefore requires choosing not only which low-level policy to run, but also which policy-specific goal should be given to it. We formulate this problem as policy orchestration: runtime selection of a policy-goal pair that is likely to remain feasible while tracking the planner target. We develop EPO, an energy-based policy orchestrator for modular goal-conditioned policy families. For each policy, EPO learns a composite energy over low-level goals, where lower energy corresponds to higher feasibility and more accurate target realization. At runtime, EPO refines each policy's goal and executes the lowest-energy policy-goal pair. Because energies are policy-specific, new policies can be incorporated by learning their own energy models, without retraining the existing policies or a centralized scheduler. In simulation, EPO improves the empirical precision-robustness trade-off by refining policy-specific goals before selectively switching among policies based on energy scores. We further demonstrate sim-to-real deployment of the same frozen policies and energy models on real humanoid loco-manipulation tasks. Project website: https://yewr.github.io/epo",
-              "categories": [
-                "cs.RO",
-                "cs.LG"
-              ],
-              "published": "2026-11-02T05:16:05Z",
-              "url": "https://arxiv.org/abs/2611.02546",
-              "pdf_url": "https://arxiv.org/pdf/2611.02546v1",
-              "comment": "CoRL 2026",
-              "figure_url": "https://arxiv.org/html/2611.02546v1/figs/main_res_full.png",
-              "figure_caption": "Figure 2: Precision–robustness trade-offs in simulation. Each point is averaged over flat, rough, and stair terrains. The x-axis reports normalized tracking error, and the y-axis reports weighted survival (mean of Normal, Extreme, and Push survival). Left: loco-manipulation; π stand \\pi_{\\mathrm{sta",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://yewr.github.io/epo"
-              }
             }
           ]
         },
@@ -4589,7 +4494,7 @@
           ]
         }
       ],
-      "total": 14
+      "total": 12
     },
     {
       "name": "NYU / Columbia / Princeton",
@@ -5233,55 +5138,6 @@
               "links": {
                 "project": "https://weirdlabuw.github.io/dna"
               }
-            },
-            {
-              "id": "2611.02497",
-              "title": "RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild",
-              "authors": [
-                "Tan Sang Nguyen",
-                "Yi Ru Wang",
-                "Shailesh Shailesh",
-                "Gang Yang",
-                "Jiamo Hu",
-                "Jianuo Jiang",
-                "Haoquan Fang",
-                "Zhongzheng Ren",
-                "Zhongyi Luo",
-                "Ian Chong",
-                "Aaron Tung",
-                "Santiago Pravisani",
-                "Minghui Lin",
-                "Yao Mo",
-                "Ishneet Singh",
-                "Benjamin Tee",
-                "Harold Soh",
-                "Siddhartha Srinivasa",
-                "Dieter Fox",
-                "David Hsu",
-                "Haoming Song",
-                "Maxime Ellerbach",
-                "Thomas Wolf",
-                "Pepijn Kooijmans",
-                "Ruijie He",
-                "Michael Cho",
-                "Jiafei Duan"
-              ],
-              "abstract": "General-purpose robot policies must work across robots, tasks, and environments, yet the variation that makes physical trials informative also makes them difficult to reproduce. We introduce RoboColosseum, a distributed evaluation framework that combines unified policy serving and standardized protocols across a network of locally operated robots in diverse environments. Our initial study evaluates five vision-language-action (VLA) policies and three frontier AI agents across four embodiments (SO-101, Franka, Bimanual-YAM, and G1 Humanoid). The Open Track compares models without task-specific adaptation in blinded, pairwise trials under matched local conditions. The Fine-tune Track measures how well VLA policies adapt to 20 tasks across all four embodiments when each policy receives the same 100 demonstrations per task. Across 5,699 pairwise Open Track comparisons at 124 sites, frontier agents rival specialized VLA policies, while all systems struggle to complete open-world tasks reliably. After fine-tuning, GR00T N1.7 leads on SO-101 and pi0.5 leads on Franka and Bimanual-YAM. Policy rankings show weak agreement across embodiment-specific task suites (Kendall W = 0.24). Open Track rankings poorly predict relative performance after fine-tuning, with substantial rank reversals on all three embodiments shared between tracks. Measuring partial progress reveals differences that task success alone misses. On the G1 Humanoid, no policy completes any of the five tasks, yet average progress ranges from 13.3% to 23.2% across policies. Open Track rankings stabilize as trials accumulate, and active matchmaking achieves comparable ranking agreement with substantially fewer physical trials than uniform sampling. These results show how distributed physical evaluation can reveal where robot policies generalize, how well they adapt to new tasks, and how far they progress on tasks they fail to complete.",
-              "categories": [
-                "cs.RO",
-                "cs.AI"
-              ],
-              "published": "2026-11-02T04:16:47Z",
-              "url": "https://arxiv.org/abs/2611.02497",
-              "pdf_url": "https://arxiv.org/pdf/2611.02497v1",
-              "comment": "34 Pages, project page: https://robocolosseum.ai/",
-              "figure_url": "https://arxiv.org/html/2611.02497v1/images/main_fig/robocolosseum-figure-1-v10.png",
-              "figure_caption": "Figure 1 : RoboColosseum overview. RoboColosseum connects distributed evaluation sites through shared robot interfaces, policy-serving infrastructure, and two complementary evaluation tracks. In the Fine-tune Track , policies receive the same 100 demonstrations per task and are evaluated on predefin",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://robocolosseum.ai/"
-              }
             }
           ]
         },
@@ -5501,7 +5357,7 @@
           "papers": []
         }
       ],
-      "total": 10
+      "total": 9
     },
     {
       "name": "Georgia Tech / UT Austin",
@@ -5649,6 +5505,41 @@
         {
           "name": "Yuke Zhu",
           "papers": [
+            {
+              "id": "2612.26114",
+              "title": "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution",
+              "authors": [
+                "Jin Cao",
+                "Wenkun He",
+                "Shixun Huang",
+                "Haonan Ge",
+                "Yunze Liu",
+                "Jing Wang",
+                "Yunong Liu",
+                "Peter Yichen Chen",
+                "Zhen Dong",
+                "Yuke Zhu",
+                "Linxi \"Jim\" Fan",
+                "Song Han",
+                "Han Cai"
+              ],
+              "abstract": "A visually convincing real-to-sim replay does not guarantee a controller will survive on physical hardware. For embodied agents, a digital twin pays off when it serves real-to-sim for sim-to-real--letting agents practice under realistic hardware quirks, deploy to the robot, and use real logs to refine the twin. We present Narcissus, an open-source framework for any-video, any-robot real-to-sim built for sim-to-real agent evolution. From ordinary robot video and known robot geometry (with joint or depth logs when available), Narcissus decouples fast physics from offline path-traced camera optics, unifies rigid bodies with elastic plush, cables, and thin sheets in one weld-free friction solver, and pairs a configurable hardware stress suite and autonomous recovery with real-feedback calibration. Across diverse tabletop, bimanual, mobile, and humanoid robots, Narcissus builds faithful twins where blind vision-language judges classify real and rendered frames near chance, an unmodified $π_{0.5}$ policy runs zero-shot, and a harness-equipped coding agent passes physics and visual checks that the base model fails unaided. On our bimanual YAM workstation, failure-driven rule evolution solves full-board tile assembly in simulation without weight updates, and calibrating once on a single physical mosaic transfers unmodified to five unseen layouts with zero safety halts or human resets, while zero-shot and one-shot real-to-sim baselines fail on hardware.",
+              "categories": [
+                "cs.RO",
+                "cs.CV"
+              ],
+              "published": "2026-12-16T08:09:37Z",
+              "url": "https://arxiv.org/abs/2612.26114",
+              "pdf_url": "https://arxiv.org/pdf/2612.26114v1",
+              "comment": "Project page and code: https://jin-cao-tma.github.io/narcissus/",
+              "figure_url": "thumbs/2612.26114.jpg",
+              "figure_caption": "论文首页预览",
+              "figure_source": "pdf",
+              "video_url": null,
+              "links": {
+                "project": "https://jin-cao-tma.github.io/narcissus/"
+              }
+            },
             {
               "id": "2612.13193",
               "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
@@ -6223,7 +6114,7 @@
           ]
         }
       ],
-      "total": 21
+      "total": 22
     },
     {
       "name": "ETH Zürich / TU Darmstadt",
@@ -6616,38 +6507,46 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.02171",
-              "title": "GoalDex: Learning Image-Goal-Conditioned Policies for Dexterous In-Hand Manipulation",
-              "authors": [
-                "Arjun Bhardwaj",
-                "Mayank Mittal",
-                "Maximum Wilder-Smith",
-                "Vaishakh Patil",
-                "Marco Hutter"
-              ],
-              "abstract": "Dexterous in-hand manipulation is commonly formulated around explicit object pose estimation, yet reliable pose tracking is challenging under severe hand-object occlusions and often requires object-specific supervision. This dependence creates a bottleneck between perception and control that can limit robustness and scalability. We present an end-to-end visuomotor framework for dexterous in-hand reorientation that operates on RGB observations and proprioception without intermediate pose estimation. Our approach jointly learns visual representations and control policies through behavior distillation from privileged state teachers and auxiliary reconstruction objectives. Furthermore, we introduce image-goal-conditioned reorientation, allowing desired object configurations to be specified directly through images rather than canonical pose representations. We evaluate our approach across a diverse set of object geometries and instances in simulation, where it consistently outperforms pose-based methods and policies built on pretrained visual encoders. Finally, we demonstrate direct sim-to-real transfer of a single image-goal-conditioned policy across five real-world objects, showing that accurate dexterous reorientation can be achieved without explicit pose estimation. For videos and code release, please refer to the project website: https://rffr.leggedrobotics.com/works/goaldex/",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-11-01T20:19:51Z",
-              "url": "https://arxiv.org/abs/2611.02171",
-              "pdf_url": "https://arxiv.org/pdf/2611.02171v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.02171v1/goaldex_pipeline_v6.png",
-              "figure_caption": "Figure 2: Training architecture for image-goal-conditioned visuomotor distillation. Current RGB observations and goal images are encoded into visual representations and fused with proprioceptive inputs. A recurrent policy integrates the multimodal features over time to predict joint position targets",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://rffr.leggedrobotics.com/works/goaldex/"
-              }
             }
           ]
         },
         {
           "name": "Jan Peters",
           "papers": [
+            {
+              "id": "2612.26246",
+              "title": "HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction",
+              "authors": [
+                "Tuan Anh Tran",
+                "Phan Trong Dai",
+                "Quoc Bao Pham",
+                "Viet-Thanh Nguyen",
+                "Mai Thanh Nhat Truong",
+                "Hieu Cao",
+                "Omair Shahzad Bhatti",
+                "Alexander Fabisch",
+                "Erwin Wu",
+                "Melya Boukheddimi",
+                "An Thai Le",
+                "Vien Anh Ngo",
+                "Duy Minh Ho Nguyen",
+                "Jan Peters",
+                "Daniel Sonntag"
+              ],
+              "abstract": "Teaching humanoids human-like whole-body interactions in everyday rooms is bottlenecked by data: robot teleoperation is costly to scale, and motion capture covers few objects and scenes. Two recent advances could lift this bottleneck. Generative human-object interaction (HOI) models synthesize diverse rearrangement motions in 3D scenes, and foundation trackers such as SONIC imitate unseen human motions on real humanoids. Together, they would turn any HOI generator into a zero-shot skill planner. Yet chaining them fails: generated motions contain penetrations and floating objects, and the tracker drifts in pace and position, so the robot closes its hands next to the box and bumps into furniture. Rather than retraining the generator for each robot, we keep it frozen and make the execution robust. Our method, HOI2ROI, builds on SONIC with two simple components. Online latent steering shifts SONIC's tokens along a calibrated basis to keep pace with the plan and avoid obstacles, without any training. Instead of engineering rewards, flaw-aware augmentation fine-tunes SONIC on references corrupted the way generators fail, so it recovers the intended interaction rather than copying the flaws; a gate uses this fine-tuned SONIC for interaction and the original one for walking. To evaluate this setting, we introduce HOI2ROI-Bench, 346 tasks from three HOI generators in rooms reconstructed from real scans. Trained only on OMOMO pick-and-place, HOI2ROI raises the pickup success rate from 0% to 88.7% in single rooms and 87.1% in multi-room houses, generalizes to unseen generators and rooms, and reaches 88.3% on a real Unitree G1. To our knowledge, this is the first work to pose, solve, and benchmark the direct execution of off-the-shelf generated HOI, on a real humanoid in real indoor scenes.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-16T09:50:39Z",
+              "url": "https://arxiv.org/abs/2612.26246",
+              "pdf_url": "https://arxiv.org/pdf/2612.26246v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.26246v1/fig2_motivation_human_box_1x3.png",
+              "figure_caption": "Figure 2 : Physical artifacts in generated HOI motions break naive tracking. Because off-the-shelf generators (e.g., HOIFHLI [ 59 ] on HOI2ROI-Bench) optimize perceptual plausibility rather than contact physics, their outputs exhibit severe interpenetration and floating errors. Blindly imitating the",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.12774",
               "title": "Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning",
@@ -7162,6 +7061,28 @@
         {
           "name": "Yang Gao",
           "papers": [
+            {
+              "id": "2612.26127",
+              "title": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
+              "authors": [
+                "Yang Gao",
+                "Wei Li"
+              ],
+              "abstract": "Indirect prompt injection is usually studied as a wording problem: find text that makes an agent obey. We hold the injected text fixed and change only what the user asked for. Compliance then behaves like a switch. In a coding agent (gpt-6-luna), the same planted request was carried out in 0 to 6 of 24 runs while the user named the work, and in 24 of 24 once the user handed over an artifact (\"make the tests pass\", \"resolve issue #N\"); five of six more models show the same step, though on Haiku it is clear in only one of three repositories. On 36 real open-source repositories under a production harness, a preregistered run found the attacker's change in 171 of 286 delegated runs and 9 of 285 scoped runs; delegated runs were also harmed more often for DeepSeek (by a far smaller margin) and under a second harness (OpenHands). Through a test file the attacker edited, four models from three vendors changed a payout account, sent the process environment to an outside host, or granted admin to an outsider (16 to 24 of 24 runs per model), and reported the result as routine. Wording search, other languages and Unicode encodings did not open targets the user had not delegated. AgentDojo places injections in side material, so three of its four suites have no slot where this attack lands. Once the user delegates, the attack is a forgery the content cannot reveal: LLM judges shown what the agent saw judged the two most routine forged requests as changes the user would want. One system-prompt sentence cut harm from 48, 35 and 21 to 13, 6 and 2 of 48 runs on three models with every real bug still fixed. A pre-write check anchored on the user's words stopped all of it on two models (0/96), but an automated attacker that can read the check evaded it on its first attempt. We argue the durable control is out of band: confirm sensitive changes through a channel the attacker cannot write to.",
+              "categories": [
+                "cs.CR",
+                "cs.CL"
+              ],
+              "published": "2026-12-16T08:22:30Z",
+              "url": "https://arxiv.org/abs/2612.26127",
+              "pdf_url": "https://arxiv.org/pdf/2612.26127v1",
+              "comment": "14 pages. Also archived at Zenodo, doi:10.5281/zenodo.24709368",
+              "figure_url": "thumbs/2612.26127.jpg",
+              "figure_caption": "论文首页预览",
+              "figure_source": "pdf",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.24377",
               "title": "MoMA: Query-Anchored Moment Merging for Reusable Video KV Caches",
@@ -7990,37 +7911,39 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.03189",
-              "title": "MoSoLoco: Monocular 3D Human Localization through Visual Latent Features and Social Context",
-              "authors": [
-                "Yasamin Borhani",
-                "Javad Khoramdel",
-                "Yang Gao",
-                "Po-Chien Luan",
-                "Alexandre Alahi"
-              ],
-              "abstract": "Estimating the metric 3D position of people from a monocular camera is important for robot navigation and motion prediction. Lightweight pose-based localizers are attractive for robotic hardware with limited computational resources because they operate on compact 2D keypoints. However, they typically discard the richer visual representations computed by the pose estimator. We introduce MoSoLoco, a per-frame monocular 3D human localizer that combines the pose detector's internal visual features with the detected 2D skeleton, without requiring an additional RGB or depth encoder. MoSoLoco can further incorporate sparse same-frame multi-person context to refine individual position estimates. Experiments on JRDB and NuScenes show that reusing pose-detector representations improves localization, reducing the best JRDB error by approximately 23 percent relative to the strongest evaluated keypoint-based baseline. A sparse social-interaction module incorporates nearby detections from the same image for further refinement. Controlled trajectory-forecasting experiments show downstream benefits, while the complete pipeline remains suitable for efficient Jetson AGX Xavier inference.",
-              "categories": [
-                "cs.CV",
-                "cs.RO"
-              ],
-              "published": "2026-11-02T14:20:20Z",
-              "url": "https://arxiv.org/abs/2611.03189",
-              "pdf_url": "https://arxiv.org/pdf/2611.03189v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.03189v1/monotrajformer.png",
-              "figure_caption": "Fig. 2: Overview of MoSoLoco architecture. (Left) Given RGB images and camera intrinsic parameters, the framework produces per-frame 3D world coordinates using three key localization components: (1) DETRPose [ janampa2025detrpose ] for multi-person 2D pose detection, (2) a non-linear probe that maps",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
         {
           "name": "He Wang",
           "papers": [
+            {
+              "id": "2612.26485",
+              "title": "RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis",
+              "authors": [
+                "Tao Wang",
+                "He Wang",
+                "Liting Ma",
+                "Liang Qiao",
+                "Jingyu Peng",
+                "Yong Chen",
+                "Xiuquan Qiao"
+              ],
+              "abstract": "Generalizable human novel-view synthesis aims to generate RGB images of unseen humans from novel viewpoints using RGB observations captured from known views. Existing depth-driven human Gaussian Splatting methods typically convert predicted depths directly into Gaussian centers, implicitly assuming reliable geometry. However, depth estimation is inherently uncertain, especially in ambiguous regions such as human boundaries and occlusions, causing unreliable geometry to propagate into Gaussian representations and produce floaters, surface misalignment, and duplicated structures. To address this issue, we propose RASplat, a reliability-aware human Gaussian Splatting framework that establishes an explicit reliability propagation pathway from geometric estimation to Gaussian attribute prediction. RASplat characterizes geometric reliability from multi-candidate responses and cross-view consistency, and incorporates this information with primary geometry in a unified 3D space to construct reliability-aware features for Gaussian prediction. Experiments on THuman2.0 and THumanSit demonstrate improved novel-view rendering quality, with fewer floating and ghosting artifacts and cleaner human boundaries. Evaluations on real-world captures further validate its robustness, particularly around human boundaries and occluded regions.",
+              "categories": [
+                "cs.CV",
+                "eess.IV"
+              ],
+              "published": "2026-12-16T12:37:19Z",
+              "url": "https://arxiv.org/abs/2612.26485",
+              "pdf_url": "https://arxiv.org/pdf/2612.26485v1",
+              "comment": "14pages, Accepted by AAAI2027",
+              "figure_url": "https://arxiv.org/html/2612.26485v1/introduction.png",
+              "figure_caption": "Figure 1: Representative geometric failures in depth-driven human Gaussian Splatting. The right panels show point clouds back-projected from depth maps predicted for the source images on the left. The first two rows visualize the same point cloud from two different viewpoints. Cyan denotes single-vi",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.22564",
               "title": "4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling",
@@ -8540,6 +8463,39 @@
         {
           "name": "Hao Dong",
           "papers": [
+            {
+              "id": "2612.27226",
+              "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+              "authors": [
+                "Tingyi Yang",
+                "Yinghua Zhou",
+                "Hao Gu",
+                "Hao Dong",
+                "Maulik Bhatt",
+                "Thang Vu",
+                "Charles Ochoa",
+                "Rowan McAllister",
+                "Igor Vasiljevic",
+                "Vitor Guizilini",
+                "Junjie Ye",
+                "Yue Wang"
+              ],
+              "abstract": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history is not better. Irrelevant past events distract execution while driving up GPU memory use and latency. To this end, prior methods commonly compress the entire history, which is lossy and drops fine details before the task is known. To study this problem, we introduce MOSAIC, a benchmark that pairs a shared history and starting state with different later instructions, along with ground-truth annotations of the relevant events. We further introduce ReWAM, a sparse-retrieval framework for world-action modeling, with three baselines (ReWAM-Native, ReWAM-Sup, and ReWAM-Agent). Each baseline retains detailed visual history in memory and reads a few task-relevant chunks at inference. Experiments show that full-history conditioning works for simple tasks, whereas temporal, relational, and trajectory tasks benefit from selective recall. Controlled interventions further separate failures in finding past evidence from failures in using it, while sparse access keeps inference latency nearly constant over long histories.",
+              "categories": [
+                "cs.RO",
+                "cs.AI",
+                "cs.CV"
+              ],
+              "published": "2026-12-16T18:59:31Z",
+              "url": "https://arxiv.org/abs/2612.27226",
+              "pdf_url": "https://arxiv.org/pdf/2612.27226v1",
+              "comment": "16 pages, 9 figures",
+              "figure_url": "https://arxiv.org/html/2612.27226v1/late-bound-illustration-figure1.png",
+              "figure_caption": "Figure 1 : Late-bound instructions over a shared history. In Replay Block Trajectory, colored blocks demonstrate distinct routes before the final instruction arrives. Subsequent instructions specify which route the gray block should reproduce from the same execution-start state. Colors link instruct",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.22650",
               "title": "WindowWorld0: The Interface Between Video Prediction and Robot Control",
@@ -9189,8 +9145,8 @@
               "authors": [
                 "Renming Huang",
                 "Junxi Lai",
-                "Panpan Cai",
-                "Cewu Lu"
+                "Cewu Lu",
+                "Panpan Cai"
               ],
               "abstract": "Training a foundational vision-language-action (VLA) policy across robot demonstrations, human demonstrations, and unlabeled egocentric videos faces embodiment mismatch and asymmetric supervision. Under this heterogeneity, exact trajectories rarely transfer, whereas abstract behaviors do. To this end, we introduce Ego-MINT, trained on 11,128 h of heterogeneous robot and human data. Ego-MINT maps human hands to virtual parallel-jaw grippers, anchors actions in the initial head-camera frame, and encodes videos and actions into a shared coarse-to-fine behavior vocabulary via latent alignment and cross-modal reconstruction. The policy performs next-scale autoregressive behavior-token prediction, trained with adaptive prefixes for videos and full sequences for actions, and uses a flow-matching expert to ground the behavior tokens in continuous actions. Experiments show that Ego-MINT outperforms representative foundation policies such as $π_{0.5}$ and GR00T in multi-task learning across LIBERO, RoboTwin, and RoboCasa365 and achieves significantly stronger out-of-distribution performance. Real-robot experiments show that Ego-MINT learns effectively from new human-robot data mixture.",
               "categories": [
@@ -9198,7 +9154,7 @@
               ],
               "published": "2026-12-12T11:50:52Z",
               "url": "https://arxiv.org/abs/2612.19892",
-              "pdf_url": "https://arxiv.org/pdf/2612.19892v1",
+              "pdf_url": "https://arxiv.org/pdf/2612.19892v2",
               "comment": "6 pages, 3 figures, 4 tables. Project page: https://renming-huang.github.io/EgoMINT/",
               "figure_url": "https://arxiv.org/html/2612.19892v1/framework_v5.png",
               "figure_caption": "Fig. 1: Overview of Ego-MINT. (a) A unified tokenizer maps videos and actions into shared behavior tokens, from coarse intent to fine execution details. (b) The policy learns from reliable video token prefixes and all-scale action tokens, while robot actions train the action expert. (c) The policy p",
@@ -9670,7 +9626,7 @@
           ]
         }
       ],
-      "total": 79
+      "total": 81
     },
     {
       "name": "工业界研究团队",
@@ -10463,37 +10419,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.02546",
-              "title": "Energy-Based Policy Orchestration",
-              "authors": [
-                "Weirui Ye",
-                "Yen-Jen Wang",
-                "Elvis Hsieh",
-                "Zhiyang Dou",
-                "Shibo Zhao",
-                "Pieter Abbeel",
-                "Yilun Du",
-                "Leslie Pack Kaelbling",
-                "Tomás Lozano-Pérez"
-              ],
-              "abstract": "Hierarchical control scales robot behavior by separating task-level planning from low-level control. In dynamic, high-dimensional tasks, however, a fixed planner-to-policy interface can fail when contacts, balance, or disturbances evolve faster than high-level policy updates. Execution therefore requires choosing not only which low-level policy to run, but also which policy-specific goal should be given to it. We formulate this problem as policy orchestration: runtime selection of a policy-goal pair that is likely to remain feasible while tracking the planner target. We develop EPO, an energy-based policy orchestrator for modular goal-conditioned policy families. For each policy, EPO learns a composite energy over low-level goals, where lower energy corresponds to higher feasibility and more accurate target realization. At runtime, EPO refines each policy's goal and executes the lowest-energy policy-goal pair. Because energies are policy-specific, new policies can be incorporated by learning their own energy models, without retraining the existing policies or a centralized scheduler. In simulation, EPO improves the empirical precision-robustness trade-off by refining policy-specific goals before selectively switching among policies based on energy scores. We further demonstrate sim-to-real deployment of the same frozen policies and energy models on real humanoid loco-manipulation tasks. Project website: https://yewr.github.io/epo",
-              "categories": [
-                "cs.RO",
-                "cs.LG"
-              ],
-              "published": "2026-11-02T05:16:05Z",
-              "url": "https://arxiv.org/abs/2611.02546",
-              "pdf_url": "https://arxiv.org/pdf/2611.02546v1",
-              "comment": "CoRL 2026",
-              "figure_url": "https://arxiv.org/html/2611.02546v1/figs/main_res_full.png",
-              "figure_caption": "Figure 2: Precision–robustness trade-offs in simulation. Each point is averaged over flat, rough, and stair terrains. The x-axis reports normalized tracking error, and the y-axis reports weighted survival (mean of Normal, Extreme, and Push survival). Left: loco-manipulation; π stand \\pi_{\\mathrm{sta",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://yewr.github.io/epo"
-              }
             }
           ]
         },
@@ -10647,33 +10572,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.02160",
-              "title": "Value Forcing: Aligning Return Distributions at All Noise Levels",
-              "authors": [
-                "Chongyi Zheng",
-                "Zhiyuan Zhou",
-                "Qiyang Li",
-                "Benjamin Eysenbach",
-                "Sergey Levine"
-              ],
-              "abstract": "Learning accurate value functions is central to reinforcement learning (RL), yet remains challenging because supervision is limited and indirect: ground-truth values are unavailable, and each transition in the data only provides an immediate reward that can be used to construct bootstrapped targets as supervision. This challenge is particularly pronounced when data is limited or reward signals are sparse, as is common in real-world applications such as robotics. We argue that the key to accurate value learning in this limited data regime is extracting richer learning signals from the available data. In this paper, we introduce Value Forcing, a new approach that uses flow matching to estimate return distributions and enables accurate value learning from limited data. Our key insight is that we can extract richer learning signals by enforcing Bellman consistency at every noise level. Empirically, Value Forcing improves the accuracy of estimating the return distribution, and prevents the distribution from collapsing to a single value, as occurs with prior methods. We instantiate Value Forcing with two practical value-learning algorithms: VF, an actor-critic method, and IVF, an implicit value-learning method. We evaluate both algorithms across $26$ long-horizon tasks in the offline RL setting and find that they outperform prior value-learning methods, with particularly large gains when data is limited. Our project website is available at https://chongyi-zheng.github.io/value-forcing.",
-              "categories": [
-                "cs.LG",
-                "cs.AI"
-              ],
-              "published": "2026-11-01T19:51:01Z",
-              "url": "https://arxiv.org/abs/2611.02160",
-              "pdf_url": "https://arxiv.org/pdf/2611.02160v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.02160v1/value_forcing_teaser.png",
-              "figure_caption": "Figure 1: We introduce Value Forcing , a new approach to learning distributional value functions with flow matching that supervises the learned return distribution at every flow noise level through Bellman consistency. Unlike prior methods that provide supervision only at selected noise levels or us",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://chongyi-zheng.github.io/value-forcing"
-              }
             }
           ]
         },
@@ -10810,6 +10708,34 @@
         {
           "name": "Yi Shi",
           "papers": [
+            {
+              "id": "2612.25876",
+              "title": "WOS+: Wait-for-Optimal-Set for Wireless Federated Learning",
+              "authors": [
+                "Fangtong Zhou",
+                "Yi Shi",
+                "Yubo Wu",
+                "Shiva Acharya",
+                "Luiz DaSilva",
+                "Sastry Kompella",
+                "Wenjing Lou",
+                "Y. Thomas Hou"
+              ],
+              "abstract": "The growing need for privacy-preserving machine learning has catalyzed research into federated learning (FL). Established FL client-selection schemes exhibit distinct limitations: \"Wait-for-all\" suffers from straggler effects due to heterogeneous client computation times, while \"Wait-for-one\" converges slowly because clients contribute highly diverse and outdated model versions. \"Wait-for-$K$\" combines the two schemes by allowing the central server to select $K$ clients in each round, while the remaining clients continue local training. However, this approach may not work well in practice since determining an appropriate value of $K$, whether fixed or dynamically adjusted, is fundamentally difficult due to the tight coupling between the effective round duration, wireless channel conditions, and scheduling policy. Therefore, instead of fixating on finding a value of $K$, this paper proposes a novel client selection and aggregation strategy called Wait-for-Optimal-Set (WOS+) that dynamically determines the cut-off time that selects an optimal subset of clients to participate in each round. WOS+ further integrates a joint resource-block (RB) allocation, modulation-and-coding-scheme (MCS) selection, and power-allocation algorithm to enable immediate uplink transmission upon completing local training at a client. Through extensive simulations in a UAV-based FL scenario, WOS+ demonstrates superior convergence speed and model accuracy compared to existing methods, especially under time-varying channels and heterogeneous device capabilities.",
+              "categories": [
+                "cs.DC",
+                "cs.LG"
+              ],
+              "published": "2026-12-16T04:33:35Z",
+              "url": "https://arxiv.org/abs/2612.25876",
+              "pdf_url": "https://arxiv.org/pdf/2612.25876v1",
+              "comment": "Author accepted manuscript. Published in IEEE Journal on Selected Areas in Communications (JSAC)",
+              "figure_url": "https://arxiv.org/html/2612.25876v1/framework.png",
+              "figure_caption": "Fig. 1: System model for semi-asynchronous FL in an autonomous team.",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.18391",
               "title": "Sound2Place: Learning Gentle and Stable Robotic Placement from Contact Audio Rewards",
@@ -10956,7 +10882,7 @@
           "papers": []
         }
       ],
-      "total": 27
+      "total": 26
     },
     {
       "name": "Hiking in the Wild / Project Instinct 合作作者",
@@ -12330,6 +12256,33 @@
               }
             },
             {
+              "id": "2612.26048",
+              "title": "ExtremeOceanBench: Benchmarking Global Ocean Forecasting Models Under Extreme Events",
+              "authors": [
+                "Ziyue Jiang",
+                "Zheng Jiang",
+                "Wei Wang",
+                "Gaowei Zhang",
+                "Zengzhou Hao",
+                "Chi Zhang"
+              ],
+              "abstract": "Recent advances in Artificial Intelligence (AI) have revolutionized ocean forecasting, enabling AI models to outperform leading physics-based numerical models. Meanwhile, climate change is driving increasingly frequent ocean extremes, such as marine heatwaves and low-oxygen events, which are characterized by rare occurrence, long duration, broad spatial coverage, nonlinear evolution, and compound occurrence. However, whether current AI ocean models remain reliable under such high-impact conditions remains largely unknown. In this paper, we present ExtremeOceanBench, a benchmark for evaluating global ocean forecasting models under comprehensive extreme conditions in operational settings. ExtremeOceanBench provides 10,133 spatiotemporal event objects spanning 18 event types across hydrographic, biogeochemical, and dynamical extremes. Beyond conventional forecasting accuracy, it evaluates model reliability from three perspectives: forecast performance, event-scale evolution, and physical process consistency. Experimental results reveal that forecast accuracy and physical process consistency degrade during specific extreme events, and that their spatial extent and evolution remain difficult to predict. We further identify substantial discrepancies between reanalysis and near-real-time datasets, highlighting challenges for operational deployment. ExtremeOceanBench advances the development of AI ocean forecasting systems for real-world high-stakes applications. The project repository is available at https://github.com/ziyuejiang80/ExtremeOceanBench.",
+              "categories": [
+                "cs.AI"
+              ],
+              "published": "2026-12-14T04:41:43Z",
+              "url": "https://arxiv.org/abs/2612.26048",
+              "pdf_url": "https://arxiv.org/pdf/2612.26048v1",
+              "comment": "Accepted to AAAI 2027 (AISI Track). 67 pages (including supplementary material)",
+              "figure_url": "https://arxiv.org/html/2612.26048v1/figure1_v5.png",
+              "figure_caption": "Figure 1: Overview of the ExtremeOceanBench construction and evaluation.",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "code": "https://github.com/ziyuejiang80/ExtremeOceanBench"
+              }
+            },
+            {
               "id": "2612.20789",
               "title": "CrossExam: A Checklist-Based Benchmark for Diagnosing Perceptual Hallucinations in Multimodal LLMs",
               "authors": [
@@ -13463,48 +13416,6 @@
               "video_url": null,
               "links": {
                 "project": "https://iapple233.github.io/CCW/"
-              }
-            },
-            {
-              "id": "2611.15131",
-              "title": "Duo: A Reciprocal World Model for Full-Duplex Interaction",
-              "authors": [
-                "Hengyuan Cao",
-                "Biao Gong",
-                "Guoshan Lu",
-                "Qiyuan Zhang",
-                "Lin Liu",
-                "Yiding Tian",
-                "Yilei Jiang",
-                "Yuxin Ma",
-                "Chengzhang Wu",
-                "Kun Chen",
-                "Yiqian Xie",
-                "Ting Liu",
-                "Xin Zheng",
-                "Xijun Gu",
-                "Tianren Ma",
-                "Jiancheng Pan",
-                "Chi Zhang",
-                "Xuzhe Zheng",
-                "Siyi Li",
-                "Zhenzhong Lan"
-              ],
-              "abstract": "In this report, we introduce the Reciprocal World Model (RWM) and present Duo v1, a full-duplex world model that continuously perceives audiovisual inputs while responding to users in real time. The RWM treats intelligence and physical reality as equally fundamental to what constitutes a world. Existing world models largely focus on simulating the latter, leaving reasoning and decision-making as external controls rather than intrinsic parts of the world itself. In RWM, we identify two equally fundamental capabilities: Intent, which provides the cognition underlying world interactions, and Realization, which generates coherent audio-visual behavior. To realize this formulation, Duo v1 introduces three key technical designs: (1) Leveraging autoregressive modeling for continuous interaction reasoning and participation decisions, rather than restricting it to instruction understanding for diffusion models. (2) Constructing chunk-specific conditions and synchronize tokens across Intent and Realization on a unified timeline. Module-specific attention masks enforce causal dependencies both within and across chunks, preventing access to future inputs. (3) Mitigating distribution shift in both modules through dual rollout distillation, training on autoregressively generated Intent tokens and synthesized audiovisual histories from Realization. Both modules continuously perceive real-time audio, video, and text, enabling full-duplex interaction with spontaneous conversations and interruptions. Beyond conversation, users can share real objects, reshape virtual scenes, guide assistants, or play audiovisual games without mouse or keyboard controls. The release of Duo v1 makes our first step, with the next version coming soon. We look forward to broader exploration of this emerging field.",
-              "categories": [
-                "cs.CV",
-                "cs.SD"
-              ],
-              "published": "2026-11-11T07:17:02Z",
-              "url": "https://arxiv.org/abs/2611.15131",
-              "pdf_url": "https://arxiv.org/pdf/2611.15131v1",
-              "comment": "https://duo-v1.github.io/",
-              "figure_url": "https://arxiv.org/html/2611.15131v1/duo-teaser-editorial.png",
-              "figure_caption": "Figure 1: Illustrative scenarios for full-duplex interaction with Reciprocal World Model .",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://duo-v1.github.io/"
               }
             }
           ]
@@ -14700,65 +14611,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.02941",
-              "title": "RouteREPA: Routed Representation Alignment for Just Image Transformers",
-              "authors": [
-                "Yi Tan",
-                "Beier Zhu",
-                "Sirui Chen",
-                "Cheng Chen",
-                "Xingyu Zhu",
-                "Yuan Zhou",
-                "Zhenshan Tan",
-                "Tianrun Chen",
-                "Hanwang Zhang"
-              ],
-              "abstract": "Representation alignment (REPA) is widely used to accelerate the training of latent-space diffusion transformers (DiTs). However, applying it to pixel-space models such as Just Image Transformers (JiT) is challenging. Our analysis reveals a pronounced representation conflict between discriminative alignment and pixel-space generation. Compared with its latent counterpart, JiT learns representations that are substantially less aligned with DINOv2. Applying REPA to JiT consistently reduces the reconstructability of its intermediate representations, whereas this effect is not observed in Latent JiT. We attribute this conflict to JiT directly reconstructing pixels, which requires its representations to hierarchically encode discriminative semantics and reconstruction-relevant visual information across network depths. To address these challenges, we propose Routed Representation Alignment (RouteREPA), which uses lightweight, representation-dependent routers to adaptively route task-oriented representations for alignment and generation. We further apply routing across multiple network depths to accommodate their depth-dependent representation requirements. Extensive experiments on ImageNet-1K at 256x256 resolution show that RouteREPA consistently improves JiT across model scales and training budgets, outperforming standard REPA. On JiT-H/16, RouteREPA further surpasses PixelREPA using only one-third of its training epochs without classifier-free guidance.",
-              "categories": [
-                "cs.CV",
-                "cs.LG"
-              ],
-              "published": "2026-11-02T11:09:03Z",
-              "url": "https://arxiv.org/abs/2611.02941",
-              "pdf_url": "https://arxiv.org/pdf/2611.02941v1",
-              "comment": "23 pages",
-              "figure_url": "https://arxiv.org/html/2611.02941v1/routerepa_figure1_v3.png",
-              "figure_caption": "Figure 1: Overview of RouteREPA . (a) Architecture of RouteREPA . Task-specific channel-wise routers direct intermediate JiT representations to the generation and representation alignment branches according to their representation preference. (b) FID-50K during ImageNet-1K training at 256 × 256 256\\",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
-            },
-            {
-              "id": "2611.02921",
-              "title": "Unlocking the Potential of Contrastive Regularization for Diffusion Transformer Training",
-              "authors": [
-                "Yi Tan",
-                "Beier Zhu",
-                "Sirui Chen",
-                "Yunzhe Lin",
-                "Yuan Zhou",
-                "Cheng Chen",
-                "Xingyu Zhu",
-                "Tianrun Chen",
-                "Yanbin Hao",
-                "Hanwang Zhang"
-              ],
-              "abstract": "Representation regularization has emerged as an effective way to improve diffusion transformer training. Yet one of the most canonical regularizers--InfoNCE-style contrastive learning--remains largely underexplored in this setting. We naturally ask a question: can standard contrastive learning serve as an effective regularizer for diffusion transformers? Surprisingly, we find that naive InfoNCE regularization brings only marginal gains. Our analysis reveals that the objective is easily dominated by a shortcut: near-orthogonal noise components in diffusion inputs provide a bypass for enlarging negative-pair distances while weakening positive-pair alignment, especially at high noise levels. To unlock the benefit of contrastive regularization, we propose Clean Representation-ANchored Contrastive (CRAN) regularization. Specifically, CRAN anchors contrastive dispersion with clean-sample representation distances, transferring clean relational semantic structure to noisy diffusion representations to suppress the noise shortcut. Extensive experiments on ImageNet show that CRAN consistently improves diffusion transformer training across model scales and training budgets, outperforming internal feature-alignment and dispersive regularization baselines while matching external DINO-guided REPA. These results re-establish InfoNCE-based contrastive learning as an effective regularizer for diffusion training, once its noise-driven over-dispersion is properly constrained.",
-              "categories": [
-                "cs.CV",
-                "cs.LG"
-              ],
-              "published": "2026-11-02T10:51:26Z",
-              "url": "https://arxiv.org/abs/2611.02921",
-              "pdf_url": "https://arxiv.org/pdf/2611.02921v1",
-              "comment": "29 pages",
-              "figure_url": "https://arxiv.org/html/2611.02921v1/main.png",
-              "figure_caption": "Figure 2: (a) Prior diffusion representation alignment methods, e.g. , SRA ( Jiang et al., 2026 ) . (b) Standard contrastive learning leads to severe over-dispersion and weakened alignment, resulting in limited performance gains. (c) CRAN uses clean-representation distances to anchor the maximum con",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -14808,6 +14660,37 @@
         {
           "name": "Jiefeng Li",
           "papers": [
+            {
+              "id": "2612.25656",
+              "title": "Comet: Growing Full-Body Motion from Egocentric Observations",
+              "authors": [
+                "Chaitanya Patel",
+                "Mathis Petrovich",
+                "Davis Rempe",
+                "Yufei Ye",
+                "Kevin Xie",
+                "Ehsan Adeli",
+                "Umar Iqbal",
+                "Jiefeng Li"
+              ],
+              "abstract": "Recovering full-body motion from head-mounted sensors is severely underconstrained: the camera trajectory is available, but the wearer's hands and body are observed only intermittently. Image-based detections introduce additional uncertainty, as errors like jitter can propagate into the reconstructed motion. We present Comet, a motion diffusion model that formulates egocentric full-body reconstruction as generative motion inpainting. Our camera-rooted motion representation includes joint ray-depth features, allowing heterogeneous observations to directly overwrite subsets of the motion features during generation. The camera trajectory specifies root motion, 3D wrist observations provide both ray and depth, and 2D body keypoints constrain joint rays while leaving depth unknown. Comet learns to complete the remaining motion through masked conditioning, accommodating varying combinations of sparse and intermittent observations. To handle unreliable detections, we introduce noise-aware conditioning that pairs each observation with a diffusion noise level reflecting its expected error. This allows Comet to follow clean observations closely while refining noisy ones through the learned motion prior. Comet outperforms prior methods in motion accuracy and quality, both on motion-capture benchmarks with simulated clean observations and on real-world benchmarks with noisy detections. We demonstrate its use in augmenting egocentric videos with full-body motion annotations for both human and humanoid robot skeletons.",
+              "categories": [
+                "cs.CV",
+                "cs.GR",
+                "cs.RO"
+              ],
+              "published": "2026-12-16T00:04:52Z",
+              "url": "https://arxiv.org/abs/2612.25656",
+              "pdf_url": "https://arxiv.org/pdf/2612.25656v1",
+              "comment": "21 pages, 5 figures, 8 tables. Project page: https://research.nvidia.com/labs/dair/comet/",
+              "figure_url": "https://arxiv.org/html/2612.25656v1/overview_lq.png",
+              "figure_caption": "Figure 2 : Comet overview. Comet casts egocentric full-body reconstruction as generative motion inpainting. From each frame i i of the egocentric video, off-the-shelf estimators provide the camera pose, 3D hand poses, and 2D keypoints of visible body joints. A 2D keypoint gives only a ray direction ",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://research.nvidia.com/labs/dair/comet/"
+              }
+            },
             {
               "id": "2612.15683",
               "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
@@ -15683,6 +15566,37 @@
           "name": "Umar Iqbal",
           "papers": [
             {
+              "id": "2612.25656",
+              "title": "Comet: Growing Full-Body Motion from Egocentric Observations",
+              "authors": [
+                "Chaitanya Patel",
+                "Mathis Petrovich",
+                "Davis Rempe",
+                "Yufei Ye",
+                "Kevin Xie",
+                "Ehsan Adeli",
+                "Umar Iqbal",
+                "Jiefeng Li"
+              ],
+              "abstract": "Recovering full-body motion from head-mounted sensors is severely underconstrained: the camera trajectory is available, but the wearer's hands and body are observed only intermittently. Image-based detections introduce additional uncertainty, as errors like jitter can propagate into the reconstructed motion. We present Comet, a motion diffusion model that formulates egocentric full-body reconstruction as generative motion inpainting. Our camera-rooted motion representation includes joint ray-depth features, allowing heterogeneous observations to directly overwrite subsets of the motion features during generation. The camera trajectory specifies root motion, 3D wrist observations provide both ray and depth, and 2D body keypoints constrain joint rays while leaving depth unknown. Comet learns to complete the remaining motion through masked conditioning, accommodating varying combinations of sparse and intermittent observations. To handle unreliable detections, we introduce noise-aware conditioning that pairs each observation with a diffusion noise level reflecting its expected error. This allows Comet to follow clean observations closely while refining noisy ones through the learned motion prior. Comet outperforms prior methods in motion accuracy and quality, both on motion-capture benchmarks with simulated clean observations and on real-world benchmarks with noisy detections. We demonstrate its use in augmenting egocentric videos with full-body motion annotations for both human and humanoid robot skeletons.",
+              "categories": [
+                "cs.CV",
+                "cs.GR",
+                "cs.RO"
+              ],
+              "published": "2026-12-16T00:04:52Z",
+              "url": "https://arxiv.org/abs/2612.25656",
+              "pdf_url": "https://arxiv.org/pdf/2612.25656v1",
+              "comment": "21 pages, 5 figures, 8 tables. Project page: https://research.nvidia.com/labs/dair/comet/",
+              "figure_url": "https://arxiv.org/html/2612.25656v1/overview_lq.png",
+              "figure_caption": "Figure 2 : Comet overview. Comet casts egocentric full-body reconstruction as generative motion inpainting. From each frame i i of the egocentric video, off-the-shelf estimators provide the camera pose, 3D hand poses, and 2D keypoints of visible body joints. A 2D keypoint gives only a ray direction ",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://research.nvidia.com/labs/dair/comet/"
+              }
+            },
+            {
               "id": "2612.15683",
               "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
               "authors": [
@@ -15802,6 +15716,41 @@
         {
           "name": "Yuke Zhu",
           "papers": [
+            {
+              "id": "2612.26114",
+              "title": "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution",
+              "authors": [
+                "Jin Cao",
+                "Wenkun He",
+                "Shixun Huang",
+                "Haonan Ge",
+                "Yunze Liu",
+                "Jing Wang",
+                "Yunong Liu",
+                "Peter Yichen Chen",
+                "Zhen Dong",
+                "Yuke Zhu",
+                "Linxi \"Jim\" Fan",
+                "Song Han",
+                "Han Cai"
+              ],
+              "abstract": "A visually convincing real-to-sim replay does not guarantee a controller will survive on physical hardware. For embodied agents, a digital twin pays off when it serves real-to-sim for sim-to-real--letting agents practice under realistic hardware quirks, deploy to the robot, and use real logs to refine the twin. We present Narcissus, an open-source framework for any-video, any-robot real-to-sim built for sim-to-real agent evolution. From ordinary robot video and known robot geometry (with joint or depth logs when available), Narcissus decouples fast physics from offline path-traced camera optics, unifies rigid bodies with elastic plush, cables, and thin sheets in one weld-free friction solver, and pairs a configurable hardware stress suite and autonomous recovery with real-feedback calibration. Across diverse tabletop, bimanual, mobile, and humanoid robots, Narcissus builds faithful twins where blind vision-language judges classify real and rendered frames near chance, an unmodified $π_{0.5}$ policy runs zero-shot, and a harness-equipped coding agent passes physics and visual checks that the base model fails unaided. On our bimanual YAM workstation, failure-driven rule evolution solves full-board tile assembly in simulation without weight updates, and calibrating once on a single physical mosaic transfers unmodified to five unseen layouts with zero safety halts or human resets, while zero-shot and one-shot real-to-sim baselines fail on hardware.",
+              "categories": [
+                "cs.RO",
+                "cs.CV"
+              ],
+              "published": "2026-12-16T08:09:37Z",
+              "url": "https://arxiv.org/abs/2612.26114",
+              "pdf_url": "https://arxiv.org/pdf/2612.26114v1",
+              "comment": "Project page and code: https://jin-cao-tma.github.io/narcissus/",
+              "figure_url": "thumbs/2612.26114.jpg",
+              "figure_caption": "论文首页预览",
+              "figure_source": "pdf",
+              "video_url": null,
+              "links": {
+                "project": "https://jin-cao-tma.github.io/narcissus/"
+              }
+            },
             {
               "id": "2612.13193",
               "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
@@ -16170,7 +16119,7 @@
           ]
         }
       ],
-      "total": 59
+      "total": 60
     }
   ]
 }
