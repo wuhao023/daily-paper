@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-17T13:40:53+00:00",
-  "day": "2026-12-17",
+  "updated": "2026-12-18T13:13:55+00:00",
+  "day": "2026-12-18",
   "days_back": 45,
-  "total": 350,
+  "total": 351,
   "labs": [
     {
       "name": "UC Berkeley",
@@ -595,6 +595,34 @@
         {
           "name": "Ken Goldberg",
           "papers": [
+            {
+              "id": "2612.28126",
+              "title": "Acoustic-Video Perception for Robot Manipulation with Occluded Contact Dynamics",
+              "authors": [
+                "Daehwa Kim",
+                "Yolanda X. Zhu",
+                "Shuangyu Xie",
+                "Uksang Yoo",
+                "Justin Kerr",
+                "Kaiyuan Chen",
+                "Ken Goldberg"
+              ],
+              "abstract": "Almost all manipulation tasks involve occluded contact dynamics: it is inherently difficult to visually observe detailed surface contacts as they are created and changed. Consider grasping, assembly, or pushing -- even a planar task like \"Push T\" hides the contact between object and surface. In some cases, occluded contact generates perceptible vibroacoustic sound through friction and provides useful contact information. In this paper, we explore how a low-cost \"acoustic camera\" can perceive occluded contact dynamics to enhance robot manipulation. We use microphone array beamforming to localize sound over time onto the 2D image plane of an RGB camera, producing a spatially aligned representation we call Acoustic Video. We present two approaches, AV-Attention and AV-History, for training manipulation policies with Acoustic Video using an encoder-only Action Chunking Transformer. Across five contact-rich manipulation tasks, experiments suggest that acoustic video can improve task success rate by 21.0% and progress by 16.1% on average compared to a vision-only baseline and a conventional mono-channel audio approach. Video figures are available at https://daehwakim.com/av-robot.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-17T07:54:41Z",
+              "url": "https://arxiv.org/abs/2612.28126",
+              "pdf_url": "https://arxiv.org/pdf/2612.28126v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.28126v1/figures/sound_profile.jpeg",
+              "figure_caption": "Fig. 1: Overall acoustic profile from manipulation vs. robot noise. The frequency 10 kHz is used for acoustic beamforming.",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://daehwakim.com/av-robot"
+              }
+            },
             {
               "id": "2612.23116",
               "title": "AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing",
@@ -1265,6 +1293,32 @@
           "name": "Koushil Sreenath",
           "papers": [
             {
+              "id": "2612.29267",
+              "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
+              "authors": [
+                "Chuye Hong",
+                "Qiayuan Liao",
+                "Koushil Sreenath"
+              ],
+              "abstract": "Model-free multi-agent reinforcement learning (MARL) methods, such as multi-agent proximal policy optimization (MAPPO), learn from simulator rollouts and estimate each agent's policy gradient from sampled returns. Multi-agent teams make both simulation and gradient estimation costly. Simulation slows down with more agents and with contact between them. Moreover, under team reward, each agent's gradient estimate drowns in its teammates' exploration noise. We present MA-BPTT, which learns a differentiable world model of one agent and composes copies of it into a model of the team. MA-BPTT then trains the team's policies by backpropagation through time (BPTT) through the model's autoregressive rollouts instead of through simulation. Imagination supplies data faster than simulation, and differentiation assigns credit: each agent receives the gradient of the team return with respect to its own action, free of its teammates' exploration noise at any team size. We apply MA-BPTT to three tasks for teams of humanoid robots: in Formation, 2,000 agents spell text from local views; in Counterflow, two groups of 30 agents pass each other in opposite directions through one narrow opening, in full-body contact; in Football, 13 defenders with separate policies divide the work by position without being told any roles. With the same team reward and less training time, MA-BPTT outperforms MAPPO on all three tasks: 93% vs. 1% of the text covered in Formation, 73% vs. 0% of test worlds with all 60 through within 45 s in Counterflow, and 2.68 vs. 8.19 m conceded per play in Football. In all three tasks, cooperation emerges from the team reward alone, suggesting that differentiable world models offer a new route to emergent cooperation in MARL.",
+              "categories": [
+                "cs.RO",
+                "cs.LG",
+                "cs.MA"
+              ],
+              "published": "2026-12-17T17:57:48Z",
+              "url": "https://arxiv.org/abs/2612.29267",
+              "pdf_url": "https://arxiv.org/pdf/2612.29267v1",
+              "comment": "19 pages, 9 figures, 6 tables. Project page: https://mabptt.github.io",
+              "figure_url": "https://arxiv.org/html/2612.29267v1/teaser.png",
+              "figure_caption": "Fig. 1: Three humanoid teams, trained in imagination. MA-BPTT trains each agent’s policy in rollouts imagined by a learned model of the team, built from copies of a learned model of one agent, instead of in simulation, and backpropagates the team’s return through them, so each agent learns what its ",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://mabptt.github.io"
+              }
+            },
+            {
               "id": "2612.22962",
               "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
               "authors": [
@@ -1883,7 +1937,7 @@
           ]
         }
       ],
-      "total": 53
+      "total": 55
     },
     {
       "name": "Stanford",
@@ -1893,6 +1947,33 @@
         {
           "name": "Chelsea Finn",
           "papers": [
+            {
+              "id": "2612.29411",
+              "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+              "authors": [
+                "Tian Gao",
+                "Zhengxu Yan",
+                "Anubha Mahajan",
+                "Rohan Tan Bhowmik",
+                "Joey Hejna",
+                "Dorsa Sadigh",
+                "Chelsea Finn"
+              ],
+              "abstract": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, an information-theoretic framework for quantifying observability in offline robot demonstrations, defined as the extent to which policy observations contain the action-relevant information needed to determine an appropriate action. Our key idea is to test whether an auxiliary observation provides information about the demonstration action beyond what is contained in the policy observation. We instantiate this idea using conditional mutual information between the auxiliary observation and actions given policy observations. We use the resulting observability scores to rank demonstrations, filter those with low observability, and train imitation learning policies on the retained data. Empirically, our scores generally rank demonstrations in agreement with human observability judgments across two simulated and four real-robot manipulation tasks. Across six manipulation tasks, FOCUS improves closed-loop policy success by an average of 20.5 percentage points over training on the full dataset while retaining only 60% of the demonstrations.",
+              "categories": [
+                "cs.RO",
+                "cs.AI"
+              ],
+              "published": "2026-12-17T18:56:28Z",
+              "url": "https://arxiv.org/abs/2612.29411",
+              "pdf_url": "https://arxiv.org/pdf/2612.29411v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.29411v1/figure1.png",
+              "figure_caption": "Figure 1: Observability in tool insertion. (a) When the insertion region is occluded in the policy’s views, two human demonstrations can pair similar observations with opposite corrections. (b) In a different pair of demonstrations, seeing the target helps explain the correction, while occlusion lea",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.16126",
               "title": "Live Imitation: Robot Learning in Minutes",
@@ -2212,6 +2293,50 @@
         {
           "name": "Jiajun Wu",
           "papers": [
+            {
+              "id": "2612.27404",
+              "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+              "authors": [
+                "Jin Hyeon Kim",
+                "Seonghu Jeon",
+                "Hyunkoo Lee",
+                "Tongmin Kim",
+                "Junsu Kim",
+                "MinSeo Kim",
+                "Jiwon Kang",
+                "Junhyeok Choi",
+                "Suhwan Choi",
+                "Jaeyoon Jung",
+                "Woojin Cheong",
+                "Jaeeun Lee",
+                "Kyochul Jang",
+                "Jisang Han",
+                "Hyeongmin Lee",
+                "Yuke Zhu",
+                "Danfei Xu",
+                "Jiajun Wu",
+                "Marc Pollefeys",
+                "Sunghwan Hong",
+                "Youngjae Yu",
+                "Seungryong Kim",
+                "Yunsung Lee"
+              ],
+              "abstract": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. We develop an adaptive human partner that integrates a vision-language model (VLM) with a custom-built state engine to facilitate dynamic collaboration. Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.2, as well as vision-language-action (VLA) models, show that, on average, human-robot teams perform worse than humans working alone in both simulation and the real world. These robot failures do not arise from a single capability bottleneck but rather from the compounding effects of imprecise manipulation, insufficient planning, and high inference latency, which collectively obstruct shared workspaces and require human recovery. Our metrics capture episode completion, team efficiency, human burden, human delayed time, robot contribution, and robot response, providing a comprehensive assessment of collaborative performance.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-16T19:04:53Z",
+              "url": "https://arxiv.org/abs/2612.27404",
+              "pdf_url": "https://arxiv.org/pdf/2612.27404v1",
+              "comment": "34 pages, 21 figures. Project page: https://worv-ai.github.io/COOK-E/",
+              "figure_url": "https://arxiv.org/html/2612.27404v1/tasks_y.png",
+              "figure_caption": "Figure 1 : Five collaborative tasks in COOK-E. Each task is characterized by its collaborative challenge, number of subtasks, and objective. The top two images show the simulated environment setups, while the bottom image shows the corresponding real-world setup, replicated with similar objects and ",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://worv-ai.github.io/COOK-E/"
+              }
+            },
             {
               "id": "2612.23368",
               "title": "What Does an LLM Know about a Corgi? Discovering Interpretable Visual Properties through Self-Guided Counterexample Reasoning",
@@ -2752,6 +2877,33 @@
         {
           "name": "Dorsa Sadigh",
           "papers": [
+            {
+              "id": "2612.29411",
+              "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+              "authors": [
+                "Tian Gao",
+                "Zhengxu Yan",
+                "Anubha Mahajan",
+                "Rohan Tan Bhowmik",
+                "Joey Hejna",
+                "Dorsa Sadigh",
+                "Chelsea Finn"
+              ],
+              "abstract": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, an information-theoretic framework for quantifying observability in offline robot demonstrations, defined as the extent to which policy observations contain the action-relevant information needed to determine an appropriate action. Our key idea is to test whether an auxiliary observation provides information about the demonstration action beyond what is contained in the policy observation. We instantiate this idea using conditional mutual information between the auxiliary observation and actions given policy observations. We use the resulting observability scores to rank demonstrations, filter those with low observability, and train imitation learning policies on the retained data. Empirically, our scores generally rank demonstrations in agreement with human observability judgments across two simulated and four real-robot manipulation tasks. Across six manipulation tasks, FOCUS improves closed-loop policy success by an average of 20.5 percentage points over training on the full dataset while retaining only 60% of the demonstrations.",
+              "categories": [
+                "cs.RO",
+                "cs.AI"
+              ],
+              "published": "2026-12-17T18:56:28Z",
+              "url": "https://arxiv.org/abs/2612.29411",
+              "pdf_url": "https://arxiv.org/pdf/2612.29411v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.29411v1/figure1.png",
+              "figure_caption": "Figure 1: Observability in tool insertion. (a) When the insertion region is occluded in the policy’s views, two human demonstrations can pair similar observations with opposite corrections. (b) In a different pair of demonstrations, seeing the target helps explain the correction, while occlusion lea",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.09497",
               "title": "EXPO2: Performant Expressive Policy RL That Works Out of the Box",
@@ -3449,7 +3601,7 @@
           ]
         }
       ],
-      "total": 44
+      "total": 47
     },
     {
       "name": "Carnegie Mellon University",
@@ -3515,64 +3667,6 @@
               "video_url": null,
               "links": {
                 "project": "https://adamhkan.com/moma-nmp/"
-              }
-            },
-            {
-              "id": "2611.03647",
-              "title": "Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Human Demonstrations",
-              "authors": [
-                "Jason Jingzhou Liu",
-                "Tony Tao",
-                "Deepak Pathak",
-                "Ruslan Salakhutdinov"
-              ],
-              "abstract": "Sensorized human demonstrations offer scalable data for mobile manipulation, but embodiment differences complicate policy learning. We present Pixel-UMI, a pipeline for learning environment-aware whole-body policies from human data. We first introduce Environment-Aware Retargeting (EAR), which combines reconstructed scene geometry with demonstrated head and gripper trajectories to determine robot posture and generate collision-aware joint and base targets. Delay-calibrated action assignment converts these trajectories into actions. However, kinematic differences can leave residual pose errors, creating viewpoint mismatches between human demonstrations and robot observations. We therefore introduce Retargeting-Error-Aware Masking (REAM), which uses these errors during training to reduce reliance on mismatched views at deployment. Finally, because estimated actions cannot fully capture contact-rich interactions, we collect on-policy human corrections through DAgger to improve performance. We evaluate Pixel-UMI on five challenging tasks spanning articulated-object manipulation, deformable-object handling, constrained-space reaching, whole-body collision avoidance, and contact-rich bimanual coordination, achieving 87.0% average task progress. Video results are available at https://pixel-robot.com/pixel-umi",
-              "categories": [
-                "cs.RO",
-                "cs.AI",
-                "cs.CV",
-                "cs.LG",
-                "eess.SY"
-              ],
-              "published": "2026-11-02T18:59:32Z",
-              "url": "https://arxiv.org/abs/2611.03647",
-              "pdf_url": "https://arxiv.org/pdf/2611.03647v1",
-              "comment": "Video results are available at https://pixel-robot.com/pixel-umi",
-              "figure_url": "https://arxiv.org/html/2611.03647v1/pixel_umi_robot_pair.png",
-              "figure_caption": "Fig. 2: Co-designed hardware for Pixel-UMI. The sensorized human interface (left) and Pixel robot (right) use matched grippers and corresponding head and wrist camera layouts to align manipulation and visual observations.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://pixel-robot.com/pixel-umi"
-              }
-            },
-            {
-              "id": "2611.03648",
-              "title": "Pixel: A Co-Designed Full-Stack Robot System for Learning General-Purpose Mobile Manipulation",
-              "authors": [
-                "Tony Tao",
-                "Jason Jingzhou Liu",
-                "Ruslan Salakhutdinov",
-                "Deepak Pathak"
-              ],
-              "abstract": "General-purpose mobile manipulation requires a combination of capable robot hardware, scalable demonstration collection, expressive whole-body control, and effective policy learning. Yet these components are often developed independently, creating mismatches that limit the capabilities of the complete system. We present Pixel, a co-designed full-stack system for learning general-purpose mobile manipulation. Pixel combines a low-cost wheeled humanoid with human-aligned kinematics and compliant grippers, multiple teleoperation and robot-free human data-collection interfaces, a unified whole-body controller, and a common policy learning pipeline across human and robot demonstrations. A hierarchical learning stack further enables language-conditioned visuomotor control and long-horizon task execution. We evaluate the system across hardware, data collection, and policy learning, and demonstrate mobile-manipulation behaviors requiring dexterity, active perception, navigation, and whole-body coordination. We hope that Pixel provides an integrated and extensible foundation for studying how robot hardware, data, control, and learning can be designed together for robot learning. More results at https://pixel-robot.com/pixel",
-              "categories": [
-                "cs.RO",
-                "cs.AI",
-                "cs.CV",
-                "cs.LG",
-                "eess.SY"
-              ],
-              "published": "2026-11-02T18:59:32Z",
-              "url": "https://arxiv.org/abs/2611.03648",
-              "pdf_url": "https://arxiv.org/pdf/2611.03648v1",
-              "comment": "More results at https://pixel-robot.com/pixel",
-              "figure_url": "https://arxiv.org/html/2611.03648v1/fig_hardware_codesign.png",
-              "figure_caption": "Fig. 2: Hardware co-design. Our robot hardware and sensorized human data collection system are co-designed at all levels, with shared camera perspectives, aligned human–robot kinematics, paired end effectors designed from the ground up, and a functionally aligned lower-body design.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://pixel-robot.com/pixel"
               }
             }
           ]
@@ -4145,7 +4239,7 @@
           ]
         }
       ],
-      "total": 23
+      "total": 21
     },
     {
       "name": "MIT",
@@ -4213,30 +4307,6 @@
               "video_url": null,
               "links": {
                 "project": "https://jmarangola.github.io/one-phase-visual-rl/"
-              }
-            },
-            {
-              "id": "2611.03501",
-              "title": "When Robots Outweigh Objects: How Inertia Mismatch Shapes Robot Policy Learning",
-              "authors": [
-                "Younghyo Park",
-                "Antonia Bronars",
-                "Pulkit Agrawal"
-              ],
-              "abstract": "Conventional robot arms can be extremely heavy compared with the everyday objects they manipulate, creating a significant inertia mismatch at contact. Even a small accidental bump from a heavy arm can knock a light object out of place. Modern learning methods have nevertheless demonstrated a wide range of successful manipulation behaviors on these platforms, suggesting that even extreme inertia mismatch can be overcome with sufficient data. However, it remains unclear whether high inertia imposes a hidden cost on learning, potentially worsening scaling with data or lowering the performance ceiling of modern robot learning methods. We investigate this question through controlled simulation experiments that vary robot and object masses. We find that reinforcement learning succeeds across a broad range of mass combinations, while behavior cloning learns more reliable policies when a lighter robot manipulates a heavier object. Heavier robots require more demonstrations to attain the same performance as lighter robots. Finally, because new hardware is rarely an option, we explore ways to lower an existing arm's inertia at contact with existing hardware, either by choosing a lower-inertia workspace before collecting data or by steering the demonstrator toward lower-inertia configurations during the task. In both cases, the lower-inertia demonstrations are imitated more reliably. Project website: https://younghyopark.me/inertia-mismatch/",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-11-02T17:40:05Z",
-              "url": "https://arxiv.org/abs/2611.03501",
-              "pdf_url": "https://arxiv.org/pdf/2611.03501v2",
-              "comment": "9 pages, 17 figures. Project website: https://younghyopark.me/inertia-mismatch/",
-              "figure_url": "https://arxiv.org/html/2611.03501v2/figures/inertia_mismatch_teaser_cropped.png",
-              "figure_caption": "Fig. 1: Robot arms can significantly outweigh the everyday objects they manipulate. A natural question arises: can modern robot learning fully compensate for this mismatch given sufficient data, or does it impose a hidden cost on learning reliable manipulation?",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://younghyopark.me/inertia-mismatch/"
               }
             }
           ]
@@ -4320,36 +4390,6 @@
               "links": {
                 "project": "https://shaoyuan.cc/research/vine/"
               }
-            },
-            {
-              "id": "2611.04080",
-              "title": "FEIJOA: Task-Driven Grounding and Execution for Mobile Manipulation",
-              "authors": [
-                "Aditya Agarwal",
-                "William Shen",
-                "Sahit Chintalapudi",
-                "Lucy Cai",
-                "Nishanth Kumar",
-                "Aidan Curtis",
-                "Travis Manderson",
-                "Tomás Lozano-Pérez",
-                "Leslie Pack Kaelbling"
-              ],
-              "abstract": "A mobile manipulator asked to \"put the toys away in the toy box\" must decide which objects are toys and which container the user means, then find base poses, grasps, and placements it can execute. Because a scene representation is built before the instruction is known, it may lack the attributes, affordances, or concepts needed to resolve the task. We present FEIJOA, a language-model agent that grounds the instruction at test time. It queries a grounding tool over a posed RGB-D scan, inspects the returned candidates, and refines its queries until they resolve the instruction. An embodiment-aware harness checks each skill's preconditions, samples base poses from which the target is reachable, and verifies the skill's effect from observations before and after execution. On 103 open-ended grounding queries, FEIJOA resolves 94.2% exactly, compared with 68.0% for the best prebuilt representation. Over 50 real-world trials on Spot, it completes 35 tasks; 17 of these successes follow recovery from a failed tool call or verification check. Of the 15 failed trials, 13 were caused by the robot's physical skills, and only 2 by grounding or the agent's reasoning. Project website: https://williamshen-nz.github.io/feijoa/.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-11-02T23:42:40Z",
-              "url": "https://arxiv.org/abs/2611.04080",
-              "pdf_url": "https://arxiv.org/pdf/2611.04080v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.04080v1/spot_wipe.png",
-              "figure_caption": "Figure 1: Feijoa on Spot. Given “Erase whatever is on the whiteboard that’s bringing down the mood, then put the thing you used to erase back on the table next to the burger”, the agent must work out that the drawing to remove is the sad face, that the eraser is the mitt it is holding, and which of ",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://williamshen-nz.github.io/feijoa/"
-              }
             }
           ]
         },
@@ -4404,36 +4444,6 @@
               "video_url": null,
               "links": {
                 "project": "https://icra-2027-gengenik.github.io/"
-              }
-            },
-            {
-              "id": "2611.04080",
-              "title": "FEIJOA: Task-Driven Grounding and Execution for Mobile Manipulation",
-              "authors": [
-                "Aditya Agarwal",
-                "William Shen",
-                "Sahit Chintalapudi",
-                "Lucy Cai",
-                "Nishanth Kumar",
-                "Aidan Curtis",
-                "Travis Manderson",
-                "Tomás Lozano-Pérez",
-                "Leslie Pack Kaelbling"
-              ],
-              "abstract": "A mobile manipulator asked to \"put the toys away in the toy box\" must decide which objects are toys and which container the user means, then find base poses, grasps, and placements it can execute. Because a scene representation is built before the instruction is known, it may lack the attributes, affordances, or concepts needed to resolve the task. We present FEIJOA, a language-model agent that grounds the instruction at test time. It queries a grounding tool over a posed RGB-D scan, inspects the returned candidates, and refines its queries until they resolve the instruction. An embodiment-aware harness checks each skill's preconditions, samples base poses from which the target is reachable, and verifies the skill's effect from observations before and after execution. On 103 open-ended grounding queries, FEIJOA resolves 94.2% exactly, compared with 68.0% for the best prebuilt representation. Over 50 real-world trials on Spot, it completes 35 tasks; 17 of these successes follow recovery from a failed tool call or verification check. Of the 15 failed trials, 13 were caused by the robot's physical skills, and only 2 by grounding or the agent's reasoning. Project website: https://williamshen-nz.github.io/feijoa/.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-11-02T23:42:40Z",
-              "url": "https://arxiv.org/abs/2611.04080",
-              "pdf_url": "https://arxiv.org/pdf/2611.04080v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.04080v1/spot_wipe.png",
-              "figure_caption": "Figure 1: Feijoa on Spot. Given “Erase whatever is on the whiteboard that’s bringing down the mood, then put the thing you used to erase back on the table next to the burger”, the agent must work out that the drawing to remove is the sad face, that the eraser is the mitt it is holding, and which of ",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://williamshen-nz.github.io/feijoa/"
               }
             }
           ]
@@ -4494,7 +4504,7 @@
           ]
         }
       ],
-      "total": 12
+      "total": 9
     },
     {
       "name": "NYU / Columbia / Princeton",
@@ -4562,45 +4572,34 @@
               "links": {
                 "project": "https://rat-ncap.github.io/"
               }
-            },
-            {
-              "id": "2611.03520",
-              "title": "PanoTac: A Dense Three-Axis Tactile Sensor for Robust Touch-Centric Manipulation",
-              "authors": [
-                "Binglin",
-                "Wang",
-                "Xiaole",
-                "Jiang",
-                "Zicheng Teng",
-                "Xinqi Liu",
-                "Yunzhu Li",
-                "Lerrel Pinto",
-                "Zichen Jeff Cui",
-                "Binghao Huang"
-              ],
-              "abstract": "Contact-rich manipulation benefits from tactile feedback that captures both detailed contact geometry and interaction forces. When scooping grains, contact patterns help infer spoon orientation, while resistance transmitted through the grasp guides motion. To provide these complementary sensing capabilities, we present PanoTac, a low-cost, compliant tactile fingertip designed for dense three-axis tactile sensing. Each fingertip provides a $12 \\times 32 \\times 3$ tactile representation, with one normal ($z$) and two shear ($x$, $y$) response components at each taxel. The sensor operates at 60 Hz and costs less than $50 per fingertip. Sensor characterization quantifies response repeatability and consistency across sensor instances and contact locations. We integrate PanoTac into a robotic system with a visuo-tactile pipeline. Across test-tube preparation, grain scooping, and salt pouring, the resulting policies outperform vision-only baselines by an average of 46.7 percentage points. Ablations show that removing either spatial contact information or shear feedback reduces overall performance across the task suite. Our project page is available at https://panotac.github.io.",
-              "categories": [
-                "cs.RO",
-                "cs.AI",
-                "cs.LG"
-              ],
-              "published": "2026-11-02T17:55:07Z",
-              "url": "https://arxiv.org/abs/2611.03520",
-              "pdf_url": "https://arxiv.org/pdf/2611.03520v1",
-              "comment": "Project page: https://panotac.github.io",
-              "figure_url": "https://arxiv.org/html/2611.03520v1/system_v6.png",
-              "figure_caption": "Fig. 2 : PanoTac Tactile Sensing Platform. Part (a) shows the assembled sensor and an exploded view of the multilayer design. Part (b) shows the indentation setup for sensor characterization. Part (c) shows the consistency of (i) the normal response z z and (ii) the RMS shear ( x , y ) (x,y) magnitu",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://panotac.github.io"
-              }
             }
           ]
         },
         {
           "name": "Yann LeCun",
           "papers": [
+            {
+              "id": "2612.27954",
+              "title": "Multiple Shooting for Gradient-Based Planning with World Models",
+              "authors": [
+                "Oumayma Bounou",
+                "Yann LeCun"
+              ],
+              "abstract": "Planning with world models is typically framed as a trajectory optimization problem where the goal is to find an action sequence that drives a system from an initial to a target state. Since world models are trained purely for prediction, the task-specific objective is specified only at inference, making the planner a key determinant of success. Standard approaches formulate this as a single shooting problem, where actions are the only optimization variables and the objective is evaluated by unrolling a learned latent dynamics model. However, optimizing through these rollouts compounds model errors, exposes the optimizer to many local minima, and is inherently sequential. Multiple shooting formulations sidestep these issues by treating states as additional optimization variables but traditionally rely on second-order methods that scale poorly to high-dimensional latent spaces. We propose PALM, a first-order multiple shooting planner for learned latent spaces. PALM treats latent states as explicit optimization variables and enforces dynamics consistency through an augmented Lagrangian. By relaxing dynamics constraints during optimization, PALM can move through infeasible regions and find better solutions on tasks where single shooting methods stall. We evaluate PALM on navigation (Wall, PointMaze) and manipulation (PushT) tasks. On Wall and PointMaze, PALM outperforms gradient-based baselines on average and degrades more slowly as the goal gets further: on the longest Wall crossing tasks, it succeeds on $82%$ of tasks, against at most $31%$ for other gradient-based planners. CEM achieves higher final success, but PALM reaches competitive success in less wall-clock time. On PushT, all planners reach similar success rates.",
+              "categories": [
+                "cs.RO",
+                "cs.LG"
+              ],
+              "published": "2026-12-17T05:38:20Z",
+              "url": "https://arxiv.org/abs/2612.27954",
+              "pdf_url": "https://arxiv.org/pdf/2612.27954v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.27954v1/figures/pointmaze.png",
+              "figure_caption": "(a) PointMaze",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.13857",
               "title": "EgoExoWM: Agent-Environment Factorization for World Models",
@@ -4963,6 +4962,54 @@
           "name": "Dieter Fox",
           "papers": [
             {
+              "id": "2612.27334",
+              "title": "ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation",
+              "authors": [
+                "Naman Shah",
+                "Yejin Kim",
+                "Rohun Tripathi",
+                "Sumeet Batra",
+                "Xinyu Zhang",
+                "Tobias Jülg",
+                "Jason Lee",
+                "Jordi Salvador",
+                "Stone Tao",
+                "Yichen Wei",
+                "Alvaro Herrasti",
+                "Harikrishnan Seetharaman",
+                "Rose Hendrix",
+                "Benned Hedegaard",
+                "Dongwon Son",
+                "Wilbert Pumacay",
+                "Yiqing Xu",
+                "Winson Han",
+                "Haibo Zhao",
+                "Eli VanderBilt",
+                "Arth Shukla",
+                "Cornelius Braun",
+                "Yi Ru Wang",
+                "Ge Yan",
+                "Jesse Zhang",
+                "Max Argus",
+                "Florian Shkurti",
+                "Dieter Fox"
+              ],
+              "abstract": "Evidence on how well robot foundation models generalize, or why they fail, is often inconclusive. Real-world evaluations rarely vary camera viewpoints, object layouts, or task structure independently, and the training data of most large robot models is not available for auditing. Simulation benchmarks are reproducible, but they rarely provide large-scale training data or control over how that data is generated. This paper presents ToyBlocks, a simulation framework for contact-rich and non-prehensile manipulation of semantically annotated blocks, in which one symbolic task specification drives data generation, policy training, and evaluation. ToyBlocks generates verified long-horizon demonstrations without teleoperation by sequencing motion-planned and reinforcement-learned skills with a task and skill planner across hundreds of parallel environments, trains hierarchical and end-to-end policies on the resulting data, and evaluates them with predicate-based measures of success and partial progress. Because the same specification is available at evaluation time, ToyBlocks can withhold parts of the task space by construction and replace either level of a hierarchical policy with an oracle. We use ToyBlocks for five studies. They show that fine-tuned vision-language-action models generalize poorly to withheld workspace regions and stack heights, and that simple changes to the training data recover much of the lost success; that the failures of a hierarchical VLA can be attributed to its planner or to its controller; that a frontier model acting through ToyBlocks skills plans reliably but makes perceptual errors; that video world models predict block interactions better than latent ones; and that policies trained only on ToyBlocks data transfer to a physical robot zero-shot. We release all code, data, models, and training recipes.",
+              "categories": [
+                "cs.RO",
+                "cs.AI"
+              ],
+              "published": "2026-12-16T18:49:20Z",
+              "url": "https://arxiv.org/abs/2612.27334",
+              "pdf_url": "https://arxiv.org/pdf/2612.27334v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.27334v1/TechReportMainFigure_4.png",
+              "figure_caption": "Figure 1 : ToyBlocks provides tasks that are challenging for both high-level reasoning and low-level dexterous control, including searching for, orienting, and stacking semantic block faces specified by a high-level task, and precise motions such as flipping and rotating blocks. The semantic layout ",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
+            {
               "id": "2612.14021",
               "title": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
               "authors": [
@@ -5101,43 +5148,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.03622",
-              "title": "D&A: Decoupling Description and Assessment Enables VLMs as Zero-Shot Robotic Reward Models",
-              "authors": [
-                "Marius Memmel",
-                "Shawn Yin",
-                "Urvi Rutia",
-                "Angad Wadhwa",
-                "Eldon Li",
-                "Gavin Angeloff",
-                "Ankit Goyal",
-                "Jesse Zhang",
-                "Dieter Fox",
-                "Fabio Ramos",
-                "Anqi Li",
-                "Abhishek Gupta"
-              ],
-              "abstract": "Vision-Language Models (VLMs) hold promise for zero-shot video task-progress estimation in robot learning, yet existing frameworks frequently suffer from confirmation bias, hallucinating progress in failed executions due to implicit success assumptions or relative temporal ranking designs. Naive prompting of frontier models collapses into a binary success detector that fails to capture nuanced, non-linear progress and failures. While post-training approaches can mitigate this through explicit training, they demand expensive real-world robotics data and require computationally intensive post-training for every individual base model. To resolve these limitations, we introduce D&A (Describe & Assess): our approach decouples progress estimation into an objective, task-grounded textual description of scene dynamics followed by an assessment phase using explicit rubrics. By compelling the VLM to synthesize an explicit, text-based definition of absolute success before scoring, the framework anchors evaluations to an external, global criterion rather than the video's internal timeline. Empirical results demonstrate that our method calibrates zero-shot estimates and mitigates confirmation bias, providing fine-grained, partial progress metrics that accurately penalize failed executions while correctly interpolating successful runs. Being purely prompt-based, D&A generalizes across tasks, embodiments, and benchmarks---matching or surpassing post-trained reward models---and its reward estimates enable efficient downstream reinforcement learning.",
-              "categories": [
-                "cs.RO",
-                "cs.AI",
-                "cs.CL",
-                "cs.LG",
-                "eess.SY"
-              ],
-              "published": "2026-11-02T18:52:11Z",
-              "url": "https://arxiv.org/abs/2611.03622",
-              "pdf_url": "https://arxiv.org/pdf/2611.03622v1",
-              "comment": "Website at https://weirdlabuw.github.io/dna",
-              "figure_url": "https://arxiv.org/html/2611.03622v1/teaser.png",
-              "figure_caption": "Fig. 1 : Confirmation Bias in Naïve VLM Reward Estimation: Zero-shot querying causes models to hallucinate progress even on failed tasks, resulting in high prediction variance and no clear difference in reward estimates for successful and failed trajectories.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://weirdlabuw.github.io/dna"
-              }
             }
           ]
         },
@@ -5312,43 +5322,6 @@
               "links": {
                 "project": "https://weirdlabuw.github.io/qoil"
               }
-            },
-            {
-              "id": "2611.03622",
-              "title": "D&A: Decoupling Description and Assessment Enables VLMs as Zero-Shot Robotic Reward Models",
-              "authors": [
-                "Marius Memmel",
-                "Shawn Yin",
-                "Urvi Rutia",
-                "Angad Wadhwa",
-                "Eldon Li",
-                "Gavin Angeloff",
-                "Ankit Goyal",
-                "Jesse Zhang",
-                "Dieter Fox",
-                "Fabio Ramos",
-                "Anqi Li",
-                "Abhishek Gupta"
-              ],
-              "abstract": "Vision-Language Models (VLMs) hold promise for zero-shot video task-progress estimation in robot learning, yet existing frameworks frequently suffer from confirmation bias, hallucinating progress in failed executions due to implicit success assumptions or relative temporal ranking designs. Naive prompting of frontier models collapses into a binary success detector that fails to capture nuanced, non-linear progress and failures. While post-training approaches can mitigate this through explicit training, they demand expensive real-world robotics data and require computationally intensive post-training for every individual base model. To resolve these limitations, we introduce D&A (Describe & Assess): our approach decouples progress estimation into an objective, task-grounded textual description of scene dynamics followed by an assessment phase using explicit rubrics. By compelling the VLM to synthesize an explicit, text-based definition of absolute success before scoring, the framework anchors evaluations to an external, global criterion rather than the video's internal timeline. Empirical results demonstrate that our method calibrates zero-shot estimates and mitigates confirmation bias, providing fine-grained, partial progress metrics that accurately penalize failed executions while correctly interpolating successful runs. Being purely prompt-based, D&A generalizes across tasks, embodiments, and benchmarks---matching or surpassing post-trained reward models---and its reward estimates enable efficient downstream reinforcement learning.",
-              "categories": [
-                "cs.RO",
-                "cs.AI",
-                "cs.CL",
-                "cs.LG",
-                "eess.SY"
-              ],
-              "published": "2026-11-02T18:52:11Z",
-              "url": "https://arxiv.org/abs/2611.03622",
-              "pdf_url": "https://arxiv.org/pdf/2611.03622v1",
-              "comment": "Website at https://weirdlabuw.github.io/dna",
-              "figure_url": "https://arxiv.org/html/2611.03622v1/teaser.png",
-              "figure_caption": "Fig. 1 : Confirmation Bias in Naïve VLM Reward Estimation: Zero-shot querying causes models to hallucinate progress even on failed tasks, resulting in high prediction variance and no clear difference in reward estimates for successful and failed trajectories.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://weirdlabuw.github.io/dna"
-              }
             }
           ]
         },
@@ -5357,7 +5330,7 @@
           "papers": []
         }
       ],
-      "total": 9
+      "total": 8
     },
     {
       "name": "Georgia Tech / UT Austin",
@@ -5506,6 +5479,50 @@
           "name": "Yuke Zhu",
           "papers": [
             {
+              "id": "2612.27404",
+              "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+              "authors": [
+                "Jin Hyeon Kim",
+                "Seonghu Jeon",
+                "Hyunkoo Lee",
+                "Tongmin Kim",
+                "Junsu Kim",
+                "MinSeo Kim",
+                "Jiwon Kang",
+                "Junhyeok Choi",
+                "Suhwan Choi",
+                "Jaeyoon Jung",
+                "Woojin Cheong",
+                "Jaeeun Lee",
+                "Kyochul Jang",
+                "Jisang Han",
+                "Hyeongmin Lee",
+                "Yuke Zhu",
+                "Danfei Xu",
+                "Jiajun Wu",
+                "Marc Pollefeys",
+                "Sunghwan Hong",
+                "Youngjae Yu",
+                "Seungryong Kim",
+                "Yunsung Lee"
+              ],
+              "abstract": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. We develop an adaptive human partner that integrates a vision-language model (VLM) with a custom-built state engine to facilitate dynamic collaboration. Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.2, as well as vision-language-action (VLA) models, show that, on average, human-robot teams perform worse than humans working alone in both simulation and the real world. These robot failures do not arise from a single capability bottleneck but rather from the compounding effects of imprecise manipulation, insufficient planning, and high inference latency, which collectively obstruct shared workspaces and require human recovery. Our metrics capture episode completion, team efficiency, human burden, human delayed time, robot contribution, and robot response, providing a comprehensive assessment of collaborative performance.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-16T19:04:53Z",
+              "url": "https://arxiv.org/abs/2612.27404",
+              "pdf_url": "https://arxiv.org/pdf/2612.27404v1",
+              "comment": "34 pages, 21 figures. Project page: https://worv-ai.github.io/COOK-E/",
+              "figure_url": "https://arxiv.org/html/2612.27404v1/tasks_y.png",
+              "figure_caption": "Figure 1 : Five collaborative tasks in COOK-E. Each task is characterized by its collaborative challenge, number of subtasks, and objective. The top two images show the simulated environment setups, while the bottom image shows the corresponding real-world setup, replicated with similar objects and ",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://worv-ai.github.io/COOK-E/"
+              }
+            },
+            {
               "id": "2612.26114",
               "title": "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution",
               "authors": [
@@ -5620,8 +5637,8 @@
               ],
               "published": "2026-12-05T04:55:15Z",
               "url": "https://arxiv.org/abs/2612.08573",
-              "pdf_url": "https://arxiv.org/pdf/2612.08573v1",
-              "comment": "",
+              "pdf_url": "https://arxiv.org/pdf/2612.08573v2",
+              "comment": "Project page: https://physpark-nv.github.io/",
               "figure_url": "https://arxiv.org/html/2612.08573v1/figures/fig2_architecture.png",
               "figure_caption": "Figure 2 : PhySpark overview. (a) Co-training. A simulated video and its 3D state, represented as a geometry video in physical units, are encoded by frozen VAEs and denoised jointly by one shared DiT. Self-attention is directional (Section 3.2 ): 3D queries attend to video tokens, while video querie",
               "figure_source": "html",
@@ -6114,7 +6131,7 @@
           ]
         }
       ],
-      "total": 22
+      "total": 23
     },
     {
       "name": "ETH Zürich / TU Darmstadt",
@@ -6483,30 +6500,6 @@
               "links": {
                 "project": "https://way-trace.github.io"
               }
-            },
-            {
-              "id": "2611.03498",
-              "title": "SNAP: Semantic Navigation Among Pedestrians",
-              "authors": [
-                "Jakob Wolfram",
-                "Pascal Roth",
-                "Fan Yang",
-                "Cesar Cadena",
-                "Marco Hutter"
-              ],
-              "abstract": "Navigating crowded urban environments requires robots to avoid pedestrians while adhering to social norms such as remaining on sidewalks. Existing approaches typically address either crowd avoidance or semantic path planning in isolation. We propose a reinforcement learning (RL) navigation policy that jointly reasons about semantic terrain and dynamic obstacles from a single semantically annotated bird's-eye-view (BEV) map, without relying on explicit human-state estimation. Our policy outperforms established crowd-navigation and semantic-aware baselines and transfers zero-shot to a legged robot, demonstrating socially compliant navigation in highly dynamic real-world scenarios.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-11-02T17:37:50Z",
-              "url": "https://arxiv.org/abs/2611.03498",
-              "pdf_url": "https://arxiv.org/pdf/2611.03498v2",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.03498v2/real_world_snapshots_v4.png",
-              "figure_caption": "Figure 1: Real-world crowd navigation while following semantic clues with ANYmal-D. The policy avoids pedestrians that repeatedly cross the robot’s path while also adhering to the underlying semantic structure of the terrain. The robot-centric BEV maps (insets) show how semantics and dynamic obstacl",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -7022,36 +7015,11 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.04748",
-              "title": "Mass Scaling Laws for Energy-Optimal Horizontal Multirotor Flight",
-              "authors": [
-                "Ayush Patnaik",
-                "Nicolas Michel",
-                "Leonard Baursfeld",
-                "Davide Scaramuzza",
-                "Xinfan Lin"
-              ],
-              "abstract": "Multicopters are a type of aerial robot seeing extensive real-world applications but with range and endurance as critical bottlenecks. Optimization of its energy efficiency through energy-aware flight planning (e.g. cruise speed-scheduling) has hence been an important topic. The mass of the multicopter is an important factor to consider, as it has a significant impact on efficiency, and many common applications are subject to frequent mass variation due to payload change. This work derives closed-form scaling relationships between the energy-optimal steady horizontal flight behavior of a multicopter and its vehicle mass, and validates them experimentally on two multirotor platforms. Specifically, for mass-only variation, i.e., when payload changes the vehicle mass while the airframe geometry, aerodynamic characteristics, and rotor configuration remain unchanged, we show through a combination of numerical simulation, theoretical derivation, and experimental validation that (1) the energy-optimal velocity is proportional to the square root of vehicle mass; (2) the energy-optimal pitch angle is constant with respect to mass; and (3) the optimal energy per meter is proportional to mass. The analysis shows that these three relationships arise from a common mass-similarity property of the steady-state flight and rotor-aerodynamic equations. Furthermore, the obtained scaling relationships enable simple yet effective cruise-speed planning to optimize energy efficiency and extend the range and endurance of the multicopter.",
-              "categories": [
-                "cs.RO",
-                "eess.SY"
-              ],
-              "published": "2026-11-03T12:02:36Z",
-              "url": "https://arxiv.org/abs/2611.04748",
-              "pdf_url": "https://arxiv.org/pdf/2611.04748v2",
-              "comment": "Accepted to IEEE Robotics and Automation Letters, October 2026",
-              "figure_url": "thumbs/2611.04748.jpg",
-              "figure_caption": "论文首页预览",
-              "figure_source": "pdf",
-              "video_url": null,
-              "links": {}
             }
           ]
         }
       ],
-      "total": 33
+      "total": 31
     },
     {
       "name": "清华 / 北大 / 上交",
@@ -7061,6 +7029,46 @@
         {
           "name": "Yang Gao",
           "papers": [
+            {
+              "id": "2612.27911",
+              "title": "Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery",
+              "authors": [
+                "Ludi Wang",
+                "Yang Gao",
+                "Pengfei Huang",
+                "Chengbo Li",
+                "Kaixiang Qiu",
+                "Xueqing Chen",
+                "Xin Guan",
+                "Yiqing Lu",
+                "Yuruo Tu",
+                "Zixuan Yuan",
+                "Yaxin Huang",
+                "Zihao Zhang",
+                "Bingzhi Chen",
+                "Nian Ran",
+                "Jian Xu",
+                "Bin Wang",
+                "Yanan Chen",
+                "Guixuan Wu",
+                "Jian Jiang",
+                "Jianjun Liu",
+                "Yi Du"
+              ],
+              "abstract": "Artificial intelligence (AI) can now design crystals, plan syntheses, and run robotic experiments. Yet progress is still judged by accuracy and leaderboard rank, which do not show whether a new material has been discovered. What AI can learn and prove depends on the evidence its data contain. We review 130 datasets and benchmarks, classify them by task type, workflow stage, and data type, and score each for task intelligence and experimental orientation, finding the two almost unrelated ($r = 0.055$). Materials AI has become intelligent but unanchored: the most advanced tasks are judged by computational proxies, while rich experimental records are rarely used for decisions. Benchmarks have grown fast, but almost none sends its top-ranked candidates to the laboratory. A higher rank is therefore not yet proof of discovery. Most data also omit process conditions, failed attempts, uncertainty, and matched predictions and measurements, so they teach models to recommend but not to revise. The bottleneck is how data are organized, not how much data exist. We call for benchmarks that act as shared validation infrastructure and for data that record decisions and their outcomes. All assessments are available through DCAI4M.",
+              "categories": [
+                "cs.AI"
+              ],
+              "published": "2026-12-17T05:01:29Z",
+              "url": "https://arxiv.org/abs/2612.27911",
+              "pdf_url": "https://arxiv.org/pdf/2612.27911v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.27911v1/figure/fig1-version4.png",
+              "figure_caption": "Figure 1: Overview of this review. (A) Motivation for a data-centric perspective. (B) Data infrastructure for materials discovery. (C) Three-dimensional taxonomy of materials discovery data resources.(D) Dual-oriented data evaluation mechanism.",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.26127",
               "title": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
@@ -7884,39 +7892,44 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.17728",
-              "title": "A Spectral Framework for Universal Proxy Regularization in Model Merging",
-              "authors": [
-                "Shangge Liu",
-                "Danyue Qian",
-                "Qi Fan",
-                "Yinghuan Shi",
-                "Wenbin Li",
-                "Lei Wang",
-                "Yang Gao",
-                "Dacheng Tao"
-              ],
-              "abstract": "Model merging constructs multi-task models without expensive joint training but often suffers from parameter interference. Some solutions mitigate this by constraining finetuning using data from the other tasks to be merged, violating the core independence and privacy assumption of model merging. Recent work offers preliminary empirical evidence that a universal, task-agnostic proxy distribution can substitute for such data, but leaves open when and why it suffices. To this end, we propose a Spectral Framework for Universal Proxy Regularization, which characterizes the relationship between a proxy distribution and the distribution of other tasks to be merged through spectral coverage ($α$) and leakage ($β$). Based on the framework, we derive a unified parameter interference bound: smaller $(α, β)$ provably yields lower parameter interference through better spectral alignment. To exploit such a proxy, we augment the training objective with a proxy regularizer. Evaluating this regularizer during fine-tuning requires a concrete mechanism. We study three instantiations, including (J) an exact evaluation via Jacobian-vector products, (F) a frozen curvature approximation using the Fisher information matrix, and (O) an output-drift formulation that constrains the model's functional deviation on the proxy directly. We prove that all three coincide under the NTK linearization, where existing analyses of such regularizers stop, and go further to characterize standard non-linear fine-tuning, bounding how far each instantiation departs from its linearized reference and obtain a three-way hierarchy, zero for (J), proxy-independent for (F), and proxy-quality-scaling for (O). Empirical validation on the commonly used vision-language model CLIP confirms these theoretical predictions.",
-              "categories": [
-                "cs.AI"
-              ],
-              "published": "2026-11-13T04:16:40Z",
-              "url": "https://arxiv.org/abs/2611.17728",
-              "pdf_url": "https://arxiv.org/pdf/2611.17728v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.17728v1/motivation.png",
-              "figure_caption": "Fig. 1: Universal proxy distribution regularization. Pre-merging methods typically mitigate interference with data or statistics from the other tasks to be merged ( 𝒫 t \\mathcal{P}_{t} ), which are often inaccessible. We instead regularize on an accessible proxy distribution ( 𝒬 \\mathcal{Q} ). A sui",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
         {
           "name": "He Wang",
           "papers": [
+            {
+              "id": "2612.29055",
+              "title": "URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes",
+              "authors": [
+                "Haozhe Jia",
+                "Yufan Zhou",
+                "Chunlin Peng",
+                "Youcheng Fan",
+                "Yuan Zhang",
+                "Boyu Yue",
+                "Haofei Lu",
+                "Chenghuai Lin",
+                "Yuxuan Ma",
+                "Xudong Xu",
+                "Jilong Wang",
+                "Li Yi",
+                "He Wang"
+              ],
+              "abstract": "Humanoid motion trackers trained in simulation can lose accuracy on real hardware due to dynamics mismatches. We present URA (Universal Real-World Adaptation), which improves existing trackers from minutes of real experience without repeated simulator tuning. Our key idea is to retain dynamics knowledge acquired across humanoid embodiments as a reusable adaptation prior. URA builds on a privilege-free World-Action-Value (WAV) transformer pretrained across 61 humanoids to infer dynamics from proprioceptive history and robot physical descriptors. Limited real rollouts calibrate its world model, and differentiable imagined rollouts improve both its own actor and independently trained trackers, including GEAR-SONIC and ScaleBFM. On a healthy and an aged Unitree-G1, 5-10 minutes of rollouts reduce global tracking error on held-out motions by 5-21% across all 12 settings. Even calibration on a single walk improves other motions, demonstrating that physical experience can benefit a broader motion repertoire. A challenging dance specialist also benefits: four minutes of rollouts reduce global tracking error by 69%, addressing a remaining deployment gap without returning to a physics simulator. In simulation, URA recovers failing aerial skills, adapts to unseen humanoids, and outperforms a single-robot world model. Together, these results demonstrate data-efficient real-world improvement of both generalist and specialist humanoid trackers.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-17T16:18:22Z",
+              "url": "https://arxiv.org/abs/2612.29055",
+              "pdf_url": "https://arxiv.org/pdf/2612.29055v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.29055v1/teaser.png",
+              "figure_caption": "Figure 1 : Pretrained across embodiments, URA adapts humanoid motion trackers to real hardware in minutes. Top: one privilege-free World–Action–Value ( WAV ) model is pretrained across 61 humanoids (a selection at true scale, three of them unseen in pretraining). (a) In simulation, a G1 backflip tha",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.26485",
               "title": "RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis",
@@ -8376,84 +8389,6 @@
               "comment": "12 pages, Technical Report. Project Leads: Auden Li, Eitan Wang, and Steve Yves (listed in alphabetical order by first name)",
               "figure_url": "https://arxiv.org/html/2611.14908v1/framework.png",
               "figure_caption": "Figure 2: Overview of the Hy ASR 3.0 model architecture and its training procedure.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
-            },
-            {
-              "id": "2611.04458",
-              "title": "Large Language Model-Assisted Adaptive Heuristic Search for Agile Earth Observation Satellite Scheduling",
-              "authors": [
-                "He Wang",
-                "Yeye Liu",
-                "Ruijie Li",
-                "Xuemei Jiang",
-                "Junyu Wu",
-                "Lining Liu Zhuoqi Man",
-                "Tao Li",
-                "Yanjie Song"
-              ],
-              "abstract": "Agile Earth observation satellites must coordinate imaging tasks within limited observation windows, while accounting for attitude maneuvering and onboard energy constraints. Competition among observation opportunities makes scheduling performance sensitive to the heuristic rules used for task selection. This letter proposes a large language model (LLM)-assisted adaptive heuristic search method for agile Earth observation satellite scheduling. The LLM generates an initial heuristic rule according to the characteristics of the scheduling instance. During the subsequent ant colony search, search performance and scheduling information are fed back to the LLM to refine the heuristic rule. The proposed modifications are evaluated through paired solution constructions before being incorporated into the search process. A unified scheduling procedure determines task selection, satellite assignment, and observation timing under the operational constraints. Experiments on six scheduling scenarios involving 50--200 imaging tasks demonstrate that the proposed method achieves 4.3%--9.6% higher mean observation benefit than the strongest baseline.",
-              "categories": [
-                "cs.AI",
-                "cs.CL"
-              ],
-              "published": "2026-11-03T07:47:24Z",
-              "url": "https://arxiv.org/abs/2611.04458",
-              "pdf_url": "https://arxiv.org/pdf/2611.04458v2",
-              "comment": "5 pages, 4 figures; accepted for publication in IEEE Geoscience and Remote Sensing Letters (IEEE GRSL)",
-              "figure_url": "https://arxiv.org/html/2611.04458v1/fig_runtime_box_wall_S1_S4_S6.png",
-              "figure_caption": "Fig. 4: Runtime distributions of different algorithms under scenarios S1, S4, and S6.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
-            },
-            {
-              "id": "2611.04424",
-              "title": "ReflexArc: Bottom-Up Integration of Instantaneous Tactile Reflexes into Whole-Body Humanoid Control",
-              "authors": [
-                "Mingyu Wang",
-                "Si Li",
-                "Ziqing Chen",
-                "He Wang",
-                "Li Yi"
-              ],
-              "abstract": "Humanoid robots operating in cluttered environments must react to unexpected contacts before the first impact peak, which arrives within tens of milliseconds. Learned whole-body policies running at 50 Hz introduce a policy-cycle delay and may suppress a protective withdrawal as a tracking error. To address these challenges, we propose ARC (Ascending Reflex Control), a bottom-up framework that integrates instantaneous tactile reflexes with learned whole-body control. ARC consists of two components: an instantaneous reflex pathway and bottom-up reflex integration. The reflex pathway detects hazardous contacts from full-body tactile sensing, solves a whole-body withdrawal pose, and delivers it directly to the motors within 10 ms. Bottom-up reflex integration combines reflex-in-the-loop policy learning, reflex-transparent policy alignment, and reflex-informed policy adaptation to sustain the withdrawal, maintain balance, and complete longer-horizon recovery. We deploy ARC on a Unitree G1 and evaluate three categories of hazardous contact. Compared with an otherwise identical reflex delayed by 20 ms, ARC reduces the first force peak by 34.1% and reduces the contact impulse from 0.2632 N s to 0.1225 N s (a 2.15x ratio). We further demonstrate protected motion tracking, teleoperation, and vision-free obstacle traversal guided by foot tactile sensing. Project page: https://minusmodulo.github.io/reflexarc-website/",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-11-03T07:10:52Z",
-              "url": "https://arxiv.org/abs/2611.04424",
-              "pdf_url": "https://arxiv.org/pdf/2611.04424v1",
-              "comment": "8 pages, 6 figures",
-              "figure_url": "https://arxiv.org/html/2611.04424v1/pipeline_v4.png",
-              "figure_caption": "Fig. 2: Overview of ARC. A hazardous contact is localized within milliseconds, a whole-body reflex pose is solved, and the motors withdraw within 10 ms 10\\text{\\,}\\mathrm{ms} of the collision (Sec. III ). The reflex then propagates bottom-up to the policy, which sustains it while continuing its task",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://minusmodulo.github.io/reflexarc-website/"
-              }
-            },
-            {
-              "id": "2612.02466",
-              "title": "Dissociating word retrieval from semantic control in lesioned language models",
-              "authors": [
-                "He Wang",
-                "Jingbo Chen",
-                "Wei Yuan"
-              ],
-              "abstract": "Semantic dementia (SD) and stroke-induced semantic aphasia (SA) impair the same semantic tasks with opposite clinical markers: SD impairs rare words most, whereas SA impairs choices against strong semantic distractors. Whether clinical markers separate lost conceptual knowledge from impaired access remains unresolved. We lesioned a pretrained mixture-of-experts language model (Qwen3-30B-A3B-Instruct-2507) with no built-in division of labor, so we knew exactly what we damaged. Using only these two contrasts on screening items, we localized two disjoint component sets and evaluated sealed held-out items against matched random sets. Disabling seven late-layer experts and one attention head selectively lowered the probability of rare target names from definitions without detectable loss in word-to-definition comprehension, and increased reliance on initial-letter cues, consistent with impaired word retrieval rather than degraded concepts. Disabling four middle-layer attention heads selectively impaired choices against strong distractors and, where the model generates its answer, raised misleading-cue cost, barely changing valid-cue benefit, consistent with impaired response selection. An exploratory check on Phi-3.5-MoE reproduced the naming-versus-comprehension profile but not the choice profile. Neither lesion reproduced the larger cue benefit, associative naming errors, or contextual-diversity effect of SA, or the cross-task concept failure and poor cue recovery of SD. Among middle-layer lesions that impaired naming, only one optimized toward a shared conceptual store weakly induced cross-task failure, while cues still recovered naming. In this model, word retrieval and response selection emerge in separable components, a naming frequency effect and cue benefit arise without conceptual loss, and neither deficit produced cross-task failure with poor cue recovery.",
-              "categories": [
-                "cs.CL",
-                "cs.LG",
-                "cs.NE"
-              ],
-              "published": "2026-11-03T02:16:07Z",
-              "url": "https://arxiv.org/abs/2612.02466",
-              "pdf_url": "https://arxiv.org/pdf/2612.02466v2",
-              "comment": "28 pages, 5 figures, 1 table; supplementary material (36 pages) included as an ancillary file",
-              "figure_url": "https://arxiv.org/html/2612.02466v1/Figure_1.png",
-              "figure_caption": "Figure 1 : Study design. (1) Patients with semantic dementia (SD) and semantic aphasia (SA) differ in their markers. The two panels replot published case series: picture naming of high- and low-familiarity items (Jefferies & Lambon Ralph, 2006) and the share of naming failures rescued by a phonemic ",
               "figure_source": "html",
               "video_url": null,
               "links": {}
@@ -9080,7 +9015,6 @@
                 "Kaifeng Zhang",
                 "Yunzhe Pan",
                 "Guanqi He",
-                "Xinyu Chen",
                 "Letian Wang",
                 "Jianyu Chen",
                 "Lixin Xu",
@@ -9104,7 +9038,7 @@
               ],
               "published": "2026-12-15T18:01:01Z",
               "url": "https://arxiv.org/abs/2612.24999",
-              "pdf_url": "https://arxiv.org/pdf/2612.24999v1",
+              "pdf_url": "https://arxiv.org/pdf/2612.24999v2",
               "comment": "https://sage-physicalai.github.io/dexmanip_survey.github.io/",
               "figure_url": "https://arxiv.org/html/2612.24999v1/cmu.png",
               "figure_caption": "Figure 1: Major research routes and the development of dexterous manipulation. Background bands indicate the period in which each route mainly emerged; the routes are not mutually exclusive and later work continues along all of them. Solid lanes place representative methods by the layer they mainly ",
@@ -9458,6 +9392,7 @@
                 "Shaoting Qiao",
                 "Heyuan Yao",
                 "Hao Luo",
+                "Yucheng Wang",
                 "Zhilong Zhang",
                 "Guanghao Li",
                 "Shanghang Zhang",
@@ -9471,8 +9406,8 @@
               ],
               "published": "2026-12-11T18:59:17Z",
               "url": "https://arxiv.org/abs/2612.19032",
-              "pdf_url": "https://arxiv.org/pdf/2612.19032v1",
-              "comment": "28 pages, 13 figures. Project page: https://visual-thought-action-model.github.io/",
+              "pdf_url": "https://arxiv.org/pdf/2612.19032v2",
+              "comment": "28 pages, 13 figures. v2 updates the author list and affiliations. Project page: https://visual-thought-action-model.github.io/",
               "figure_url": "https://arxiv.org/html/2612.19032v1/teaser.png",
               "figure_caption": "Fig. 1: Visual Thought links video planning, feedback control, and robot learning. The video expert generates a visual plan, the IDM expert compiles it into action-grounded plan memory, and the VLA expert uses that memory and live observations to predict action chunks. (a) A robot follows different ",
               "figure_source": "html",
@@ -9626,7 +9561,7 @@
           ]
         }
       ],
-      "total": 81
+      "total": 79
     },
     {
       "name": "工业界研究团队",
@@ -9916,34 +9851,11 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.04368",
-              "title": "RAFT: Reasoning-Aligned Fine-Tuning Improves Robustness of VLA Post-Training",
-              "authors": [
-                "Shresth Grover",
-                "Andrey Kolobov",
-                "Dhruv Shah"
-              ],
-              "abstract": "Adapting a generalist vision-language-action (VLA) policy to a target task with limited demonstrations can improve nominal task success while reducing robustness to variations in appearance, objects, and instructions. We introduce reasoning-aligned fine-tuning (RAFT), a two-stage post-training procedure: RAFT first trains low-rank adapters on task-relevant reasoning annotations, then freezes them while fine-tuning the policy on action demonstrations. On a physical DROID robot, RAFT achieves $75.0%$ out-of-distribution success, compared with $27.9%$ for plain fine-tuning; on a multi-stage bimanual YAM task, it reaches $70.0%$ mean success, compared with $36.0%$ for the strongest baseline. RAFT also improves success under visual, object, and instruction shifts in simulated pick-and-place and open-drawer tasks. Compared with plain fine-tuning, RAFT policies place more attention on annotated task regions and yield higher linear-probe accuracy for object identity in later layers. A broader reasoning-data mixture further improves downstream success across demonstration budgets.",
-              "categories": [
-                "cs.RO",
-                "cs.CV"
-              ],
-              "published": "2026-11-03T05:56:28Z",
-              "url": "https://arxiv.org/abs/2611.04368",
-              "pdf_url": "https://arxiv.org/pdf/2611.04368v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.04368v1/finetuning_robustness_teaser.png",
-              "figure_caption": "Figure 1 : Reasoning-aligned fine-tuning for robust VLA adaptation. (a) Plain FT, fine-tuned only on actions, succeeds in the training layout but fails under small scene changes. (b) RAFT first learns task-relevant reasoning through LoRA adapters, then freezes them while fine-tuning the policy on ac",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         }
       ],
-      "total": 9
+      "total": 8
     },
     {
       "name": "AMP / SMP 合作作者",
@@ -10579,6 +10491,31 @@
           "name": "Angjoo Kanazawa",
           "papers": [
             {
+              "id": "2612.29386",
+              "title": "LatentSurflo: Generative Model of Consistent 3D Surface Flows",
+              "authors": [
+                "Antoine Guédon",
+                "Nicolas Dufour",
+                "Thibaut Loiseau",
+                "Angjoo Kanazawa"
+              ],
+              "abstract": "We introduce LatentSurflo, a feed-forward model that reconstructs complete and sharp 3D scenes, unseen parts included, from one or more unposed images. LatentSurflo models a distribution over surface distributions via two coupled flow-matching models. First, conditioned on the input images, a latent flow generates a scene latent describing one coherent, plausible 3D scene, resolving geometric uncertainty once at the scene level. Second, conditioned on this latent, a point flow samples any number of 3D points on the encoded surface, avoiding the blur of deterministic decoders and the closing artifacts of implicit level sets. Finally, an image-conditioned generative mesher turns the sampled points into a detailed mesh. Across eight indoor and outdoor benchmarks from 1 to 16 views, LatentSurflo surpasses all global and scene-completion methods in accuracy and surface sharpness while substantially outperforming per-view pointmap models in completeness.",
+              "categories": [
+                "cs.CV"
+              ],
+              "published": "2026-12-17T18:50:09Z",
+              "url": "https://arxiv.org/abs/2612.29386",
+              "pdf_url": "https://arxiv.org/pdf/2612.29386v1",
+              "comment": "Project page: https://anttwo.github.io/latentsurflo/",
+              "figure_url": "https://arxiv.org/html/2612.29386v1/method_overview_2.png",
+              "figure_caption": "",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://anttwo.github.io/latentsurflo/"
+              }
+            },
+            {
               "id": "2612.23433",
               "title": "Semi-Privileged Critics for Real-World RL",
               "authors": [
@@ -10851,6 +10788,43 @@
           "name": "Chang Shu",
           "papers": [
             {
+              "id": "2612.29132",
+              "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+              "authors": [
+                "Yilong Xu",
+                "Zilin Wang",
+                "Hangyu Ran",
+                "Shuangjie Fan",
+                "Zhuang Yu",
+                "Minrui Xu",
+                "Jiaqi Yuan",
+                "Haochen Tan",
+                "Zhong-Zhi Li",
+                "Chang Shu",
+                "Zihao Zhou",
+                "Xiao Liang",
+                "Shiyu Ni",
+                "Jingzhe Zhu",
+                "Shijie Zhang",
+                "Qingqing Sun",
+                "Yinhong Liu",
+                "Zhijiang Guo"
+              ],
+              "abstract": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debugging, and auditing RSI algorithms. At its core is an algorithm-independent nested-loops protocol: each layer encapsulates a self-contained self-improvement loop, while an outer layer optimizes the improvement mechanism beneath it and evaluates each candidate by executing that inner loop. Recurva realizes this protocol through modular loop layers that separate method-visible feedback (X) from sealed held-out evaluation (Y), paired with cross-layer nesting policies, hierarchical resource accounting, immutable snapshots, and persistent event logs. As a case study, we instantiate Harness$^2$, a two-layer harness-improvement algorithm, on Recurva: it raises the reproduction rate on CyberGym from 28.47% to 42.87%, yet yields no significant gain on Harvey LAB, where objective online feedback is absent and baseline headroom is scarce. A/B testing a held-out retention rule reveals that the filtering threshold falls within measurement noise and inner-loop updates overfit visible feedback without generalizing to held-out tasks, illustrating how Recurva turns RSI from an implicit aspiration into an explicit, diagnosable experiment. Recurva will be open-sourced to support systematic and transparent RSI research.",
+              "categories": [
+                "cs.CL"
+              ],
+              "published": "2026-12-17T16:56:37Z",
+              "url": "https://arxiv.org/abs/2612.29132",
+              "pdf_url": "https://arxiv.org/pdf/2612.29132v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.29132v1/comparison.png",
+              "figure_caption": "Figure 1 : Iterative vs. Recursive Self-Improvement. θ \\theta can be the mutable state of an AI system.",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
+            {
               "id": "2612.04597",
               "title": "An Integrated Framework for Robotic Assembly Sequence Discovery with Gripper-Aware Feasibility and Force-Guided Execution",
               "authors": [
@@ -10882,7 +10856,7 @@
           "papers": []
         }
       ],
-      "total": 26
+      "total": 28
     },
     {
       "name": "Hiking in the Wild / Project Instinct 合作作者",
@@ -14047,6 +14021,40 @@
           "name": "Ye Yuan",
           "papers": [
             {
+              "id": "2612.27891",
+              "title": "Learning symbolic Koopman representations to discover governing equations from sparse observations",
+              "authors": [
+                "Zhexuan Zeng",
+                "Dongming Xie",
+                "Ruoying Yan",
+                "Kaiqi Fang",
+                "Yiming Meng",
+                "Ruijuan Chen",
+                "Pengyuan Ran",
+                "Jiahao Shi",
+                "Xiaoxiao Lu",
+                "Jun Liu",
+                "Han Ding",
+                "Ye Yuan"
+              ],
+              "abstract": "Sparse measurements record states at separated times, whereas governing equations specify instantaneous rates of change. Recovering these rates can introduce spurious terms or biased coefficients, compromising mechanistic interpretation and prediction. Here we introduce SEEK (Symbolic Equation Extraction via Koopman operators), which constructs rich symbolic representations of sampled evolution and extracts sparse equations from their estimated Koopman generators. Auxiliary functions may represent evolution without entering the recovered equation, whose agreement with observed increments guides representation selection and expansion alongside propagation accuracy and complexity, and then integral and trajectory fitting refine retained equations. SEEK achieves lower median vector-field errors than baselines on canonical systems and the diverse MDBench, where it also leads in complete-system recoveries. Experimental recordings support accurate prediction and physical-quantity estimation. Coupled power systems and a 50-dimensional hematopoietic surrogate extend to higher-dimensional dynamics. These results establish equation-informed representation search as a practical route to interpretable continuous-time modeling from sparse measurements.",
+              "categories": [
+                "cs.LG",
+                "eess.SY"
+              ],
+              "published": "2026-12-17T04:39:00Z",
+              "url": "https://arxiv.org/abs/2612.27891",
+              "pdf_url": "https://arxiv.org/pdf/2612.27891v1",
+              "comment": "32 pages, 6 figures. Supplementary Information is included as an ancillary file. Code is available at https://github.com/kaixinzeng/SEEK",
+              "figure_url": "https://arxiv.org/html/2612.27891v1/figure02_mechanism_tests.png",
+              "figure_caption": "Figure 2: Auxiliary observables, structural selection and coefficient refinement. a , Mean full-horizon test propagation NMSE for four fixed bases P m = ( 1 , x , x 3 , … , x m ) P_{m}=(1,x,x^{3},\\ldots,x^{m}) , m ∈ { 3 , 5 , 7 , 11 } m\\in\\{3,5,7,11\\} ; each yielded cubic-only final support in all t",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "code": "https://github.com/kaixinzeng/SEEK"
+              }
+            },
+            {
               "id": "2612.24657",
               "title": "CoSearch: Cooperative Estimation across Memory and SSD for Graph-Based Vector Search",
               "authors": [
@@ -14276,7 +14284,7 @@
                 "Jonathan Francis",
                 "Ding Zhao"
               ],
-              "abstract": "Generalist manipulation policies can benefit from the complementary experience of humans, real robots, and simulated agents. However, differences in morphology, sensing, and control interfaces make it difficult to learn effectively from their combined demonstrations. We introduce EgoX, an egocentric cross-embodiment learning framework that shares manipulation structure through fine-grained, semantically corresponding observation and action modalities while keeping sensing and control interfaces embodiment-specific. EgoX pretrains a Modular Embodiment Dreamer (MED) on this mixture and fine-tunes it on target-embodiment demonstrations. Within each embodiment, MED assigns a dedicated tokenizer to each observation modality and a dedicated expert to each action modality, with a Transformer trunk shared across embodiments. A training-only embodiment-dreaming objective predicts latent representations of future visual and proprioceptive states, encouraging the shared trunk to model each embodiment's dynamics. Across 13 task-embodiment pairs spanning five tasks and six robot embodiments, including five physical robots and one simulated humanoid, cross-embodiment pretraining raises MED's average normalized task progress from 0.63 to 0.80 over training from scratch. The gains are particularly pronounced under out-of-distribution conditions, where average task progress increases from 0.53 to 0.77. Ablations demonstrate the benefits of broader pretraining mixtures, modular interfaces, and embodiment dreaming, with dreaming producing more similar latent geometry across embodiments. Project page: egox-dream.github.io.",
+              "abstract": "Generalist manipulation policies can benefit from the complementary experience of humans, real robots, and simulated agents. However, differences in morphology, sensing, and control interfaces make it difficult to learn effectively from their combined demonstrations. We introduce EgoX, an egocentric cross-embodiment learning framework that shares manipulation structure through fine-grained, semantically corresponding observation and action modalities while keeping sensing and control interfaces embodiment-specific. EgoX pretrains a Modular Embodiment Dreamer (MED) on this mixture and fine-tunes it on target-embodiment demonstrations. Within each embodiment, MED assigns a dedicated tokenizer to each observation modality and a dedicated expert to each action modality, with a Transformer trunk shared across embodiments. A training-only embodiment-dreaming objective predicts latent representations of future visual and proprioceptive states, encouraging the shared trunk to model each embodiment's dynamics. Across 13 task-embodiment pairs spanning five tasks and six robot embodiments, including five physical robots and one simulated humanoid, cross-embodiment pretraining raises MED's average normalized task progress from 0.63 to 0.80 over training from scratch. The gains are particularly pronounced under out-of-distribution conditions, where average task progress increases from 0.53 to 0.77. On the five physical robots, pretraining raises the out-of-distribution success rate from 16% to 53%. Ablations demonstrate the benefits of broader pretraining mixtures, modular interfaces, and embodiment dreaming, with dreaming producing more similar latent geometry across embodiments. Project page: egox-dream.github.io.",
               "categories": [
                 "cs.RO",
                 "cs.AI",
@@ -14284,7 +14292,7 @@
               ],
               "published": "2026-11-12T12:40:24Z",
               "url": "https://arxiv.org/abs/2611.16728",
-              "pdf_url": "https://arxiv.org/pdf/2611.16728v2",
+              "pdf_url": "https://arxiv.org/pdf/2611.16728v3",
               "comment": "",
               "figure_url": "https://arxiv.org/html/2611.16728v2/egox-teaser.png",
               "figure_caption": "Figure 1: Overview of EgoX. EgoX pretrains on egocentric demonstrations from humans, physical robots, and simulated robots, then fine-tunes on a target embodiment–task domain (left). MED connects embodiment-specific modular tokenizers and action experts through a shared Transformer trunk, while a tr",
@@ -14413,6 +14421,35 @@
         {
           "name": "Sirui Chen",
           "papers": [
+            {
+              "id": "2612.28965",
+              "title": "Faster, lighter, better: compressed earth observation foundation models",
+              "authors": [
+                "Mengting Ai",
+                "Alice L. Fan",
+                "Xinrui He",
+                "Xinyu He",
+                "Sirui Chen",
+                "Yikun Han",
+                "Maggie Zarekarizi",
+                "Kommy Weldemariam",
+                "Hanghang Tong",
+                "Jingrui He"
+              ],
+              "abstract": "Earth observation foundation models (EOFMs) support diverse geospatial tasks, but adapting and deploying them could be computationally expensive. We introduce NewOrder, a framework for structured pruning of EOFMs before full downstream fine-tuning. Structural importance can change as the pretrained encoder and a newly initialized decoder learn together, while heterogeneous EO data make importance estimates sensitive to the calibration inputs. NewOrder addresses these challenges by combining output-sensitive scoring, progressive pruning, and representative calibration. Across four encoders and four tasks, three-seed evaluation at approximately 50% encoder compression gives the best mean performance among the compared pruning methods in 14 of 16 settings and exceeds the dense mean in 8. Accuracy gains are task-dependent: task averages improve on HLS and DFC2020, remain close on MMEarth, and decrease on Five-Billion-Pixels. Additionally, full efficiency profiling shows up to 1.73x inference speedup, 1.72x training-step speedup, and 33.4% lower peak training memory. These findings suggest that deciding which pretrained structures to retain is an integral part of downstream adaptation, with potential benefits for both predictive performance and computational efficiency. The code can be found at https: //github.com/famous-blue-raincoat/Efficient_EOFM.",
+              "categories": [
+                "cs.LG"
+              ],
+              "published": "2026-12-17T15:46:40Z",
+              "url": "https://arxiv.org/abs/2612.28965",
+              "pdf_url": "https://arxiv.org/pdf/2612.28965v1",
+              "comment": "ICLR 2027",
+              "figure_url": "https://arxiv.org/html/2612.28965v1/figures/teaser.png",
+              "figure_caption": "Figure 1: Accuracy and efficiency at the 50% sparsity. Left: task averages across four encoders, normalized by the dense average; annotations show absolute percentage-point differences. Right: full model training-step speedup and peak training-memory reduction on HLS Burn Scars.",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.23508",
               "title": "Training LLM Agents to Recover from Tool-Response Interruptions",
@@ -15190,6 +15227,63 @@
           "name": "Jan Kautz",
           "papers": [
             {
+              "id": "2612.27713",
+              "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+              "authors": [
+                "Jian Hu",
+                "Yifan Zhang",
+                "Binfeng Xu",
+                "Hao Zhang",
+                "Linglin Jing",
+                "Shaokun Zhang",
+                "Yunheng Zou",
+                "Huiying Li",
+                "Jan Kautz",
+                "Yi Dong"
+              ],
+              "abstract": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its numerical kernels differ (kernel mismatch). Common corrections such as masks and clipping buy stability by giving up exactness, while trainer-inference invariance (TII) keeps importance sampling (IS) exact by engineering the kernel mismatch away, which is hard even with a coding agent and leaves weight lag untouched. We propose REINFORCE-K, a much simpler method: it keeps unclipped IS and adds one loss term, a forward-KL penalty that keeps the learner close to the probabilities the engine recorded, whichever source the mismatch comes from. The penalty targets what makes IS unstable: we prove that, for bounded ratios, it bounds the variance of the importance weights, while the reward update of each token stays unbiased. On long-horizon tool-calling agents in real software environments, a far harder task than reasoning, REINFORCE-K gives the best held-out result on a 35B mixture-of-experts model, and it keeps a weaker, dense 9B model training where a sample mask collapses. In a controlled comparison on a reasoning task, with no kernel engineering, it trains as stably and as accurately as IS with TII where token caps and masks collapse and a sample mask degrades, and it remains stable at larger policy lags.",
+              "categories": [
+                "cs.LG",
+                "cs.AI",
+                "cs.CL"
+              ],
+              "published": "2026-12-17T01:09:35Z",
+              "url": "https://arxiv.org/abs/2612.27713",
+              "pdf_url": "https://arxiv.org/pdf/2612.27713v1",
+              "comment": "",
+              "figure_url": "thumbs/2612.27713.jpg",
+              "figure_caption": "论文首页预览",
+              "figure_source": "pdf",
+              "video_url": null,
+              "links": {}
+            },
+            {
+              "id": "2612.27496",
+              "title": "End-to-End Test-Time Training for Object Navigation",
+              "authors": [
+                "Xinhao Li",
+                "Hanrong Ye",
+                "Yukang Chen",
+                "Pavlo Molchanov",
+                "Jan Kautz",
+                "Sifei Liu"
+              ],
+              "abstract": "We study object navigation from the perspective of continual learning at test time, where a robot operates in a single unseen environment revealed upon deployment and receives tasks sequentially in an online stream. DAgger, an interactive imitation learning method, has become an important means of providing corrective learning signals, with recent general-purpose agents further showing promise for its automation. However, the scarcity of DAgger corrections available at test time remains a key challenge. To investigate continual learning under such sparse supervision, we assume only minimal correction upon a failed task, perform Test-Time Training (TTT) via online DAgger fine-tuning, and aim to generalize to unseen future tasks. To improve effectively from sparse corrective signals, we formulate an End-to-End Test-Time Training (TTT-E2E) framework for object navigation, which optimizes the initialization of the policy for learning at test time by meta-learning over simulated task streams at training time. Extensive experiments on standard object navigation benchmarks demonstrate the effectiveness of our method: using corrective labels on no more than 5% of actions, it significantly outperforms carefully tuned online fine-tuning baselines and performs competitively against prior methods that use larger models, more training data, or additional sensor inputs while keeping policy weights frozen at test time. These results provide a proof of concept for continual learning with TTT in embodied visual navigation.",
+              "categories": [
+                "cs.RO",
+                "cs.LG"
+              ],
+              "published": "2026-12-16T20:16:16Z",
+              "url": "https://arxiv.org/abs/2612.27496",
+              "pdf_url": "https://arxiv.org/pdf/2612.27496v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.27496v1/avoid_stagnate_1.png",
+              "figure_caption": "(a) Example 1: TTT-E2E online navigates smoothly, whereas TTT-E2E frozen stagnates.",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
+            {
               "id": "2612.24740",
               "title": "VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images",
               "authors": [
@@ -15691,7 +15785,7 @@
                 "Jonathan Francis",
                 "Ding Zhao"
               ],
-              "abstract": "Generalist manipulation policies can benefit from the complementary experience of humans, real robots, and simulated agents. However, differences in morphology, sensing, and control interfaces make it difficult to learn effectively from their combined demonstrations. We introduce EgoX, an egocentric cross-embodiment learning framework that shares manipulation structure through fine-grained, semantically corresponding observation and action modalities while keeping sensing and control interfaces embodiment-specific. EgoX pretrains a Modular Embodiment Dreamer (MED) on this mixture and fine-tunes it on target-embodiment demonstrations. Within each embodiment, MED assigns a dedicated tokenizer to each observation modality and a dedicated expert to each action modality, with a Transformer trunk shared across embodiments. A training-only embodiment-dreaming objective predicts latent representations of future visual and proprioceptive states, encouraging the shared trunk to model each embodiment's dynamics. Across 13 task-embodiment pairs spanning five tasks and six robot embodiments, including five physical robots and one simulated humanoid, cross-embodiment pretraining raises MED's average normalized task progress from 0.63 to 0.80 over training from scratch. The gains are particularly pronounced under out-of-distribution conditions, where average task progress increases from 0.53 to 0.77. Ablations demonstrate the benefits of broader pretraining mixtures, modular interfaces, and embodiment dreaming, with dreaming producing more similar latent geometry across embodiments. Project page: egox-dream.github.io.",
+              "abstract": "Generalist manipulation policies can benefit from the complementary experience of humans, real robots, and simulated agents. However, differences in morphology, sensing, and control interfaces make it difficult to learn effectively from their combined demonstrations. We introduce EgoX, an egocentric cross-embodiment learning framework that shares manipulation structure through fine-grained, semantically corresponding observation and action modalities while keeping sensing and control interfaces embodiment-specific. EgoX pretrains a Modular Embodiment Dreamer (MED) on this mixture and fine-tunes it on target-embodiment demonstrations. Within each embodiment, MED assigns a dedicated tokenizer to each observation modality and a dedicated expert to each action modality, with a Transformer trunk shared across embodiments. A training-only embodiment-dreaming objective predicts latent representations of future visual and proprioceptive states, encouraging the shared trunk to model each embodiment's dynamics. Across 13 task-embodiment pairs spanning five tasks and six robot embodiments, including five physical robots and one simulated humanoid, cross-embodiment pretraining raises MED's average normalized task progress from 0.63 to 0.80 over training from scratch. The gains are particularly pronounced under out-of-distribution conditions, where average task progress increases from 0.53 to 0.77. On the five physical robots, pretraining raises the out-of-distribution success rate from 16% to 53%. Ablations demonstrate the benefits of broader pretraining mixtures, modular interfaces, and embodiment dreaming, with dreaming producing more similar latent geometry across embodiments. Project page: egox-dream.github.io.",
               "categories": [
                 "cs.RO",
                 "cs.AI",
@@ -15699,7 +15793,7 @@
               ],
               "published": "2026-11-12T12:40:24Z",
               "url": "https://arxiv.org/abs/2611.16728",
-              "pdf_url": "https://arxiv.org/pdf/2611.16728v2",
+              "pdf_url": "https://arxiv.org/pdf/2611.16728v3",
               "comment": "",
               "figure_url": "https://arxiv.org/html/2611.16728v2/egox-teaser.png",
               "figure_caption": "Figure 1: Overview of EgoX. EgoX pretrains on egocentric demonstrations from humans, physical robots, and simulated robots, then fine-tunes on a target embodiment–task domain (left). MED connects embodiment-specific modular tokenizers and action experts through a shared Transformer trunk, while a tr",
@@ -15716,6 +15810,50 @@
         {
           "name": "Yuke Zhu",
           "papers": [
+            {
+              "id": "2612.27404",
+              "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+              "authors": [
+                "Jin Hyeon Kim",
+                "Seonghu Jeon",
+                "Hyunkoo Lee",
+                "Tongmin Kim",
+                "Junsu Kim",
+                "MinSeo Kim",
+                "Jiwon Kang",
+                "Junhyeok Choi",
+                "Suhwan Choi",
+                "Jaeyoon Jung",
+                "Woojin Cheong",
+                "Jaeeun Lee",
+                "Kyochul Jang",
+                "Jisang Han",
+                "Hyeongmin Lee",
+                "Yuke Zhu",
+                "Danfei Xu",
+                "Jiajun Wu",
+                "Marc Pollefeys",
+                "Sunghwan Hong",
+                "Youngjae Yu",
+                "Seungryong Kim",
+                "Yunsung Lee"
+              ],
+              "abstract": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. We develop an adaptive human partner that integrates a vision-language model (VLM) with a custom-built state engine to facilitate dynamic collaboration. Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.2, as well as vision-language-action (VLA) models, show that, on average, human-robot teams perform worse than humans working alone in both simulation and the real world. These robot failures do not arise from a single capability bottleneck but rather from the compounding effects of imprecise manipulation, insufficient planning, and high inference latency, which collectively obstruct shared workspaces and require human recovery. Our metrics capture episode completion, team efficiency, human burden, human delayed time, robot contribution, and robot response, providing a comprehensive assessment of collaborative performance.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-16T19:04:53Z",
+              "url": "https://arxiv.org/abs/2612.27404",
+              "pdf_url": "https://arxiv.org/pdf/2612.27404v1",
+              "comment": "34 pages, 21 figures. Project page: https://worv-ai.github.io/COOK-E/",
+              "figure_url": "https://arxiv.org/html/2612.27404v1/tasks_y.png",
+              "figure_caption": "Figure 1 : Five collaborative tasks in COOK-E. Each task is characterized by its collaborative challenge, number of subtasks, and objective. The top two images show the simulated environment setups, while the bottom image shows the corresponding real-world setup, replicated with similar objects and ",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://worv-ai.github.io/COOK-E/"
+              }
+            },
             {
               "id": "2612.26114",
               "title": "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution",
@@ -15831,8 +15969,8 @@
               ],
               "published": "2026-12-05T04:55:15Z",
               "url": "https://arxiv.org/abs/2612.08573",
-              "pdf_url": "https://arxiv.org/pdf/2612.08573v1",
-              "comment": "",
+              "pdf_url": "https://arxiv.org/pdf/2612.08573v2",
+              "comment": "Project page: https://physpark-nv.github.io/",
               "figure_url": "https://arxiv.org/html/2612.08573v1/figures/fig2_architecture.png",
               "figure_caption": "Figure 2 : PhySpark overview. (a) Co-training. A simulated video and its 3D state, represented as a geometry video in physical units, are encoded by frozen VAEs and denoised jointly by one shared DiT. Self-attention is directional (Section 3.2 ): 3D queries attend to video tokens, while video querie",
               "figure_source": "html",
@@ -16119,7 +16257,7 @@
           ]
         }
       ],
-      "total": 60
+      "total": 65
     }
   ]
 }
