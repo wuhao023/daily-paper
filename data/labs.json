@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-18T13:13:55+00:00",
-  "day": "2026-12-18",
+  "updated": "2026-12-19T12:41:04+00:00",
+  "day": "2026-12-19",
   "days_back": 45,
-  "total": 351,
+  "total": 340,
   "labs": [
     {
       "name": "UC Berkeley",
@@ -107,56 +107,6 @@
               "figure_url": "thumbs/2611.07245.jpg",
               "figure_caption": "论文首页预览",
               "figure_source": "pdf",
-              "video_url": null,
-              "links": {}
-            },
-            {
-              "id": "2611.05295",
-              "title": "GSBR: Geometric Support Behavior Regularization for Online RL",
-              "authors": [
-                "Charles Xu",
-                "Jacob Berg",
-                "Liyiming Ke",
-                "Sergey Levine"
-              ],
-              "abstract": "Regularizing online reinforcement learning (RL) toward a pretrained base policy can improve sample efficiency and learning stability, but regularization that is too restrictive limits how much the policy can improve. Base policies -- typically diffusion or flow-matching models trained by imitation learning on large, diverse datasets -- capture many behaviors that are reasonable but suboptimal. Existing regularizers using such base policies are too restrictive in one of two ways: behavioral cloning regularizers pull the actor toward the full base-policy distribution, penalizing it for discarding suboptimal modes, while hard support constraints forbid improvements that lie just outside the base policy's support. We propose Geometric Support Behavior Regularization (GSBR), which penalizes actions by their distance from the base policy's support. Actions within the support incur no penalty, so the actor can concentrate on high-value modes; outside the support, where value estimates are less reliable, the penalty grows smoothly with distance while still permitting improvement when the value gained outweighs the penalty. GSBR estimates this distance from a finite set of base-policy samples, so it requires only sample access to the base policy. Across 19 tasks on four robotic benchmarks, GSBR raises the average success rate from 33% for the base policy to 95%, achieving the highest average success rate and throughput among all compared methods, with about 23% higher normalized throughput than the next-best RL method. Project website and open-source code at https://charlesxu0124.github.io/gsbr/ .",
-              "categories": [
-                "cs.RO",
-                "cs.LG"
-              ],
-              "published": "2026-11-03T18:08:32Z",
-              "url": "https://arxiv.org/abs/2611.05295",
-              "pdf_url": "https://arxiv.org/pdf/2611.05295v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.05295v1/method_figure.png",
-              "figure_caption": "Figure 2: GSBR . To implement the geometric support regularizer on a generative robot policy, draw samples from π β ( ⋅ ∣ s ) \\pi_{\\beta}(\\cdot\\mid s) and compute the nearest-neighbor distance between them. Set r ℬ r_{\\mathcal{B}} to a quantile over these distances and construct the support region C",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://charlesxu0124.github.io/gsbr/"
-              }
-            },
-            {
-              "id": "2611.05266",
-              "title": "Stabilizing On-Policy Targeted Guidance in Agentic Reinforcement Learning",
-              "authors": [
-                "Kevin Frans",
-                "Alexander M Rush",
-                "Sergey Levine",
-                "Pieter Abbeel",
-                "Ashvin Nair"
-              ],
-              "abstract": "Naive on-policy RL is often bottlenecked by the capabilities of the base model --- insufficient coverage can result in an inability to learn from certain rewards. At the same time, rewards in modern post-training systems often come from rich textual sources, e.g. judge models with a rubric of criteria. Can we utilize such structures to provide a rich directional signal that enables improving on otherwise difficult to optimize rewards? In this work, we examine a framework we refer to as targeted guidance that learns from per-turn textual feedback via an on-policy self-distillation objective. Our focus is not only on directly improving hard-to-optimize behaviors, but on how to do so throughout the training process without degrading baseline RL performance. Over a range of settings across an agentic multi-turn software engineering environment, we find success by combining targeted self-distillation with a per-criteria RL reward, and by limiting feedback to turns where the policy specifically fails. We further examine the design choices that lead to stable entropy and reduce oscillatory behavior throughout training.",
-              "categories": [
-                "cs.LG"
-              ],
-              "published": "2026-11-03T17:54:33Z",
-              "url": "https://arxiv.org/abs/2611.05266",
-              "pdf_url": "https://arxiv.org/pdf/2611.05266v2",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.05266v2/imgs/fig1_new2.png",
-              "figure_caption": "Figure 1: Naive RL fails to optimize criterion that fall outside the support of base policies. Exploration issues in RL can manifest as slow learning (middle) or in the worst case a complete failure to improve (left). On the other hand, targeted guidance enables policies to directionally improve spe",
-              "figure_source": "html",
               "video_url": null,
               "links": {}
             }
@@ -562,30 +512,6 @@
               "comment": "Preprint version",
               "figure_url": "https://arxiv.org/html/2611.12177v1/fig4.png",
               "figure_caption": "Figure 1 : Examples of the control approaches, each with an excerpt of the agent’s commands or code. Dark tabs mark the approaches used ( model is direct control), and the framed line is a policy.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
-            },
-            {
-              "id": "2611.05266",
-              "title": "Stabilizing On-Policy Targeted Guidance in Agentic Reinforcement Learning",
-              "authors": [
-                "Kevin Frans",
-                "Alexander M Rush",
-                "Sergey Levine",
-                "Pieter Abbeel",
-                "Ashvin Nair"
-              ],
-              "abstract": "Naive on-policy RL is often bottlenecked by the capabilities of the base model --- insufficient coverage can result in an inability to learn from certain rewards. At the same time, rewards in modern post-training systems often come from rich textual sources, e.g. judge models with a rubric of criteria. Can we utilize such structures to provide a rich directional signal that enables improving on otherwise difficult to optimize rewards? In this work, we examine a framework we refer to as targeted guidance that learns from per-turn textual feedback via an on-policy self-distillation objective. Our focus is not only on directly improving hard-to-optimize behaviors, but on how to do so throughout the training process without degrading baseline RL performance. Over a range of settings across an agentic multi-turn software engineering environment, we find success by combining targeted self-distillation with a per-criteria RL reward, and by limiting feedback to turns where the policy specifically fails. We further examine the design choices that lead to stable entropy and reduce oscillatory behavior throughout training.",
-              "categories": [
-                "cs.LG"
-              ],
-              "published": "2026-11-03T17:54:33Z",
-              "url": "https://arxiv.org/abs/2611.05266",
-              "pdf_url": "https://arxiv.org/pdf/2611.05266v2",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.05266v2/imgs/fig1_new2.png",
-              "figure_caption": "Figure 1: Naive RL fails to optimize criterion that fall outside the support of base policies. Exploration issues in RL can manifest as slow learning (middle) or in the worst case a complete failure to improve (left). On the other hand, targeted guidance enables policies to directionally improve spe",
               "figure_source": "html",
               "video_url": null,
               "links": {}
@@ -1473,35 +1399,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.05507",
-              "title": "Ctrl-F: Force as an Interface for Humanoid Loco-Manipulation",
-              "authors": [
-                "Mengjie Zhao",
-                "Yuxin Chen",
-                "Yiyang Shao",
-                "Chuye Hong",
-                "Jiakang Chen",
-                "Koushil Sreenath",
-                "Masayoshi Tomizuka"
-              ],
-              "abstract": "Humanoid motion tracking has scaled to general policies that reproduce diverse human motion, but the resulting behavior is in free-space: the tracker knows where the body should be, not how it should interact with the environment. Other work makes the object part of the objective, yet abstracts that interaction to contact or geometry, which leaves the demanding cases under-explored. We argue that force is a natural command channel between motion imitation and object interaction, one that specifies not just where to make contact but how hard. We present Ctrl-F, a hierarchical motion-force framework that augments motion tracking with an explicit force command, a 3-D force at each designated contact body such as a hand or a foot. The hierarchical framework comprises: (1) A unified motion-force controller tracks the reference motion while applying the commanded force to the world. (2) A high-level force planner that issues a force command online based on object state and proprioception observations. In simulation and on hardware, Ctrl-F completes loco-manipulation that demands large, sustained interaction force and adjusts its command online as the load changes, both out of reach of a force-blind tracker. On hardware, Ctrl-F demonstrates hand-based dragging, pushing, and lifting, as well as foot-based kicking, successfully manipulating boxes weighing up to 20kg in pushing and kicking tasks where the force-blind baseline fails, while adapting online to additional loads introduced mid-task.",
-              "categories": [
-                "cs.RO",
-                "cs.LG"
-              ],
-              "published": "2026-11-03T19:04:27Z",
-              "url": "https://arxiv.org/abs/2611.05507",
-              "pdf_url": "https://arxiv.org/pdf/2611.05507v1",
-              "comment": "Project page: https://forcectrl.github.io/",
-              "figure_url": "https://arxiv.org/html/2611.05507v1/teaser.png",
-              "figure_caption": "Figure 1 : Ctrl-F on hardware, running the raise-walk-kick sequence with a 1 1 kg box in the hands and an 8 8 kg cart to kick. Raising the box is already a force task: the hands slide off a box they do not press into, and a tracker without a force command does not lift it at all.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://forcectrl.github.io/"
-              }
             }
           ]
         },
@@ -1937,7 +1834,7 @@
           ]
         }
       ],
-      "total": 55
+      "total": 51
     },
     {
       "name": "Stanford",
@@ -3165,30 +3062,6 @@
               "links": {
                 "project": "https://simduoreal.github.io"
               }
-            },
-            {
-              "id": "2611.06184",
-              "title": "Can Astra Solve RoboMME without Breaking the Bank?",
-              "authors": [
-                "Bingao Chen",
-                "Haoquan Fang",
-                "C. Karen Liu"
-              ],
-              "abstract": "Robotic manipulation often requires remembering information that is no longer visible, such as an object's location before occlusion or the order of a demonstrated action sequence. A large vision-language planner can read this history, but calling it before every action chunk is slow and costly. We present a three-tier system for the RoboMME benchmark. GPT-6 Astra (System 2) selects a grounded subtask from stored visual history, a $π_{0.5}$ vision-language-action policy (System 1) executes it, and a fine-tuned Qwen3-VL-4B monitor (System 1.5) checks after each action chunk whether the subtask is finished. The instruction is kept until the monitor reports completion or a task-specific event occurs, while the policy keeps acting on new observations. On RoboMME, the system succeeds in 79.13% of episodes with an average of 3.63 Astra calls and 80.84 seconds per episode. This is 34.62 points above the best published non-oracle baseline and 4.95 points below GroundSG+Oracle, which gives the low-level policy ground-truth subgoals.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-11-04T09:01:53Z",
-              "url": "https://arxiv.org/abs/2611.06184",
-              "pdf_url": "https://arxiv.org/pdf/2611.06184v1",
-              "comment": "Accepted at the Workshop on Memory for Robot Foundation Models and the Workshop on Agentic Robotics, CoRL 2026. Project page: https://bingaochen.github.io/Astra-on-RoboMME/",
-              "figure_url": "https://arxiv.org/html/2611.06184v1/three-tier-overview.png",
-              "figure_caption": "Figure 1: Planning, action, and monitoring at different frequencies. (a) Astra uses task history to choose a subtask instruction l k l_{k} . The VLA executes actions a t a_{t} in 16-step chunks; the environment returns observations o t o_{t} , and a local monitor checks progress after each chunk. Th",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://bingaochen.github.io/Astra-on-RoboMME/"
-              }
             }
           ]
         },
@@ -3601,7 +3474,7 @@
           ]
         }
       ],
-      "total": 47
+      "total": 46
     },
     {
       "name": "Carnegie Mellon University",
@@ -5416,62 +5289,6 @@
               "links": {
                 "code": "https://github.com/PAIR-data-platform/data-core-rs"
               }
-            },
-            {
-              "id": "2611.05567",
-              "title": "MESA: An Evaluation Framework for Compositional, Semantic, and Spatial Generalization in Robotics",
-              "authors": [
-                "Albert Wilcox",
-                "Frank Chang",
-                "Nhi Nguyen",
-                "Aishani Chakraborty",
-                "Jeremy A. Collins",
-                "Vaibhav Saxena",
-                "Benjamin Joffe",
-                "Siddharth Karamcheti",
-                "Animesh Garg"
-              ],
-              "abstract": "Despite growing interest in foundation models for robotic manipulation, systematic evaluation of their capabilities remains elusive. Existing benchmarks are either narrow and saturated, offering little signal on SOTA methods, broadly scoped, providing diversity at the cost of controlled experimentation, or require training on large, messy open-source datasets. We introduce MESA, an evaluation framework designed for precise, reproducible measurement of language-conditioned policy generalization. MESA provides five evaluation suites that isolate in-distribution performance and four distinct axes of generalization: spatial configuration, object instance, object category, and subtask composition, enabling researchers to diagnose where and why policies fail, not just whether they fail. To populate these suites at scale, we develop MESA-Gen, a pipeline for task and demonstration generation built by improving MimicGen. We instantiate the framework on two platforms and release both: the single-arm MESA suite, and BiMESA, the first large-scale benchmark for bimanual generalization. We evaluate seven baseline methods spanning diffusion policies, VLM-based approaches, and pretrained VLAs, finding that the strongest model achieves only 52% on MESA and 49% on BiMESA, providing meaningful signal while leaving ample room for progress. MESA rankings are broadly consistent with RoboArena scores, suggesting that MESA captures method-level differences relevant beyond simulation. Project website: https://pairlab.github.io/MESA.",
-              "categories": [
-                "cs.RO",
-                "cs.AI"
-              ],
-              "published": "2026-11-03T20:01:03Z",
-              "url": "https://arxiv.org/abs/2611.05567",
-              "pdf_url": "https://arxiv.org/pdf/2611.05567v1",
-              "comment": "51 pages, 12 figures, including appendices. Conference on Robot Learning (CoRL), 2026. Project website: https://pairlab.github.io/MESA",
-              "figure_url": "https://arxiv.org/html/2611.05567v1/teaser.png",
-              "figure_caption": "Figure 1: MESA ( Left ) is an evaluation framework designed to enable researchers to probe language steering and generalization capabilities in settings accessible to researchers with academic budgets. We introduce MESA-Bench ( Right ), which includes single-arm and bimanual datasets and test sets d",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://pairlab.github.io/MESA"
-              }
-            },
-            {
-              "id": "2611.05062",
-              "title": "FloMo: 3D Scene Flow as a World Action Model Intermediate for Learning from Human Video",
-              "authors": [
-                "Jeremy Collins",
-                "Namra Patel",
-                "Ayush Agarwal",
-                "Shitij Govil",
-                "Animesh Garg"
-              ],
-              "abstract": "Pretrained video generation models distill internet-scale motion priors into robot policies, but full video is a redundant signal for action prediction. We argue that dense 3D motion is the medium through which video pretraining best transfers to robot actions, and that predicting motion rather than video affords better sample-efficiency for action prediction. FloMo is a 5B video-generation model fine-tuned to predict 3D scene-flow and action tokens. Rendering scene flow as RGB and encoding it into the same latent space as video enables a pretrained video generation backbone to efficiently adapt to predict 3D scene flow. Co-trained on action-free human video and action-labeled robot teleoperation data, our model benefits from human-video pretraining and generalizes to unseen objects, motion primitives, and tasks. Replacing motion prediction with a video prediction objective degrades out-of-distribution generalization, while adding a video prediction target alongside motion lowers policy success rather than improving it. When motion, video, and action are predicted jointly, action tokens attend far more to motion than to video, suggesting that predicting video wastes model capacity. Together, these results indicate that motion effectively mediates the transfer from video pretraining to action. More information can be found at flomo-wam.github.io.",
-              "categories": [
-                "cs.CV",
-                "cs.AI"
-              ],
-              "published": "2026-11-03T15:25:35Z",
-              "url": "https://arxiv.org/abs/2611.05062",
-              "pdf_url": "https://arxiv.org/pdf/2611.05062v2",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.05062v2/figures/figure_arch.png",
-              "figure_caption": "Figure 1: Given an image and text prompt, FloMo jointly predicts dense 3D motion (scene flow) and robot actions using a pretrained video generation model using flow-matching. To tokenize scene flow, we transform cumulative 3D velocities into RGB videos that are encoded by the pretrained video backbo",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -6104,34 +5921,11 @@
               "figure_source": "pdf",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.05571",
-              "title": "ELA: End-to-End Latent Action Policy Learning from Video Demonstrations",
-              "authors": [
-                "Cheng-Chun Hsu",
-                "Peter Stone"
-              ],
-              "abstract": "Robot imitation learning is limited by the scarcity of action-labeled data, while action-free demonstrations such as videos are abundant. Recent latent-action methods learn action-relevant representations from observation transitions, but they do not optimize latent actions for downstream control, leading to latent representations that are difficult for policies to model and difficult to accurately decode into continuous robot actions. This paper introduces ELA, an end-to-end framework for learning from video demonstrations via latent actions jointly optimized for policy learning and action decoding. ELA jointly trains a latent action model, latent action policy, and action decoder, enabling policies to leverage abundant video data with only a handful of action-labeled robot demonstrations. Experiments on simulated and real-world manipulation tasks show that ELA consistently outperforms prior latent action baselines. Moreover, it integrates seamlessly with existing imitation learning methods through lightweight 4M-parameter action decoders, requiring no changes to policy architectures or training objectives. Additional materials can be found on: https://end2end-latent-action.github.io/",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-11-03T20:03:16Z",
-              "url": "https://arxiv.org/abs/2611.05571",
-              "pdf_url": "https://arxiv.org/pdf/2611.05571v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.05571v1/teaser.png",
-              "figure_caption": "Figure 1: Ela Overview. Our framework extends existing behavior cloning methods, e.g . diffusion policies, with latent actions jointly optimized for policy learning and action decoding. The approach enables training on mixtures of action-labeled and video demonstrations with little overhead, requiri",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://end2end-latent-action.github.io/"
-              }
             }
           ]
         }
       ],
-      "total": 23
+      "total": 20
     },
     {
       "name": "ETH Zürich / TU Darmstadt",
@@ -6473,32 +6267,6 @@
               "video_url": null,
               "links": {
                 "project": "https://proroklab.github.io/PAVE/"
-              }
-            },
-            {
-              "id": "2611.05129",
-              "title": "WayTrace: A Map-to-Language-to-Trace Hierarchy for Embodied Urban Navigation",
-              "authors": [
-                "Manthan Patel",
-                "Jonas Frey",
-                "Pascal Roth",
-                "Marco Hutter",
-                "Cesar Cadena"
-              ],
-              "abstract": "Web services provide walking directions for nearly every city, but following them reliably over long routes remains challenging for autonomous robots. Point-goal navigation policies rely heavily on accurate GNSS, while most vision-language navigation models struggle to execute even short instructions outdoors. We present WayTrace, a hierarchical system that connects web-map directions to robot motion through language. An off-the-shelf orchestrator vision-language model reads the turn-by-turn directions, a satellite map and recent camera images, and issues one atomic language command at a time, such as \"cross the road to the left\". An onboard trace predictor, trained on over one million automatically labelled samples from street-level images, draws the path for this command in the image, and a reinforcement learning policy tracks it. In long-range simulated missions, WayTrace remains robust to GNSS noise and rarely leaves crosswalks or sidewalks, while point-goal baselines degrade sharply with about ten times more violations. Deployed on a wheeled-legged robot, WayTrace completes real-world missions of up to 1.37 km at about 1.1 m/s through a busy city centre, rural trails and a university campus, handling crosswalks, staircases and construction sites. Project page: https://way-trace.github.io",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-11-03T16:13:42Z",
-              "url": "https://arxiv.org/abs/2611.05129",
-              "pdf_url": "https://arxiv.org/pdf/2611.05129v1",
-              "comment": "Under Review",
-              "figure_url": "https://arxiv.org/html/2611.05129v1/fig_overview.png",
-              "figure_caption": "Fig. 2: Overview of WayTrace with the logged inputs and outputs of one decision in the real-world Snipes mission ( Figure 6 ). (A) Once per mission, the web map provides the route and turn-by-turn directions, and GNSS only identifies the next step and its distance. (B) Every 2 s, the off-the-shelf o",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://way-trace.github.io"
               }
             }
           ]
@@ -7019,7 +6787,7 @@
           ]
         }
       ],
-      "total": 31
+      "total": 30
     },
     {
       "name": "清华 / 北大 / 上交",
@@ -8934,66 +8702,6 @@
               "links": {
                 "code": "https://github.com/tohnperfect/USBGym"
               }
-            },
-            {
-              "id": "2611.05119",
-              "title": "DexHOT: Learning Hand-Object Configuration Transfer for Dexterous Manipulation",
-              "authors": [
-                "Zhewei Gui",
-                "Anthony Bolton",
-                "Jiyao Zhang",
-                "Zeyuan Chen",
-                "Qiyang Yan",
-                "Tianyu Wang",
-                "Hao Dong"
-              ],
-              "abstract": "Dexterous manipulation involves not only moving objects, but also arranging the hand around them to maintain useful contacts and enable subsequent actions. Yet many learning-based systems specify goals primarily through object poses or trajectories, leaving hand-object configurations to emerge implicitly. We introduce DexHOT, which formulates dexterous manipulation as hand-object configuration transfer: moving between feasible configurations that jointly specify hand articulation and object pose relative to the wrist. DexHOT learns a reusable relation-conditioned transfer primitive from synthetic feasible configuration pairs, without human reference motions, and composes long-horizon behaviors through closed-loop tracking of configuration subgoals. On DexHOTBench with 120 objects, a single policy achieves 80.5% transfer success on seen objects and 69.4% on unseen objects; on a real dexterous hand, it achieves 61.5% success over 200 real-robot transfers and 90% task success across six demonstration-guided tasks. These results show that explicit hand-object goals provide an expressive and composable interface for dexterous manipulation. More details and videos are available at https://dex-hot.github.io/.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-11-03T16:08:03Z",
-              "url": "https://arxiv.org/abs/2611.05119",
-              "pdf_url": "https://arxiv.org/pdf/2611.05119v2",
-              "comment": "9 pages, 4 figures",
-              "figure_url": "https://arxiv.org/html/2611.05119v2/DexHOT_pipeline.png",
-              "figure_caption": "Fig. 2: DexHOT overview . Top: a recurrent policy learns local transfers from physically validated configuration pools using population-based reinforcement learning. Observations include goals, object-frame keypoint residuals, proprioception, and object geometry. The displayed reward signals encoura",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://dex-hot.github.io/"
-              }
-            },
-            {
-              "id": "2611.04870",
-              "title": "PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations",
-              "authors": [
-                "Travis Davies",
-                "Wentao Ma",
-                "Lihao Guo",
-                "Tengfei Ma",
-                "Xiaowen Chang",
-                "Jiafeng Xu",
-                "Shilong Wang",
-                "Yiqi Deng",
-                "Shaowen He",
-                "Xiaoqi Li",
-                "Qian Zhu",
-                "Ran Cheng",
-                "Hao Dong"
-              ],
-              "abstract": "A robot world model that serves as a simulator must do more than generate plausible videos: it must faithfully follow commanded actions, maintain consistency across camera views, and sustain coherent long-horizon rollouts. We present PrimeSim, an action-conditioned, multiview world model simulator that addresses these challenges through progressive midtraining and posttraining. Starting from a pretrained video generator, we midtrain on 30,110 hours of robot demonstrations spanning 22 platforms. To improve action following, we introduce a unified cross-embodiment action representation and frame-aligned dual-path conditioning to strengthen action-frame correspondence. To maintain multiview consistency, we develop view-aware interleaved attention with explicit camera identities, enabling cross-view information exchange while preserving view-specific representations. We further introduce a fast-video, slow-memory posttraining framework that transforms the bidirectional video generator into an efficient autoregressive simulator. By combining fast causal generation, self-rollout training, and hierarchical temporal memory, PrimeSim mitigates error accumulation from self-generated histories and supports coherent long-horizon simulation. PrimeSim runs at 10.1 FPS, remains stable over long-horizon rollouts on rigid and deformable manipulation tasks, and transfers to held-out platforms within 100 to 200 gradient steps where the pretrained backbone does not. Against five open-source action-conditioned world models it leads four of the five WorldSimProbe suites and posts the best overall EWMBench score, while fine-grained local calibration still trails the field; its rollouts are faithful enough to support GRPO-based policy optimization. We release the model weights, inference code, and training code.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-11-03T13:25:52Z",
-              "url": "https://arxiv.org/abs/2611.04870",
-              "pdf_url": "https://arxiv.org/pdf/2611.04870v2",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.04870v2/1104.png",
-              "figure_caption": "Figure 1 : PrimeSim. (a) The midtraining corpus: roughly 30.1K hours of curated robot data spanning humanoid, dual-arm, single-arm and handheld UMI [ 14 , 3 ] platforms, mixing real and simulated footage. (b) The model is conditioned on a language prompt, a unified action representation over head, t",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -9561,7 +9269,7 @@
           ]
         }
       ],
-      "total": 79
+      "total": 77
     },
     {
       "name": "工业界研究团队",
@@ -10307,30 +10015,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.05266",
-              "title": "Stabilizing On-Policy Targeted Guidance in Agentic Reinforcement Learning",
-              "authors": [
-                "Kevin Frans",
-                "Alexander M Rush",
-                "Sergey Levine",
-                "Pieter Abbeel",
-                "Ashvin Nair"
-              ],
-              "abstract": "Naive on-policy RL is often bottlenecked by the capabilities of the base model --- insufficient coverage can result in an inability to learn from certain rewards. At the same time, rewards in modern post-training systems often come from rich textual sources, e.g. judge models with a rubric of criteria. Can we utilize such structures to provide a rich directional signal that enables improving on otherwise difficult to optimize rewards? In this work, we examine a framework we refer to as targeted guidance that learns from per-turn textual feedback via an on-policy self-distillation objective. Our focus is not only on directly improving hard-to-optimize behaviors, but on how to do so throughout the training process without degrading baseline RL performance. Over a range of settings across an agentic multi-turn software engineering environment, we find success by combining targeted self-distillation with a per-criteria RL reward, and by limiting feedback to turns where the policy specifically fails. We further examine the design choices that lead to stable entropy and reduce oscillatory behavior throughout training.",
-              "categories": [
-                "cs.LG"
-              ],
-              "published": "2026-11-03T17:54:33Z",
-              "url": "https://arxiv.org/abs/2611.05266",
-              "pdf_url": "https://arxiv.org/pdf/2611.05266v2",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.05266v2/imgs/fig1_new2.png",
-              "figure_caption": "Figure 1: Naive RL fails to optimize criterion that fall outside the support of base policies. Exploration issues in RL can manifest as slow learning (middle) or in the worst case a complete failure to improve (left). On the other hand, targeted guidance enables policies to directionally improve spe",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -10432,56 +10116,6 @@
               "figure_url": "thumbs/2611.07245.jpg",
               "figure_caption": "论文首页预览",
               "figure_source": "pdf",
-              "video_url": null,
-              "links": {}
-            },
-            {
-              "id": "2611.05295",
-              "title": "GSBR: Geometric Support Behavior Regularization for Online RL",
-              "authors": [
-                "Charles Xu",
-                "Jacob Berg",
-                "Liyiming Ke",
-                "Sergey Levine"
-              ],
-              "abstract": "Regularizing online reinforcement learning (RL) toward a pretrained base policy can improve sample efficiency and learning stability, but regularization that is too restrictive limits how much the policy can improve. Base policies -- typically diffusion or flow-matching models trained by imitation learning on large, diverse datasets -- capture many behaviors that are reasonable but suboptimal. Existing regularizers using such base policies are too restrictive in one of two ways: behavioral cloning regularizers pull the actor toward the full base-policy distribution, penalizing it for discarding suboptimal modes, while hard support constraints forbid improvements that lie just outside the base policy's support. We propose Geometric Support Behavior Regularization (GSBR), which penalizes actions by their distance from the base policy's support. Actions within the support incur no penalty, so the actor can concentrate on high-value modes; outside the support, where value estimates are less reliable, the penalty grows smoothly with distance while still permitting improvement when the value gained outweighs the penalty. GSBR estimates this distance from a finite set of base-policy samples, so it requires only sample access to the base policy. Across 19 tasks on four robotic benchmarks, GSBR raises the average success rate from 33% for the base policy to 95%, achieving the highest average success rate and throughput among all compared methods, with about 23% higher normalized throughput than the next-best RL method. Project website and open-source code at https://charlesxu0124.github.io/gsbr/ .",
-              "categories": [
-                "cs.RO",
-                "cs.LG"
-              ],
-              "published": "2026-11-03T18:08:32Z",
-              "url": "https://arxiv.org/abs/2611.05295",
-              "pdf_url": "https://arxiv.org/pdf/2611.05295v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.05295v1/method_figure.png",
-              "figure_caption": "Figure 2: GSBR . To implement the geometric support regularizer on a generative robot policy, draw samples from π β ( ⋅ ∣ s ) \\pi_{\\beta}(\\cdot\\mid s) and compute the nearest-neighbor distance between them. Set r ℬ r_{\\mathcal{B}} to a quantile over these distances and construct the support region C",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://charlesxu0124.github.io/gsbr/"
-              }
-            },
-            {
-              "id": "2611.05266",
-              "title": "Stabilizing On-Policy Targeted Guidance in Agentic Reinforcement Learning",
-              "authors": [
-                "Kevin Frans",
-                "Alexander M Rush",
-                "Sergey Levine",
-                "Pieter Abbeel",
-                "Ashvin Nair"
-              ],
-              "abstract": "Naive on-policy RL is often bottlenecked by the capabilities of the base model --- insufficient coverage can result in an inability to learn from certain rewards. At the same time, rewards in modern post-training systems often come from rich textual sources, e.g. judge models with a rubric of criteria. Can we utilize such structures to provide a rich directional signal that enables improving on otherwise difficult to optimize rewards? In this work, we examine a framework we refer to as targeted guidance that learns from per-turn textual feedback via an on-policy self-distillation objective. Our focus is not only on directly improving hard-to-optimize behaviors, but on how to do so throughout the training process without degrading baseline RL performance. Over a range of settings across an agentic multi-turn software engineering environment, we find success by combining targeted self-distillation with a per-criteria RL reward, and by limiting feedback to turns where the policy specifically fails. We further examine the design choices that lead to stable entropy and reduce oscillatory behavior throughout training.",
-              "categories": [
-                "cs.LG"
-              ],
-              "published": "2026-11-03T17:54:33Z",
-              "url": "https://arxiv.org/abs/2611.05266",
-              "pdf_url": "https://arxiv.org/pdf/2611.05266v2",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.05266v2/imgs/fig1_new2.png",
-              "figure_caption": "Figure 1: Naive RL fails to optimize criterion that fall outside the support of base policies. Exploration issues in RL can manifest as slow learning (middle) or in the worst case a complete failure to improve (left). On the other hand, targeted guidance enables policies to directionally improve spe",
-              "figure_source": "html",
               "video_url": null,
               "links": {}
             }
@@ -10701,34 +10335,6 @@
               "links": {
                 "project": "https://sound2place.github.io/Sound2Place"
               }
-            },
-            {
-              "id": "2611.06074",
-              "title": "Which One Is Sounding? Binaural Sounding Instance Disambiguation for Audio-Visual Segmentation",
-              "authors": [
-                "Haoze Ma",
-                "Yidi Li",
-                "Yu Ma",
-                "Pengyuan Zhao",
-                "Yi Shi",
-                "Bin Ren",
-                "Yanwen Guo",
-                "Dimitrios Kanoulas"
-              ],
-              "abstract": "Existing audio-visual segmentation methods mainly predict sound-related regions or category masks and often fail to identify the sounding instance when multiple same-class candidates coexist. Recent audio-visual instance segmentation methods address instance-level prediction but rely largely on motion and cross-frame association, which may become unreliable under sparse observations or inconspicuous motion. To this end, we introduce binaural audio, whose interaural differences encode source-direction information, to provide spatial constraints for distinguishing the sounding instance among same-class visual candidates. We propose Binaural Sounding Instance Disambiguation for Audio-Visual Segmentation (BiSID-AVS), which progressively refines category-level candidate responses into a mask of the true sounding instance. BiSID-AVS first grounds category-consistent candidate regions through audio prompting, then projects binaural cues into an image-plane spatial response map, and finally refines the true sounding instance through dual-level spatial conditioning at the feature and decoder levels. Experiments on the binaurally extended AVS-Synthetic benchmark and Habitat-AVS dataset for robotic indoor perception show that BiSID-AVS achieves the best performance on the multi-candidate subsets, improving instance-level mIoU by 35.19 and 41.21 percentage points, respectively, while substantially reducing false activation on non-sounding same-class regions.",
-              "categories": [
-                "cs.AI",
-                "cs.SD"
-              ],
-              "published": "2026-11-04T07:18:41Z",
-              "url": "https://arxiv.org/abs/2611.06074",
-              "pdf_url": "https://arxiv.org/pdf/2611.06074v1",
-              "comment": "12 pages, 5 figures, including appendices",
-              "figure_url": "https://arxiv.org/html/2611.06074v1/figure1.png",
-              "figure_caption": "Figure 1: Task motivation of BiSID-AVS. AVS may activate multiple same-class candidates, while existing AVIS mainly relies on temporal context. BiSID-AVS instead uses binaural spatial cues to identify the true sounding instance.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -10856,7 +10462,7 @@
           "papers": []
         }
       ],
-      "total": 28
+      "total": 24
     },
     {
       "name": "Hiking in the Wild / Project Instinct 合作作者",
@@ -10873,37 +10479,7 @@
         },
         {
           "name": "Mengjie Zhao",
-          "papers": [
-            {
-              "id": "2611.05507",
-              "title": "Ctrl-F: Force as an Interface for Humanoid Loco-Manipulation",
-              "authors": [
-                "Mengjie Zhao",
-                "Yuxin Chen",
-                "Yiyang Shao",
-                "Chuye Hong",
-                "Jiakang Chen",
-                "Koushil Sreenath",
-                "Masayoshi Tomizuka"
-              ],
-              "abstract": "Humanoid motion tracking has scaled to general policies that reproduce diverse human motion, but the resulting behavior is in free-space: the tracker knows where the body should be, not how it should interact with the environment. Other work makes the object part of the objective, yet abstracts that interaction to contact or geometry, which leaves the demanding cases under-explored. We argue that force is a natural command channel between motion imitation and object interaction, one that specifies not just where to make contact but how hard. We present Ctrl-F, a hierarchical motion-force framework that augments motion tracking with an explicit force command, a 3-D force at each designated contact body such as a hand or a foot. The hierarchical framework comprises: (1) A unified motion-force controller tracks the reference motion while applying the commanded force to the world. (2) A high-level force planner that issues a force command online based on object state and proprioception observations. In simulation and on hardware, Ctrl-F completes loco-manipulation that demands large, sustained interaction force and adjusts its command online as the load changes, both out of reach of a force-blind tracker. On hardware, Ctrl-F demonstrates hand-based dragging, pushing, and lifting, as well as foot-based kicking, successfully manipulating boxes weighing up to 20kg in pushing and kicking tasks where the force-blind baseline fails, while adapting online to additional loads introduced mid-task.",
-              "categories": [
-                "cs.RO",
-                "cs.LG"
-              ],
-              "published": "2026-11-03T19:04:27Z",
-              "url": "https://arxiv.org/abs/2611.05507",
-              "pdf_url": "https://arxiv.org/pdf/2611.05507v1",
-              "comment": "Project page: https://forcectrl.github.io/",
-              "figure_url": "https://arxiv.org/html/2611.05507v1/teaser.png",
-              "figure_caption": "Figure 1 : Ctrl-F on hardware, running the raise-walk-kick sequence with a 1 1 kg box in the hands and an 8 8 kg cart to kick. Raising the box is already a force task: the hands slide off a box they do not press into, and a tracker without a force command does not lift it at all.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://forcectrl.github.io/"
-              }
-            }
-          ]
+          "papers": []
         },
         {
           "name": "Kun-Ying Lee",
@@ -11092,7 +10668,7 @@
           ]
         }
       ],
-      "total": 6
+      "total": 5
     },
     {
       "name": "BFM-Zero 合作作者",
