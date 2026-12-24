@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-23T14:15:39+00:00",
-  "day": "2026-12-23",
+  "updated": "2026-12-24T14:21:18+00:00",
+  "day": "2026-12-24",
   "days_back": 45,
-  "total": 340,
+  "total": 333,
   "labs": [
     {
       "name": "UC Berkeley",
@@ -93,6 +93,33 @@
         {
           "name": "Pieter Abbeel",
           "papers": [
+            {
+              "id": "2612.39768",
+              "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+              "authors": [
+                "Yen-Jen Wang",
+                "Shuying Deng",
+                "Haozhe Jiang",
+                "S. Shankar Sastry",
+                "Haozhi Qi",
+                "Pieter Abbeel"
+              ],
+              "abstract": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks with the same world model. A world-model-guided curriculum screens the full library more than 10x faster than physics simulation and pairs Thompson sampling with carried-state resets and exact reflection equivariance to target recurring failures. A reliable-region barrier built from robot collision geometry penalizes close approaches before contact, keeping imagined updates where the model is accurate. Across ten 15-minute runs on one RTX 5090, MimicNow achieves 0/129,514 simulated failures (78.4x fewer GPU-hours than SuperMimic) and transfers zero-shot to a physical Unitree G1 across several motions.",
+              "categories": [
+                "cs.RO",
+                "cs.AI",
+                "eess.SY"
+              ],
+              "published": "2026-12-23T18:59:52Z",
+              "url": "https://arxiv.org/abs/2612.39768",
+              "pdf_url": "https://arxiv.org/pdf/2612.39768v1",
+              "comment": "19 pages, 9 figures, 18 tables",
+              "figure_url": "https://arxiv.org/html/2612.39768v1/overview.png",
+              "figure_caption": "Fig. 2: Overview of MimicNow. The learned world model f ϕ f_{\\phi} serves two roles alongside physics simulation. In the physics simulator ( 1 ), rollout outcomes update Thompson sampling priorities so repeated failures keep receiving practice while false positives lose priority, and cached carried ",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.23433",
               "title": "Semi-Privileged Critics for Real-World RL",
@@ -443,56 +470,6 @@
               "links": {
                 "project": "https://atlas-humanoid.github.io"
               }
-            },
-            {
-              "id": "2611.12177",
-              "title": "Embodied First Exam",
-              "authors": [
-                "Kangrui Wang",
-                "Qineng Wang",
-                "Changhe Chen",
-                "Pingyue Zhang",
-                "Chi Gui",
-                "Feishi Wang",
-                "Canyu Chen",
-                "Wenli Xiao",
-                "Xiaoyu Huang",
-                "Tonghe Zhang",
-                "Linjie Li",
-                "Zihan Wang",
-                "Minyeong Kim",
-                "Yiyou Sun",
-                "Mingkai Deng",
-                "Jinyu Hou",
-                "Qi Zhu",
-                "Han Liu",
-                "Eric P. Xing",
-                "Huaxiu Yao",
-                "Zhiwen Fan",
-                "Yuejiang Liu",
-                "Dawn Song",
-                "Pieter Abbeel",
-                "Li Fei-Fei",
-                "Jiajun Wu",
-                "Yuke Zhu",
-                "Guanya Shi",
-                "Ruohan Zhang",
-                "Manling Li"
-              ],
-              "abstract": "Early successes on agentic robotics point to a potential paradigm shift toward using coding agents to control robots. Existing robotics benchmarks are built around visuomotor policy learning, leaving it open whether coding agents can reliably control diverse robots under physical-world constraints. We therefore introduce the Embodied First Exam, a unified, comprehensive, and agent-native evaluation framework where coding agents can choose their own control approach: direct control, code to control, or train a policy to control. We hope it serves as a first exam for coding agents before they enter the physical world, with 1,156 tasks in 35 suites on 47 robots, including 9 new suites that go beyond pick-and-place to spatial puzzles, dexterous manipulation, multi-robot interaction, dynamic whole-body control, and sim-to-sim engineering. Each task can be run in up to three evaluation settings. The Standard Setting mimics the real world: the agent receives only sensor observations and, by default, cannot reset the environment. Its Realtime variant keeps the environment running while the agent reasons. The Privileged Setting gives the agent access to the full simulator state and unlimited resets, allowing it to search for an oracle solution for training purposes. Success rates in this setting serve as an approximate upper bound. On the 456 core tasks, the strongest of eight agents, GPT-6 Astra in Codex, achieves a success rate of 34% in the Standard Setting, leaving much room for improvement. To see where agents fail, we label the stage at which failed attempts go wrong and compare failures across agents, settings, and stage categories.",
-              "categories": [
-                "cs.RO",
-                "cs.AI"
-              ],
-              "published": "2026-11-09T10:29:19Z",
-              "url": "https://arxiv.org/abs/2611.12177",
-              "pdf_url": "https://arxiv.org/pdf/2611.12177v1",
-              "comment": "Preprint version",
-              "figure_url": "https://arxiv.org/html/2611.12177v1/fig4.png",
-              "figure_caption": "Figure 1 : Examples of the control approaches, each with an excerpt of the agent’s commands or code. Dark tabs mark the approaches used ( model is direct control), and the framed line is a policy.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -788,30 +765,6 @@
               "figure_source": "pdf",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.11941",
-              "title": "Flip Anything with Agentic Robotics Self-Learning",
-              "authors": [
-                "Shuangyu Xie",
-                "Kaiyuan Chen",
-                "Ken Goldberg"
-              ],
-              "abstract": "Flipping is a fundamental robotic manipulation skill that requires reorienting a target object in a stable pose on a planar support surface by rotating it 180$^\\circ$ about an axis parallel to the support surface -- think of flipping a coin from heads to tails. Although flipping is a common objective in industrial tasks such as parts inspection, mechanical assembly, and tool use, coding a bimanual robot with grippers to flip diverse objects is a significant challenge. In this paper, we show that a coding agent can autonomously develop and refine object-flipping strategies through iterative learning in physics simulations across diverse object geometries. Progressive skill acquisition, from basic handover to toppling and pushing, robust grasping and sensing, and thin-object manipulation with recovery, improves task success from 24.7% to 95.0%. The resulting graph-based code integrates high-level strategy selection with reactive control, enabling multi-stage flipping on physical robots.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-11-09T06:09:55Z",
-              "url": "https://arxiv.org/abs/2611.11941",
-              "pdf_url": "https://arxiv.org/pdf/2611.11941v1",
-              "comment": "CoRL 2026 late breaking. Project webpage https://berkeleyautomation.github.io/flipanything/",
-              "figure_url": "https://arxiv.org/html/2611.11941v1/figures/flip-title-v3.png",
-              "figure_caption": "",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://berkeleyautomation.github.io/flipanything/"
-              }
             }
           ]
         },
@@ -1676,7 +1629,7 @@
           ]
         }
       ],
-      "total": 46
+      "total": 45
     },
     {
       "name": "Stanford",
@@ -2039,6 +1992,33 @@
         {
           "name": "Jiajun Wu",
           "papers": [
+            {
+              "id": "2612.38641",
+              "title": "Not Your Average Joe: Role-Guided Robot Acclimation at Deployment",
+              "authors": [
+                "Jadelynn Dao",
+                "Milan Ganai",
+                "Yasmina Abukhadra",
+                "Mozhgan Nasr Azadani",
+                "Clark Barrett",
+                "Jiajun Wu",
+                "Marco Pavone"
+              ],
+              "abstract": "Generalist robot policies transfer skills across environments, but effective deployment requires site-specific knowledge, such as where things are kept, that can only be acquired by physically exploring the site. Exploration before any task is given is typically task-agnostic and aims at coverage, which spends a limited budget on knowledge no future decision will use. We propose to condition this pre-task exploration, a stage we call acclimation, on coarse prior knowledge of the decisions the robot will face. Even information as generic as the robot's role suffices: a foundation model turns it into a prior over the object categories future tasks will involve, and a value-of-information objective under this prior decides which places to inspect and which experiences to retain to specialize the embodied planner, with the skill policy unchanged. Across about 440,000 simulated task evaluations and 255 real-world trials on a Franka DROID arm and a GALAXEA R1 Pro, conditioning on anticipated decisions yields its largest gains exactly when budgets are tight, nearly tripling task success over coverage-based exploration at the smallest warehouse budget and approaching exploration that knows the future tasks. Our findings suggest that coarse information about anticipated decisions is an effective and inexpensive way to specialize exploration to a deployment.",
+              "categories": [
+                "cs.RO",
+                "cs.AI"
+              ],
+              "published": "2026-12-23T09:08:45Z",
+              "url": "https://arxiv.org/abs/2612.38641",
+              "pdf_url": "https://arxiv.org/pdf/2612.38641v1",
+              "comment": "21 pages, 20 figures, 8 tables",
+              "figure_url": "https://arxiv.org/html/2612.38641v1/figures/paper/fig_hw_strip.png",
+              "figure_caption": "Fig. 3: Hardware experiments. (a) Franka DROID: the detective must find the hidden candy and identify the duck that took it; the decorator must fill an empty stocking and pick a matching ornament for a half-decorated tree. (b) GALAXEA R1 Pro: the barista must pick the most expensive menu item within",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.36404",
               "title": "Swivel: Learning Rotation-Aware Video Motion Control from Real-World Videos",
@@ -2545,56 +2525,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.12177",
-              "title": "Embodied First Exam",
-              "authors": [
-                "Kangrui Wang",
-                "Qineng Wang",
-                "Changhe Chen",
-                "Pingyue Zhang",
-                "Chi Gui",
-                "Feishi Wang",
-                "Canyu Chen",
-                "Wenli Xiao",
-                "Xiaoyu Huang",
-                "Tonghe Zhang",
-                "Linjie Li",
-                "Zihan Wang",
-                "Minyeong Kim",
-                "Yiyou Sun",
-                "Mingkai Deng",
-                "Jinyu Hou",
-                "Qi Zhu",
-                "Han Liu",
-                "Eric P. Xing",
-                "Huaxiu Yao",
-                "Zhiwen Fan",
-                "Yuejiang Liu",
-                "Dawn Song",
-                "Pieter Abbeel",
-                "Li Fei-Fei",
-                "Jiajun Wu",
-                "Yuke Zhu",
-                "Guanya Shi",
-                "Ruohan Zhang",
-                "Manling Li"
-              ],
-              "abstract": "Early successes on agentic robotics point to a potential paradigm shift toward using coding agents to control robots. Existing robotics benchmarks are built around visuomotor policy learning, leaving it open whether coding agents can reliably control diverse robots under physical-world constraints. We therefore introduce the Embodied First Exam, a unified, comprehensive, and agent-native evaluation framework where coding agents can choose their own control approach: direct control, code to control, or train a policy to control. We hope it serves as a first exam for coding agents before they enter the physical world, with 1,156 tasks in 35 suites on 47 robots, including 9 new suites that go beyond pick-and-place to spatial puzzles, dexterous manipulation, multi-robot interaction, dynamic whole-body control, and sim-to-sim engineering. Each task can be run in up to three evaluation settings. The Standard Setting mimics the real world: the agent receives only sensor observations and, by default, cannot reset the environment. Its Realtime variant keeps the environment running while the agent reasons. The Privileged Setting gives the agent access to the full simulator state and unlimited resets, allowing it to search for an oracle solution for training purposes. Success rates in this setting serve as an approximate upper bound. On the 456 core tasks, the strongest of eight agents, GPT-6 Astra in Codex, achieves a success rate of 34% in the Standard Setting, leaving much room for improvement. To see where agents fail, we label the stage at which failed attempts go wrong and compare failures across agents, settings, and stage categories.",
-              "categories": [
-                "cs.RO",
-                "cs.AI"
-              ],
-              "published": "2026-11-09T10:29:19Z",
-              "url": "https://arxiv.org/abs/2611.12177",
-              "pdf_url": "https://arxiv.org/pdf/2611.12177v1",
-              "comment": "Preprint version",
-              "figure_url": "https://arxiv.org/html/2611.12177v1/fig4.png",
-              "figure_caption": "Figure 1 : Examples of the control approaches, each with an excerpt of the agent’s commands or code. Dark tabs mark the approaches used ( model is direct control), and the framed line is a policy.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -2893,49 +2823,7 @@
         },
         {
           "name": "Jeannette Bohg",
-          "papers": [
-            {
-              "id": "2611.12162",
-              "title": "Same Physics, Different Gradients: A State-of-the-Art Report on Differentiable Physics Simulation",
-              "authors": [
-                "Lei Shu",
-                "Zizhou Huang",
-                "Yunuo Chen",
-                "Yifei Li",
-                "Tao Du",
-                "Minchen Li",
-                "Tuur Stuyck",
-                "Miles Macklin",
-                "Kui Wu",
-                "Bo Zhu",
-                "Yin Yang",
-                "Ming C. Lin",
-                "Alberta Longhini",
-                "Rika Antonova",
-                "Leonidas Guibas",
-                "Gordon Wetzstein",
-                "Jeannette Bohg",
-                "Chenfanfu Jiang"
-              ],
-              "abstract": "Differentiable simulation propagates derivatives through a physics simulator, turning animation, system identification, control, and computational design into gradient-based optimization. Engines differ in the physics they model and, less visibly, in which mathematical object they differentiate. We separate two questions the literature conflates. The referent is which object the returned derivative belongs to: the finite computation that executed, the converged equation it approximates, or the continuous dynamics. The realization describes the organization of the backward pass: automatically generated differentiation, an equation-level adjoint solve, or a custom adjoint. The referent defines the target against which exactness is assessed; the implementation determines how accurately that target is approximated. Cost depends on the realization together with how the states needed by the backward pass are retained or recovered. Crossing the axes places every method and engine we classify in a cell, separates claims the literature merges, and shows that the apparent trade-off between exactness and memory follows from how methods have been built rather than from a constraint. A second, orthogonal taxonomy covers contact, where the map is non-smooth. We then ask whether a correct gradient helps. Four mechanisms by which useful gradients are lost are cataloged and measured on one testbed, where the advantage of the exact derivative over the equation-level adjoint depends on where the fitting target comes from as much as on the solver budget, and we review the evidence that zeroth-order methods can outperform simulator gradients in the regimes where those mechanisms act. The model classes, systems techniques and applications are surveyed through this lens, and we close with a reporting checklist, a released diagnostic that computes it, and a research agenda.",
-              "categories": [
-                "cs.GR",
-                "cs.CV",
-                "cs.LG",
-                "cs.RO",
-                "math.NA"
-              ],
-              "published": "2026-11-09T10:13:58Z",
-              "url": "https://arxiv.org/abs/2611.12162",
-              "pdf_url": "https://arxiv.org/pdf/2611.12162v1",
-              "comment": "35 pages, 8 figures, 9 tables",
-              "figure_url": "https://arxiv.org/html/2611.12162v1/figs/r_beams.png",
-              "figure_caption": "Figure 2: What a contact solver is asked to resolve, and why contact modes matter. Left , two elastic beams twisted around one another, 97 thousand vertices between them, in sustained frictional contact along the whole interface while they buckle. The active pairs change along the trajectory. Local ",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
-            }
-          ]
+          "papers": []
         },
         {
           "name": "Fei-Fei Li",
@@ -3207,61 +3095,11 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.12177",
-              "title": "Embodied First Exam",
-              "authors": [
-                "Kangrui Wang",
-                "Qineng Wang",
-                "Changhe Chen",
-                "Pingyue Zhang",
-                "Chi Gui",
-                "Feishi Wang",
-                "Canyu Chen",
-                "Wenli Xiao",
-                "Xiaoyu Huang",
-                "Tonghe Zhang",
-                "Linjie Li",
-                "Zihan Wang",
-                "Minyeong Kim",
-                "Yiyou Sun",
-                "Mingkai Deng",
-                "Jinyu Hou",
-                "Qi Zhu",
-                "Han Liu",
-                "Eric P. Xing",
-                "Huaxiu Yao",
-                "Zhiwen Fan",
-                "Yuejiang Liu",
-                "Dawn Song",
-                "Pieter Abbeel",
-                "Li Fei-Fei",
-                "Jiajun Wu",
-                "Yuke Zhu",
-                "Guanya Shi",
-                "Ruohan Zhang",
-                "Manling Li"
-              ],
-              "abstract": "Early successes on agentic robotics point to a potential paradigm shift toward using coding agents to control robots. Existing robotics benchmarks are built around visuomotor policy learning, leaving it open whether coding agents can reliably control diverse robots under physical-world constraints. We therefore introduce the Embodied First Exam, a unified, comprehensive, and agent-native evaluation framework where coding agents can choose their own control approach: direct control, code to control, or train a policy to control. We hope it serves as a first exam for coding agents before they enter the physical world, with 1,156 tasks in 35 suites on 47 robots, including 9 new suites that go beyond pick-and-place to spatial puzzles, dexterous manipulation, multi-robot interaction, dynamic whole-body control, and sim-to-sim engineering. Each task can be run in up to three evaluation settings. The Standard Setting mimics the real world: the agent receives only sensor observations and, by default, cannot reset the environment. Its Realtime variant keeps the environment running while the agent reasons. The Privileged Setting gives the agent access to the full simulator state and unlimited resets, allowing it to search for an oracle solution for training purposes. Success rates in this setting serve as an approximate upper bound. On the 456 core tasks, the strongest of eight agents, GPT-6 Astra in Codex, achieves a success rate of 34% in the Standard Setting, leaving much room for improvement. To see where agents fail, we label the stage at which failed attempts go wrong and compare failures across agents, settings, and stage categories.",
-              "categories": [
-                "cs.RO",
-                "cs.AI"
-              ],
-              "published": "2026-11-09T10:29:19Z",
-              "url": "https://arxiv.org/abs/2611.12177",
-              "pdf_url": "https://arxiv.org/pdf/2611.12177v1",
-              "comment": "Preprint version",
-              "figure_url": "https://arxiv.org/html/2611.12177v1/fig4.png",
-              "figure_caption": "Figure 1 : Examples of the control approaches, each with an excerpt of the agent’s commands or code. Dark tabs mark the approaches used ( model is direct control), and the framed line is a policy.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         }
       ],
-      "total": 43
+      "total": 41
     },
     {
       "name": "Carnegie Mellon University",
@@ -3333,83 +3171,7 @@
         },
         {
           "name": "Abhinav Gupta",
-          "papers": [
-            {
-              "id": "2611.36496",
-              "title": "Lecture Capture as a Classroom Sensor: Automated Attendance and Participation from Existing Recordings in an MBA Course",
-              "authors": [
-                "Abhinav Gupta",
-                "Tess Rubin"
-              ],
-              "abstract": "Business schools record nearly every class, yet attendance is still taken on paper and class participation is graded from memory. We ask how much of both can be recovered automatically from recordings that already exist. Using five two-hour sessions of one section (58 students) of a required MBA leadership course, captured by the school's Panopto lecture-capture system, we built an open pipeline that (i) finds when the moving room camera shows students, (ii) recognises faces against seating-chart photographs, (iii) transcribes speech with the class list as hints, (iv) separates the instructor's voice, and (v) names student voices by pairing the instructor's name calls with the voice that answers, then carrying those voiceprints across classes. Matching every face against all four sections of the course lets us count identification errors without hand labels. At 1080p, 0 of 1,393 named faces were certainly wrong; at the more common 576p, a 3-second presence rule held certain errors to 3 across five classes (approximately 2% estimated). Across the five classes 55 of 58 students were recognised at least once, but the camera showed the class only 11-33% of the time, so the system establishes who was present, not who was absent. Reading three frames per student shot found 79-86% of the students a full scan finds, in 44-61 s. Voiceprints seeded by name calls separated speakers well (median similarity 0.70 for the same student, 0.09 for different students) and named the right student in every held-out test (4 of 4 with a face check, 6 of 6 without); no visual cue (gaze, mouth motion, centrality, size) could pick the speaker among a median of 16 faces. The core steps take about 10 minutes per class on one laptop, most of it transcription. We also document data-quality problems in production lecture capture and the infrastructure that would close the remaining gaps.",
-              "categories": [
-                "cs.CV",
-                "cs.MM"
-              ],
-              "published": "2026-11-26T18:04:09Z",
-              "url": "https://arxiv.org/abs/2611.36496",
-              "pdf_url": "https://arxiv.org/pdf/2611.36496v1",
-              "comment": "12 pages, 5 tables, 22 figures; code and data at github.com/abhinavgupta621/classroom-sensor",
-              "figure_url": "https://arxiv.org/html/2611.36496v1/figures/f01_pipeline.png",
-              "figure_caption": "Figure 1 : Pipeline. Everything runs after class; results appear in a local instructor portal.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
-            },
-            {
-              "id": "2611.19709",
-              "title": "Cache or Denoise Less? Residual Reuse in a Flow-Matching World Action Model",
-              "authors": [
-                "Abhinav Gupta",
-                "Nissan Pow"
-              ],
-              "abstract": "Flow-matching robot policies generate each action chunk through repeated network evaluations, one per denoising step. Cross-cycle caches such as C$^3$ache reuse computation from earlier replanning calls, but whether they beat simply taking fewer steps is unclear. We compare the two in Fast-WAM, a 6B-parameter world action model, on LIBERO-Goal. Two uncached steps keep the success of ten: on all 500 initial states they are non-inferior within two percentage points, for one checkpoint and noise seed. Under PyTorch's default compile mode, they also cut a replanning call on an RTX A6000 from 202 to 92 ms. This leaves little room for caching. A cache that keeps two fresh steps cannot be faster than two uncached steps: every call still encodes the images, runs the video expert and computes those two steps. Caching the first of two steps, refreshed every fourth call, saves at most 11--14% of a call by our cost model. Cached policies are also fragile. Their losses tracked the share of the flow path the cached steps cover: under Fast-WAM's current time shift, C$^3$ache's eight cached steps cover 80% of the path instead of 44%, and the cached policy succeeds on 63% of states against 95% uncached. Resampling the noise on every call cost caches covering 60% or more of the path 14--40 points. These results argue for fewer-step baselines and for testing reuse under the deployed sampler and noise settings. We release our evaluation harness, logs and a checklist.",
-              "categories": [
-                "cs.RO",
-                "cs.AI",
-                "cs.CV",
-                "cs.LG"
-              ],
-              "published": "2026-11-15T01:40:18Z",
-              "url": "https://arxiv.org/abs/2611.19709",
-              "pdf_url": "https://arxiv.org/pdf/2611.19709v1",
-              "comment": "Honorable Mention at the CoRL 2026 Workshop on Efficient Foundation Models for Real-Time Embodied AI (EEAI). Code and data available at https://github.com/gabhinav001/cache-or-denoise-less",
-              "figure_url": "thumbs/2611.19709.jpg",
-              "figure_caption": "论文首页预览",
-              "figure_source": "pdf",
-              "video_url": null,
-              "links": {
-                "code": "https://github.com/gabhinav001/cache-or-denoise-less"
-              }
-            },
-            {
-              "id": "2611.14794",
-              "title": "When Is Proof-Step Verification Worth Its Cost? Operating Requirements of Certify-or-Decline Verification for Open-Weight Mathematical Reasoning",
-              "authors": [
-                "Abhinav Gupta",
-                "Ben Slivinski",
-                "Yashica Patodia",
-                "Michael Saldivar"
-              ],
-              "abstract": "Proof-step verification rewrites a solver's answer into typed steps and uses LLM judges to certify or decline. We evaluate this pipeline on open-weight models across GPQA, AIME-2025, and a MATH-500 subset. Certification raises answer-key-match precision by 31 percentage points on the strong GPQA configuration and 46 on AIME, while answering only 35% and 21% of attempts. On near-ceiling MATH-500, gains are at most 5 points at a loss of 13-27 points of coverage. An output-token-matched self-consistency selector obtains 82.9% precision at 35% coverage, compared with the verifier's pooled 87.6% (paired difference: +4.8 points, 95% interval [-8.2, 18.5]). A diagnostic sample reveals a distinct failure mode: 52 of 88 completed problems end in invalid proof construction without ever reaching a judge. Finally, external-LLM acceptance of rendered certified chains is 61.0-67.6%, compared with 87.6% answer-key match. These audits lack human or formal-kernel ground truth. Open-weight auditor pairs show near-zero chance-corrected agreement, which measures consistency rather than accuracy against proof truth. These results motivate separate reporting of execution failures, selected-answer precision, and independently assessed proof validity. We provide per-configuration results and evaluation details in the supplement.",
-              "categories": [
-                "cs.AI",
-                "cs.CL",
-                "cs.LG"
-              ],
-              "published": "2026-11-10T22:29:57Z",
-              "url": "https://arxiv.org/abs/2611.14794",
-              "pdf_url": "https://arxiv.org/pdf/2611.14794v1",
-              "comment": "13 pages, 1 figure, 13 tables. Accepted at the 6th Workshop on Mathematical Reasoning and AI (MATH-AI) at NeurIPS 2026. Code: https://github.com/yashica-patodia/certify-or-decline",
-              "figure_url": "thumbs/2611.14794.jpg",
-              "figure_caption": "论文首页预览",
-              "figure_source": "pdf",
-              "video_url": null,
-              "links": {
-                "code": "https://github.com/yashica-patodia/certify-or-decline"
-              }
-            }
-          ]
+          "papers": []
         },
         {
           "name": "Katerina Fragkiadaki",
@@ -3531,6 +3293,54 @@
         {
           "name": "Shubham Tulsiani",
           "papers": [
+            {
+              "id": "2612.38632",
+              "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
+              "authors": [
+                "Nikhil Keetha",
+                "Yuchen Zhang",
+                "Johannes Schönberger",
+                "Duncan Zauss",
+                "Manuel Lopez-Antequera",
+                "Mehar Khurana",
+                "Darshil Jariwala",
+                "Minsik Jeon",
+                "Saksham Sharma",
+                "Jay Karhade",
+                "Omar Alama",
+                "Lorenzo Bertoni",
+                "Linfei Pan",
+                "Kevin Sheridan",
+                "Khiem Vuong",
+                "Jensen Zhou",
+                "Christian Richardt",
+                "Peter Hedman",
+                "Samuel Rota Bulò",
+                "Shubham Tulsiani",
+                "Sebastian Scherer",
+                "Wenshan Wang",
+                "Deva Ramanan",
+                "Peter Kontschieder"
+              ],
+              "abstract": "Models for spatial intelligence are largely built per task, yet they share one computation: they encode images into a latent scene memory and read it out. Since many of these tasks depend on camera motion and metric 3D structure, we ask: can pose and geometry pretraining alone produce one memory that serves them all? We answer with Memor, in which any task can read the same memory with its own queries, ranging from 3D points and camera rays to language and noisy tokens for generation. The same weights build the memory offline over all views or online as views arrive. Memor keeps improving with model and data scale: at 6B parameters it is the most accurate feed-forward reconstruction model offline and online and, without bundle adjustment, matches or outperforms SfM on up to 2,048 views. We freeze the backbone and train only the task decoders, using a small fraction of the pretraining GPU-hours. They rival or outperform specialized methods in 4D tracking, 3D language grounding, robot navigation, and static plus dynamic novel view synthesis. All four tasks improve as the backbone sees more images during pretraining. We will release the model, benchmarks, and training recipe.",
+              "categories": [
+                "cs.CV",
+                "cs.AI",
+                "cs.LG",
+                "cs.RO"
+              ],
+              "published": "2026-12-23T09:01:44Z",
+              "url": "https://arxiv.org/abs/2612.38632",
+              "pdf_url": "https://arxiv.org/pdf/2612.38632v1",
+              "comment": "21 pages, 10 figures, 10 tables. Project page, interactive supplement, code and models: https://facebookresearch.github.io/memor/",
+              "figure_url": "https://arxiv.org/html/2612.38632v1/fig04.png",
+              "figure_caption": "Figure 4 : Memor decodes metric pose and geometry with three query types matched to their structure. All decoders cross-attend to the memory tokens through one shared key-value projection. Queries from sampled patches decode up-to-scale local pointmaps (a linear head during pretraining, a DPT head a",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://facebookresearch.github.io/memor/"
+              }
+            },
             {
               "id": "2612.27228",
               "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
@@ -3747,56 +3557,6 @@
               "links": {
                 "project": "https://roboarc.embodied-first-exam.ai"
               }
-            },
-            {
-              "id": "2611.12177",
-              "title": "Embodied First Exam",
-              "authors": [
-                "Kangrui Wang",
-                "Qineng Wang",
-                "Changhe Chen",
-                "Pingyue Zhang",
-                "Chi Gui",
-                "Feishi Wang",
-                "Canyu Chen",
-                "Wenli Xiao",
-                "Xiaoyu Huang",
-                "Tonghe Zhang",
-                "Linjie Li",
-                "Zihan Wang",
-                "Minyeong Kim",
-                "Yiyou Sun",
-                "Mingkai Deng",
-                "Jinyu Hou",
-                "Qi Zhu",
-                "Han Liu",
-                "Eric P. Xing",
-                "Huaxiu Yao",
-                "Zhiwen Fan",
-                "Yuejiang Liu",
-                "Dawn Song",
-                "Pieter Abbeel",
-                "Li Fei-Fei",
-                "Jiajun Wu",
-                "Yuke Zhu",
-                "Guanya Shi",
-                "Ruohan Zhang",
-                "Manling Li"
-              ],
-              "abstract": "Early successes on agentic robotics point to a potential paradigm shift toward using coding agents to control robots. Existing robotics benchmarks are built around visuomotor policy learning, leaving it open whether coding agents can reliably control diverse robots under physical-world constraints. We therefore introduce the Embodied First Exam, a unified, comprehensive, and agent-native evaluation framework where coding agents can choose their own control approach: direct control, code to control, or train a policy to control. We hope it serves as a first exam for coding agents before they enter the physical world, with 1,156 tasks in 35 suites on 47 robots, including 9 new suites that go beyond pick-and-place to spatial puzzles, dexterous manipulation, multi-robot interaction, dynamic whole-body control, and sim-to-sim engineering. Each task can be run in up to three evaluation settings. The Standard Setting mimics the real world: the agent receives only sensor observations and, by default, cannot reset the environment. Its Realtime variant keeps the environment running while the agent reasons. The Privileged Setting gives the agent access to the full simulator state and unlimited resets, allowing it to search for an oracle solution for training purposes. Success rates in this setting serve as an approximate upper bound. On the 456 core tasks, the strongest of eight agents, GPT-6 Astra in Codex, achieves a success rate of 34% in the Standard Setting, leaving much room for improvement. To see where agents fail, we label the stage at which failed attempts go wrong and compare failures across agents, settings, and stage categories.",
-              "categories": [
-                "cs.RO",
-                "cs.AI"
-              ],
-              "published": "2026-11-09T10:29:19Z",
-              "url": "https://arxiv.org/abs/2611.12177",
-              "pdf_url": "https://arxiv.org/pdf/2611.12177v1",
-              "comment": "Preprint version",
-              "figure_url": "https://arxiv.org/html/2611.12177v1/fig4.png",
-              "figure_caption": "Figure 1 : Examples of the control approaches, each with an excerpt of the agent’s commands or code. Dark tabs mark the approaches used ( model is direct control), and the framed line is a policy.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -3805,7 +3565,7 @@
           "papers": []
         }
       ],
-      "total": 17
+      "total": 14
     },
     {
       "name": "MIT",
@@ -3986,36 +3746,11 @@
               "links": {
                 "project": "https://ssundaram21.github.io/self-org/"
               }
-            },
-            {
-              "id": "2611.11962",
-              "title": "Shaping Useful Noise: Energy Distributions Predict Visual Pretraining Quality",
-              "authors": [
-                "Ching Lam Choi",
-                "Antonio Torralba",
-                "Phillip Isola",
-                "Stefanie Jegelka"
-              ],
-              "abstract": "Synthetic data can scale visual pretraining, but current selection criteria only partially explain which datasets train strong representations. We propose using the energy profile of a dataset--the distribution of log-probability levels it occupies under a normalised real-image density model--as an audit and curation principle for synthetic data. To operationalise this view, we introduce Energy-Level Distribution Distance (ELD), which compares real and synthetic energy distributions. Real images span sparse high-likelihood scenes and dense low-likelihood textures, so useful synthetic data should cover this energy range rather than collapse to likely but low-variation samples. Across diverse synthetic datasets, ELD exposes mismatches missed by FID and predicts pretraining performance beyond FID, LPIPS variation, and feature-space recall, including across CNN and ViT self-supervised settings. We then use ELD to resample and mix synthetic sources, matching the real-image energy histogram while preserving diversity and improving downstream transfer.",
-              "categories": [
-                "cs.LG",
-                "cs.AI",
-                "cs.CV"
-              ],
-              "published": "2026-11-09T06:31:22Z",
-              "url": "https://arxiv.org/abs/2611.11962",
-              "pdf_url": "https://arxiv.org/pdf/2611.11962v1",
-              "comment": "Accepted as an oral presentation to NeurIPS 2026 (Sydney)",
-              "figure_url": "https://arxiv.org/html/2611.11962v1/appendix_dino_synthetic_samples.png",
-              "figure_caption": "Figure 6 : DINO/ViT-S synthetic pretraining sources. This grid highlights the range from noise and procedural structure to generator samples; Eld measures how these sources populate ImageNet likelihood levels.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         }
       ],
-      "total": 7
+      "total": 6
     },
     {
       "name": "NYU / Columbia / Princeton",
@@ -4669,154 +4404,14 @@
         },
         {
           "name": "Abhishek Gupta",
-          "papers": [
-            {
-              "id": "2612.23433",
-              "title": "Semi-Privileged Critics for Real-World RL",
-              "authors": [
-                "Himanshu Gaurav Singh",
-                "Fazal Mittu",
-                "Pieter Abbeel",
-                "Jitendra Malik",
-                "Angjoo Kanazawa",
-                "Abhishek Gupta"
-              ],
-              "abstract": "We introduce RL with Semi-Privileged Critics (SPC), which uses a frontier Vision-Language Model not only to assign intermediate rewards, but also to supply asymmetric state conditioning for critic learning in real-world off-policy reinforcement learning. SPC proposes to use frontier VLMs to extract two signals for the critic: (i) binary intermediate rewards upon verified subtask completions, and (ii) text-based high-level state attributes relevant to task-progress that are appended exclusively to the critic input. Intermediate rewards simplify credit assignment by shortening the horizons over which TD learning must bootstrap, while the state attributes simplify value estimation by supplying features that the critic would, otherwise, have to learn in latent space by predicting TD targets from raw observations. We find that this semi-privileged information substantially improves real-world RL. Across a suite of long-horizon, contact-rich manipulation tasks: including loading dishes into a dishrack, extracting credit cards from thin card holders, installing phones into protective cases, cleaning up a table, and unscrewing bottle caps, SPC improves success rates and increases execution throughput by 2.64x on average. Additional details and videos can be found at https://spc-rl.github.io",
-              "categories": [
-                "cs.AI",
-                "cs.LG",
-                "cs.RO"
-              ],
-              "published": "2026-12-14T23:15:50Z",
-              "url": "https://arxiv.org/abs/2612.23433",
-              "pdf_url": "https://arxiv.org/pdf/2612.23433v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2612.23433v1/method_overview.png",
-              "figure_caption": "Figure 2: Overview of SPC on real-world phone case installation task. Rollouts are annotated by a frontier VLM with intermediate binary milestone rewards r t ∈ { 0 , 1 } r_{t}\\in\\{0,1\\} and high-level, text-based, task-progress relevant state attributes l t ∈ ℒ l_{t}\\in\\mathcal{L} (e.g., { approachi",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://spc-rl.github.io"
-              }
-            },
-            {
-              "id": "2612.04362",
-              "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-              "authors": [
-                "Chengyang Li",
-                "Bai Xu",
-                "Chi Su",
-                "Anqi Li",
-                "Haowen Sun",
-                "Kui Wu",
-                "Li Lin",
-                "Yiming Shi",
-                "Jinshan Ren",
-                "Fengrui Tian",
-                "Chenhao Li",
-                "Maximilian Schmitz",
-                "Zhiyang Dou",
-                "Zhen Wu",
-                "Zihan Wang",
-                "Shuangyu Xie",
-                "Kaiyuan Chen",
-                "Yuxin Chen",
-                "Thomas Tian",
-                "Boris Ivanovic",
-                "Yi Ru Wang",
-                "Kolento Hou",
-                "Yuxuan Kuang",
-                "Xiangtong Yao",
-                "Yi Xie",
-                "Jiahui Lei",
-                "Wentao Zhu",
-                "Yizhou Wang",
-                "Yueqi Duan",
-                "Mingsheng Long",
-                "Mingyu Ding",
-                "Alois Knoll",
-                "Jan Peters",
-                "Danica Kragic",
-                "Aude Billard",
-                "Robert Katzschmann",
-                "Dhruv Shah",
-                "Wojciech Matusik",
-                "Marco Pavone",
-                "Abhishek Gupta",
-                "Dieter Fox",
-                "Masayoshi Tomizuka",
-                "Ken Goldberg",
-                "Jitendra Malik",
-                "Zhaoshuo Li",
-                "C. Karen Liu",
-                "Jiajun Wu",
-                "Jianfei Yang",
-                "Shuran Song",
-                "Linxi \"Jim\" Fan",
-                "Ming-Yu Liu",
-                "Pieter Abbeel",
-                "Jialong Wu",
-                "Fangfu Liu",
-                "Jiangran Lyu"
-              ],
-              "abstract": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-12-02T18:59:55Z",
-              "url": "https://arxiv.org/abs/2612.04362",
-              "pdf_url": "https://arxiv.org/pdf/2612.04362v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2612.04362v1/gallery.png",
-              "figure_caption": "Figure 2 : Task examples of EmbodiVerse. Diverse embodiments and tasks in realistic simulated environments.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
-            },
-            {
-              "id": "2611.33130",
-              "title": "Exploratory Midtraining for Robot Policies",
-              "authors": [
-                "Kshitiz",
-                "Zheyuan Hu",
-                "Robyn Wu",
-                "Yizhou Li",
-                "Yunchu Zhang",
-                "Vattanary Tevy",
-                "Kavya Tayal",
-                "Shawn Yin",
-                "Aykut Onol",
-                "Kushal Arora",
-                "Dhruv Shah",
-                "Abhishek Gupta",
-                "Zackory Erickson",
-                "Aviral Kumar"
-              ],
-              "abstract": "Robot policies predominantly learn from human-collected data emphasizing competent behavior, limiting coverage of the low-level behaviors needed to support autonomous improvement. We study how a form of midtraining can be used to build coverage over diverse low-level behaviors that connect challenging states of the robot and its environment to states from which further progress is possible (\"connected behavioral coverage\"). We also examine how this coverage supports downstream adaptation and online improvement. To this end, we introduce $β$-Data, a dataset collected via adversarial teleoperation, where a human adversary reversibly perturbs the environment while a human operator continues toward completion without resetting. We relabel trajectory segments with local outcomes in natural language and finetune a pretrained policy conditioned on recent action history. The resulting policy exhibits sustained use of more low-level behaviors. Across manipulation tasks in simulation and on three real-robot platforms, our approach yields more favorable data scaling laws, better zero-shot generalization, and more effective use of additional rollout time than training on standard demonstrations. During online finetuning, these policies need fewer rollouts to collect successful experience and reach higher success rates, suggesting that midtraining can prepare robots for both more robust task execution and continued autonomous improvement. Our project page and robot videos are available at https://kshitiz-1225.github.io/exploratory-midtraining-robot-policies/.",
-              "categories": [
-                "cs.RO",
-                "cs.LG"
-              ],
-              "published": "2026-11-24T18:52:34Z",
-              "url": "https://arxiv.org/abs/2611.33130",
-              "pdf_url": "https://arxiv.org/pdf/2611.33130v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.33130v1/fig01.png",
-              "figure_caption": "Figure 1 : Connected behavioral coverage (CBC) induced by training on β \\beta - Data in LEGO disassembly. From the same initial assembly and natural language goal, variations in grasps, orientations, and contacts produce diverse sequences of outcomes. The top and middle rollouts detach different red",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://kshitiz-1225.github.io/exploratory-midtraining-robot-policies/"
-              }
-            }
-          ]
+          "papers": []
         },
         {
           "name": "Byron Boots",
           "papers": []
         }
       ],
-      "total": 7
+      "total": 4
     },
     {
       "name": "Georgia Tech / UT Austin",
@@ -5267,56 +4862,6 @@
               "links": {
                 "project": "https://research.nvidia.com/labs/gear/grana/"
               }
-            },
-            {
-              "id": "2611.12177",
-              "title": "Embodied First Exam",
-              "authors": [
-                "Kangrui Wang",
-                "Qineng Wang",
-                "Changhe Chen",
-                "Pingyue Zhang",
-                "Chi Gui",
-                "Feishi Wang",
-                "Canyu Chen",
-                "Wenli Xiao",
-                "Xiaoyu Huang",
-                "Tonghe Zhang",
-                "Linjie Li",
-                "Zihan Wang",
-                "Minyeong Kim",
-                "Yiyou Sun",
-                "Mingkai Deng",
-                "Jinyu Hou",
-                "Qi Zhu",
-                "Han Liu",
-                "Eric P. Xing",
-                "Huaxiu Yao",
-                "Zhiwen Fan",
-                "Yuejiang Liu",
-                "Dawn Song",
-                "Pieter Abbeel",
-                "Li Fei-Fei",
-                "Jiajun Wu",
-                "Yuke Zhu",
-                "Guanya Shi",
-                "Ruohan Zhang",
-                "Manling Li"
-              ],
-              "abstract": "Early successes on agentic robotics point to a potential paradigm shift toward using coding agents to control robots. Existing robotics benchmarks are built around visuomotor policy learning, leaving it open whether coding agents can reliably control diverse robots under physical-world constraints. We therefore introduce the Embodied First Exam, a unified, comprehensive, and agent-native evaluation framework where coding agents can choose their own control approach: direct control, code to control, or train a policy to control. We hope it serves as a first exam for coding agents before they enter the physical world, with 1,156 tasks in 35 suites on 47 robots, including 9 new suites that go beyond pick-and-place to spatial puzzles, dexterous manipulation, multi-robot interaction, dynamic whole-body control, and sim-to-sim engineering. Each task can be run in up to three evaluation settings. The Standard Setting mimics the real world: the agent receives only sensor observations and, by default, cannot reset the environment. Its Realtime variant keeps the environment running while the agent reasons. The Privileged Setting gives the agent access to the full simulator state and unlimited resets, allowing it to search for an oracle solution for training purposes. Success rates in this setting serve as an approximate upper bound. On the 456 core tasks, the strongest of eight agents, GPT-6 Astra in Codex, achieves a success rate of 34% in the Standard Setting, leaving much room for improvement. To see where agents fail, we label the stage at which failed attempts go wrong and compare failures across agents, settings, and stage categories.",
-              "categories": [
-                "cs.RO",
-                "cs.AI"
-              ],
-              "published": "2026-11-09T10:29:19Z",
-              "url": "https://arxiv.org/abs/2611.12177",
-              "pdf_url": "https://arxiv.org/pdf/2611.12177v1",
-              "comment": "Preprint version",
-              "figure_url": "https://arxiv.org/html/2611.12177v1/fig4.png",
-              "figure_caption": "Figure 1 : Examples of the control approaches, each with an excerpt of the agent’s commands or code. Dark tabs mark the approaches used ( model is direct control), and the framed line is a policy.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -5530,7 +5075,7 @@
           ]
         }
       ],
-      "total": 20
+      "total": 19
     },
     {
       "name": "ETH Zürich / TU Darmstadt",
@@ -5899,13 +5444,13 @@
                 "Jan Peters",
                 "Daniel Sonntag"
               ],
-              "abstract": "Teaching humanoids human-like whole-body interactions in everyday rooms is bottlenecked by data: robot teleoperation is costly to scale, and motion capture covers few objects and scenes. Two recent advances could lift this bottleneck. Generative human-object interaction (HOI) models synthesize diverse rearrangement motions in 3D scenes, and foundation trackers such as SONIC imitate unseen human motions on real humanoids. Together, they would turn any HOI generator into a zero-shot skill planner. Yet chaining them fails: generated motions contain penetrations and floating objects, and the tracker drifts in pace and position, so the robot closes its hands next to the box and bumps into furniture. Rather than retraining the generator for each robot, we keep it frozen and make the execution robust. Our method, HOI2ROI, builds on SONIC with two simple components. Online latent steering shifts SONIC's tokens along a calibrated basis to keep pace with the plan and avoid obstacles, without any training. Instead of engineering rewards, flaw-aware augmentation fine-tunes SONIC on references corrupted the way generators fail, so it recovers the intended interaction rather than copying the flaws; a gate uses this fine-tuned SONIC for interaction and the original one for walking. To evaluate this setting, we introduce HOI2ROI-Bench, 346 tasks from three HOI generators in rooms reconstructed from real scans. Trained only on OMOMO pick-and-place, HOI2ROI raises the pickup success rate from 0% to 88.7% in single rooms and 87.1% in multi-room houses, generalizes to unseen generators and rooms, and reaches 88.3% on a real Unitree G1. To our knowledge, this is the first work to pose, solve, and benchmark the direct execution of off-the-shelf generated HOI, on a real humanoid in real indoor scenes.",
+              "abstract": "Teaching humanoids human-like whole-body interactions in everyday rooms is bottlenecked by data: robot teleoperation is costly to scale, and motion capture covers few objects and scenes. Two recent advances could lift this bottleneck. Generative human-object interaction (HOI) models synthesize diverse rearrangement motions in 3D scenes, and foundation trackers such as SONIC imitate unseen human motions on real humanoids. Together, they would turn any HOI generator into a zero-shot skill planner. Yet chaining them fails: generated motions contain penetrations and floating objects, and the tracker drifts in pace and position, so the robot closes its hands next to the box and bumps into furniture. Rather than retraining the generator for each robot, we keep it frozen and make the execution robust. Our method, HOI2ROI, builds on SONIC with two simple components. Online latent steering shifts SONIC's tokens along a calibrated basis to keep pace with the plan and avoid obstacles, without any training. Instead of engineering rewards, flaw-aware augmentation fine-tunes SONIC on references corrupted the way generators fail, so it recovers the intended interaction rather than copying the flaws; a gate uses this fine-tuned SONIC for interaction and the original one for walking. To evaluate this setting, we introduce HOI2ROI-Bench, 346 tasks from three HOI generators in rooms reconstructed from real scans. Trained only on OMOMO pick-and-place, HOI2ROI raises the pickup success rate from 0% to 88.7% in single rooms and 87.1% in multi-room houses, generalizes to unseen generators and rooms, and reaches 88.3% on a real Unitree G1. To our knowledge, this is the first work to pose, solve, and benchmark the direct execution of off-the-shelf generated HOI, on a real humanoid in real indoor scenes. Project page: https://hoi2roi.github.io/.",
               "categories": [
                 "cs.RO"
               ],
               "published": "2026-12-16T09:50:39Z",
               "url": "https://arxiv.org/abs/2612.26246",
-              "pdf_url": "https://arxiv.org/pdf/2612.26246v1",
+              "pdf_url": "https://arxiv.org/pdf/2612.26246v2",
               "comment": "",
               "figure_url": "https://arxiv.org/html/2612.26246v1/fig2_motivation_human_box_1x3.png",
               "figure_caption": "Figure 2 : Physical artifacts in generated HOI motions break naive tracking. Because off-the-shelf generators (e.g., HOIFHLI [ 59 ] on HOI2ROI-Bench) optimize perceptual plausibility rather than contact physics, their outputs exhibit severe interpenetration and floating errors. Blindly imitating the",
@@ -9328,6 +8873,33 @@
           "name": "Pieter Abbeel",
           "papers": [
             {
+              "id": "2612.39768",
+              "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+              "authors": [
+                "Yen-Jen Wang",
+                "Shuying Deng",
+                "Haozhe Jiang",
+                "S. Shankar Sastry",
+                "Haozhi Qi",
+                "Pieter Abbeel"
+              ],
+              "abstract": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks with the same world model. A world-model-guided curriculum screens the full library more than 10x faster than physics simulation and pairs Thompson sampling with carried-state resets and exact reflection equivariance to target recurring failures. A reliable-region barrier built from robot collision geometry penalizes close approaches before contact, keeping imagined updates where the model is accurate. Across ten 15-minute runs on one RTX 5090, MimicNow achieves 0/129,514 simulated failures (78.4x fewer GPU-hours than SuperMimic) and transfers zero-shot to a physical Unitree G1 across several motions.",
+              "categories": [
+                "cs.RO",
+                "cs.AI",
+                "eess.SY"
+              ],
+              "published": "2026-12-23T18:59:52Z",
+              "url": "https://arxiv.org/abs/2612.39768",
+              "pdf_url": "https://arxiv.org/pdf/2612.39768v1",
+              "comment": "19 pages, 9 figures, 18 tables",
+              "figure_url": "https://arxiv.org/html/2612.39768v1/overview.png",
+              "figure_caption": "Fig. 2: Overview of MimicNow. The learned world model f ϕ f_{\\phi} serves two roles alongside physics simulation. In the physics simulator ( 1 ), rollout outcomes update Thompson sampling priorities so repeated failures keep receiving practice while false positives lose priority, and cached carried ",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
+            {
               "id": "2612.23433",
               "title": "Semi-Privileged Critics for Real-World RL",
               "authors": [
@@ -9677,56 +9249,6 @@
               "links": {
                 "project": "https://atlas-humanoid.github.io"
               }
-            },
-            {
-              "id": "2611.12177",
-              "title": "Embodied First Exam",
-              "authors": [
-                "Kangrui Wang",
-                "Qineng Wang",
-                "Changhe Chen",
-                "Pingyue Zhang",
-                "Chi Gui",
-                "Feishi Wang",
-                "Canyu Chen",
-                "Wenli Xiao",
-                "Xiaoyu Huang",
-                "Tonghe Zhang",
-                "Linjie Li",
-                "Zihan Wang",
-                "Minyeong Kim",
-                "Yiyou Sun",
-                "Mingkai Deng",
-                "Jinyu Hou",
-                "Qi Zhu",
-                "Han Liu",
-                "Eric P. Xing",
-                "Huaxiu Yao",
-                "Zhiwen Fan",
-                "Yuejiang Liu",
-                "Dawn Song",
-                "Pieter Abbeel",
-                "Li Fei-Fei",
-                "Jiajun Wu",
-                "Yuke Zhu",
-                "Guanya Shi",
-                "Ruohan Zhang",
-                "Manling Li"
-              ],
-              "abstract": "Early successes on agentic robotics point to a potential paradigm shift toward using coding agents to control robots. Existing robotics benchmarks are built around visuomotor policy learning, leaving it open whether coding agents can reliably control diverse robots under physical-world constraints. We therefore introduce the Embodied First Exam, a unified, comprehensive, and agent-native evaluation framework where coding agents can choose their own control approach: direct control, code to control, or train a policy to control. We hope it serves as a first exam for coding agents before they enter the physical world, with 1,156 tasks in 35 suites on 47 robots, including 9 new suites that go beyond pick-and-place to spatial puzzles, dexterous manipulation, multi-robot interaction, dynamic whole-body control, and sim-to-sim engineering. Each task can be run in up to three evaluation settings. The Standard Setting mimics the real world: the agent receives only sensor observations and, by default, cannot reset the environment. Its Realtime variant keeps the environment running while the agent reasons. The Privileged Setting gives the agent access to the full simulator state and unlimited resets, allowing it to search for an oracle solution for training purposes. Success rates in this setting serve as an approximate upper bound. On the 456 core tasks, the strongest of eight agents, GPT-6 Astra in Codex, achieves a success rate of 34% in the Standard Setting, leaving much room for improvement. To see where agents fail, we label the stage at which failed attempts go wrong and compare failures across agents, settings, and stage categories.",
-              "categories": [
-                "cs.RO",
-                "cs.AI"
-              ],
-              "published": "2026-11-09T10:29:19Z",
-              "url": "https://arxiv.org/abs/2611.12177",
-              "pdf_url": "https://arxiv.org/pdf/2611.12177v1",
-              "comment": "Preprint version",
-              "figure_url": "https://arxiv.org/html/2611.12177v1/fig4.png",
-              "figure_caption": "Figure 1 : Examples of the control approaches, each with an excerpt of the agent’s commands or code. Dark tabs mark the approaches used ( model is direct control), and the framed line is a policy.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -9813,95 +9335,7 @@
         },
         {
           "name": "Angjoo Kanazawa",
-          "papers": [
-            {
-              "id": "2612.29386",
-              "title": "LatentSurflo: Generative Model of Consistent 3D Surface Flows",
-              "authors": [
-                "Antoine Guédon",
-                "Nicolas Dufour",
-                "Thibaut Loiseau",
-                "Angjoo Kanazawa"
-              ],
-              "abstract": "We introduce LatentSurflo, a feed-forward model that reconstructs complete and sharp 3D scenes, unseen parts included, from one or more unposed images. LatentSurflo models a distribution over surface distributions via two coupled flow-matching models. First, conditioned on the input images, a latent flow generates a scene latent describing one coherent, plausible 3D scene, resolving geometric uncertainty once at the scene level. Second, conditioned on this latent, a point flow samples any number of 3D points on the encoded surface, avoiding the blur of deterministic decoders and the closing artifacts of implicit level sets. Finally, an image-conditioned generative mesher turns the sampled points into a detailed mesh. Across eight indoor and outdoor benchmarks from 1 to 16 views, LatentSurflo surpasses all global and scene-completion methods in accuracy and surface sharpness while substantially outperforming per-view pointmap models in completeness.",
-              "categories": [
-                "cs.CV"
-              ],
-              "published": "2026-12-17T18:50:09Z",
-              "url": "https://arxiv.org/abs/2612.29386",
-              "pdf_url": "https://arxiv.org/pdf/2612.29386v1",
-              "comment": "Project page: https://anttwo.github.io/latentsurflo/",
-              "figure_url": "https://arxiv.org/html/2612.29386v1/method_overview_2.png",
-              "figure_caption": "",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://anttwo.github.io/latentsurflo/"
-              }
-            },
-            {
-              "id": "2612.23433",
-              "title": "Semi-Privileged Critics for Real-World RL",
-              "authors": [
-                "Himanshu Gaurav Singh",
-                "Fazal Mittu",
-                "Pieter Abbeel",
-                "Jitendra Malik",
-                "Angjoo Kanazawa",
-                "Abhishek Gupta"
-              ],
-              "abstract": "We introduce RL with Semi-Privileged Critics (SPC), which uses a frontier Vision-Language Model not only to assign intermediate rewards, but also to supply asymmetric state conditioning for critic learning in real-world off-policy reinforcement learning. SPC proposes to use frontier VLMs to extract two signals for the critic: (i) binary intermediate rewards upon verified subtask completions, and (ii) text-based high-level state attributes relevant to task-progress that are appended exclusively to the critic input. Intermediate rewards simplify credit assignment by shortening the horizons over which TD learning must bootstrap, while the state attributes simplify value estimation by supplying features that the critic would, otherwise, have to learn in latent space by predicting TD targets from raw observations. We find that this semi-privileged information substantially improves real-world RL. Across a suite of long-horizon, contact-rich manipulation tasks: including loading dishes into a dishrack, extracting credit cards from thin card holders, installing phones into protective cases, cleaning up a table, and unscrewing bottle caps, SPC improves success rates and increases execution throughput by 2.64x on average. Additional details and videos can be found at https://spc-rl.github.io",
-              "categories": [
-                "cs.AI",
-                "cs.LG",
-                "cs.RO"
-              ],
-              "published": "2026-12-14T23:15:50Z",
-              "url": "https://arxiv.org/abs/2612.23433",
-              "pdf_url": "https://arxiv.org/pdf/2612.23433v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2612.23433v1/method_overview.png",
-              "figure_caption": "Figure 2: Overview of SPC on real-world phone case installation task. Rollouts are annotated by a frontier VLM with intermediate binary milestone rewards r t ∈ { 0 , 1 } r_{t}\\in\\{0,1\\} and high-level, text-based, task-progress relevant state attributes l t ∈ ℒ l_{t}\\in\\mathcal{L} (e.g., { approachi",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://spc-rl.github.io"
-              }
-            },
-            {
-              "id": "2612.07934",
-              "title": "Cléo: From Robot-Use To Robot-Dev Agents",
-              "authors": [
-                "Junyi Zhang",
-                "Wenli Xiao",
-                "Zihan Wang",
-                "Jiaxin Ge",
-                "Chuyao Fu",
-                "Haozhe Jiang",
-                "Ken Zheng",
-                "Shaofeng Yin",
-                "Xiuyu Li",
-                "Pieter Abbeel",
-                "Guanya Shi",
-                "Trevor Darrell",
-                "Angjoo Kanazawa",
-                "Haiwen Feng"
-              ],
-              "abstract": "Robots operating in the real world require high-frequency control to respond to their surroundings in real time. Yet existing robot-use agents rely on slow, deliberative System 2 reasoning, often at the expense of real-time responsiveness. We introduce robot-dev agents, which do full-stack robot development with zero task-specific human demos. The agent builds the environment, generates data in it, trains a policy, and autonomously iterates this process to develop a policy that deploys in the real world. The agent reasons during development, and the robot runs a fast policy in the real world. We build Cléo, a robot-dev agent whose policies are fast, agile, reactive, precise, and forceful across tasks from reactive control and precision manipulation to multi-arm coordination.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-12-04T18:34:49Z",
-              "url": "https://arxiv.org/abs/2612.07934",
-              "pdf_url": "https://arxiv.org/pdf/2612.07934v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2612.07934v1/figures/teaser/six-arm.jpg",
-              "figure_caption": "(a) Six-arm cup sorting and stacking. video",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
-            }
-          ]
+          "papers": []
         },
         {
           "name": "Yuxuan Mu",
@@ -10146,7 +9580,7 @@
           "papers": []
         }
       ],
-      "total": 23
+      "total": 20
     },
     {
       "name": "Hiking in the Wild / Project Instinct 合作作者",
@@ -10490,56 +9924,6 @@
               "links": {
                 "project": "https://roboarc.embodied-first-exam.ai"
               }
-            },
-            {
-              "id": "2611.12177",
-              "title": "Embodied First Exam",
-              "authors": [
-                "Kangrui Wang",
-                "Qineng Wang",
-                "Changhe Chen",
-                "Pingyue Zhang",
-                "Chi Gui",
-                "Feishi Wang",
-                "Canyu Chen",
-                "Wenli Xiao",
-                "Xiaoyu Huang",
-                "Tonghe Zhang",
-                "Linjie Li",
-                "Zihan Wang",
-                "Minyeong Kim",
-                "Yiyou Sun",
-                "Mingkai Deng",
-                "Jinyu Hou",
-                "Qi Zhu",
-                "Han Liu",
-                "Eric P. Xing",
-                "Huaxiu Yao",
-                "Zhiwen Fan",
-                "Yuejiang Liu",
-                "Dawn Song",
-                "Pieter Abbeel",
-                "Li Fei-Fei",
-                "Jiajun Wu",
-                "Yuke Zhu",
-                "Guanya Shi",
-                "Ruohan Zhang",
-                "Manling Li"
-              ],
-              "abstract": "Early successes on agentic robotics point to a potential paradigm shift toward using coding agents to control robots. Existing robotics benchmarks are built around visuomotor policy learning, leaving it open whether coding agents can reliably control diverse robots under physical-world constraints. We therefore introduce the Embodied First Exam, a unified, comprehensive, and agent-native evaluation framework where coding agents can choose their own control approach: direct control, code to control, or train a policy to control. We hope it serves as a first exam for coding agents before they enter the physical world, with 1,156 tasks in 35 suites on 47 robots, including 9 new suites that go beyond pick-and-place to spatial puzzles, dexterous manipulation, multi-robot interaction, dynamic whole-body control, and sim-to-sim engineering. Each task can be run in up to three evaluation settings. The Standard Setting mimics the real world: the agent receives only sensor observations and, by default, cannot reset the environment. Its Realtime variant keeps the environment running while the agent reasons. The Privileged Setting gives the agent access to the full simulator state and unlimited resets, allowing it to search for an oracle solution for training purposes. Success rates in this setting serve as an approximate upper bound. On the 456 core tasks, the strongest of eight agents, GPT-6 Astra in Codex, achieves a success rate of 34% in the Standard Setting, leaving much room for improvement. To see where agents fail, we label the stage at which failed attempts go wrong and compare failures across agents, settings, and stage categories.",
-              "categories": [
-                "cs.RO",
-                "cs.AI"
-              ],
-              "published": "2026-11-09T10:29:19Z",
-              "url": "https://arxiv.org/abs/2611.12177",
-              "pdf_url": "https://arxiv.org/pdf/2611.12177v1",
-              "comment": "Preprint version",
-              "figure_url": "https://arxiv.org/html/2611.12177v1/fig4.png",
-              "figure_caption": "Figure 1 : Examples of the control approaches, each with an excerpt of the agent’s commands or code. Dark tabs mark the approaches used ( model is direct control), and the framed line is a policy.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -10553,415 +9937,7 @@
         },
         {
           "name": "Andrea Tirinzoni",
-          "papers": [
-            {
-              "id": "2611.40240",
-              "title": "Clipstral: Image, Video, and Multilingual Text Embedder",
-              "authors": [
-                "Umberto Tomasini",
-                "Federico Baldassarre",
-                "Rupert Menneer",
-                "Matthieu Futeral",
-                "Josselin Somerville Roberts",
-                "Matthieu André",
-                "Hugo Thimonier",
-                "Sean Cha",
-                "Kilian Tep",
-                "Emmanuel Gottlob",
-                "Tomas Hodan",
-                "Sagar Vaze",
-                "Aaron Buhendwa",
-                "Abdelaziz Bounhar",
-                "Abhijeet Somani",
-                "Aditi Kabra",
-                "Adrian Valente",
-                "Adrien Petralia",
-                "Adrien Sadé",
-                "Agnes Valenti",
-                "Alan Jeffares",
-                "Albert Jiang",
-                "Alberto Bietti",
-                "Aleksandr Dremov",
-                "Aleksandr Timashov",
-                "Alexandre Cahill",
-                "Alexandre Gavaudan",
-                "Alexandre Laval",
-                "Alexandre Sablayrolles",
-                "Alexandros Sanchez Vassopoulos",
-                "Amélie Héliou",
-                "Amos You",
-                "André Jonasson",
-                "Andrea Tirinzoni",
-                "Andreas Fürst",
-                "Andrew Bai",
-                "Andrew Zhao",
-                "Andy Ehrenberg",
-                "Andy Lo",
-                "Angele Lenglemetz",
-                "Anmol Agarwal",
-                "Ansgar Pfeifer",
-                "Antonia Calvi",
-                "Antonio Tirone",
-                "Arata Suzuki",
-                "Arjun Majumdar",
-                "Arnaud Tournier",
-                "Arnav Arora",
-                "Artem Korkhov",
-                "Arthur Fournier",
-                "Arthur Wilcke",
-                "Artjom Joosen",
-                "Ash Kumar",
-                "Augustin Lombard",
-                "Avi Sooriyarachchi",
-                "Aylin Guliz Akkus",
-                "Aysenur Karaduman Utkur",
-                "Bachir Djermani",
-                "Baptiste Bout",
-                "Baptiste Rozière",
-                "Barna Pásztor",
-                "Baudouin De Monicault",
-                "Benjamin Holzschuh",
-                "Benjamin Tibi",
-                "Benno Stein",
-                "Bernhard Stadlbauer",
-                "Bhargavi Bhaskar",
-                "Binbing Hou",
-                "Błażej Osiński",
-                "Boris van Breugel",
-                "Brennan Sprinkle",
-                "Camille Le Scao",
-                "Chaoran Yu",
-                "Charlotte Cronjäger",
-                "Chen-Yo Sun",
-                "Chris Bamford",
-                "Christian Wallenwein",
-                "Christophe Renaudin",
-                "Claudio Teixeira Medeiros",
-                "Clémence Lanfranchi",
-                "Colin Bonatti",
-                "Corentin Barreau",
-                "Corentin Sautier",
-                "Cyprien Courtot",
-                "Daniel Lopes",
-                "Daniel Marczak",
-                "Darius Dabert",
-                "David Byrne",
-                "Diego Couto de las Casas",
-                "Dominik Nuss",
-                "Dylan Rubini",
-                "Dzmitry Soupel",
-                "Edouard Vilain",
-                "Elizaveta Demyanenko",
-                "Elliot Chane-Sane",
-                "Emilien Fugier",
-                "Emma Bou Hanna",
-                "Erik Aas",
-                "Etienne Duchesne",
-                "Etienne Goffinet",
-                "Fabian Paischer",
-                "Fabian Schlager",
-                "Faruk Ahmed",
-                "Félix Rosseeuw",
-                "Filip Szatkowski",
-                "Filippo Vicentini",
-                "Florian Sestak",
-                "Florian Wiesner",
-                "Gabrielle Berrada",
-                "Gaëtan Ecrepont",
-                "Gaspard Blanchet",
-                "Gaspard Donada Vidal",
-                "Gaurav Mahajan",
-                "Gauthier Guinet",
-                "Genevieve Hayes",
-                "George Christoglou",
-                "Georgii Novikov",
-                "Giada Pistilli",
-                "Gonzague de Carpentier",
-                "Graeme Nail",
-                "Guillaume Breton",
-                "Guillaume Kunsch",
-                "Guillaume Lample",
-                "Guillaume Martin",
-                "Guillaume Neau",
-                "Guillaume Raille",
-                "Guillaume Richard",
-                "Guillem Simeon Miquel",
-                "Gunjan Dhanuka",
-                "Gunshi Gupta",
-                "Hamza Senhaji Rhazi",
-                "Han Zhou",
-                "Hédi Hadiji",
-                "Himanshu Jaju",
-                "Hope McGovern",
-                "Hubert de Parseval",
-                "Hugo Cisneros",
-                "Hugo Germain",
-                "Hugo Venturini",
-                "Hyeonju Lee",
-                "Hyunwoo Oh",
-                "Iliass Lasri",
-                "Ilyas Oulkadda",
-                "Jacques Sun",
-                "Jade Hardouin",
-                "Jakub Krajewski",
-                "Jan Ludziejewski",
-                "Jason Rute",
-                "Jean de Becdelièvre",
-                "Jean Quentin",
-                "Jean-Malo Delignon",
-                "Jessica Chudnovsky",
-                "Jianchao Li",
-                "Jie Zhang",
-                "Joachim Studnia",
-                "Joep Barmentlo",
-                "Johannes Brandstetter",
-                "John Harvill",
-                "Jonas Amar",
-                "Jonas Schweizer",
-                "Jonathan Crabbe",
-                "Jonathan Roberts",
-                "Joran Lereec",
-                "Joséphine Delas",
-                "Jules Depersin",
-                "Julien Denize",
-                "Julien Tauran",
-                "Julien Verlaguet",
-                "Karmesh Yadav",
-                "Kartik Khandelwal",
-                "Kathleen Butler",
-                "Kelvin Ou",
-                "Khemi Chew Jia Jin",
-                "Khyathi Chandu",
-                "Konstantin Mishchenko",
-                "Kris Jankowski",
-                "Kriz Chan",
-                "Kush Jain",
-                "Larissa Laich",
-                "Laura Calem",
-                "Laurence Aitchison",
-                "Laurent Callot",
-                "Laurent Direr",
-                "Laurent Fainsin",
-                "Léo Cotteleer",
-                "Léonard Blier",
-                "Loic Chadoutaud",
-                "Loïck Chambon",
-                "Lorenzo Proietti",
-                "Louis Faucon",
-                "Louis Martin",
-                "Lu Li",
-                "Luc Boudier",
-                "Lucas Fernandes Martins",
-                "Lucas Gestin",
-                "Lucas Mebille",
-                "Lucien Doustaly",
-                "Lucile Saulnier",
-                "Ludovic Ho Fuh",
-                "Luis Montero",
-                "Łukasz Borchmann",
-                "Maarten Buyl",
-                "Malik Hassan Raza",
-                "Manon Chossegros",
-                "Marcin Możejko",
-                "Margaret Jennings",
-                "Markus Hennerbichler",
-                "Martin Alexandre",
-                "Mathieu Poirée",
-                "Mathieu Schmitt",
-                "Mathilde Guillaumin",
-                "Mathis Felardos Saint Jean",
-                "Matthieu Dinot",
-                "Maurits Bleeker",
-                "Mauro Comi",
-                "Max Mynter",
-                "Maxim Hugo Berman",
-                "Maxime Darrin",
-                "Maxime Louis",
-                "Maximilian Augustin",
-                "Maximilian Müller",
-                "Mehdi Bouaziz",
-                "Melina Jingting binti Laimon",
-                "Mert Unsal",
-                "Mia Chiquier",
-                "Michael Pilcer",
-                "Michał Pietruszka",
-                "Michał Zając",
-                "Mickaël Seznec",
-                "Mikhail Biriuchinskii",
-                "Minh-Quang Pham",
-                "Minwoo Kang",
-                "Mircea Lica",
-                "Morgane Rivière",
-                "Namit Katariya",
-                "Nathan Bout",
-                "Nathan Grinsztajn",
-                "Nathan Simpson",
-                "Neeraj Aggarwal",
-                "Neil Ashton",
-                "Neil Mallinar",
-                "Nick Bührer",
-                "Nicolas Moreau",
-                "Nicolò Lucchesi",
-                "Nohé Hinniger-Foray",
-                "Ola Mysiak",
-                "Oliver Leicht",
-                "Olivier Bousquet",
-                "Olivier Koch",
-                "Parag Jain",
-                "Patricia Wang",
-                "Patrick Blies",
-                "Patrick von Platen",
-                "Patryk Saffer",
-                "Paul Jacob",
-                "Paul Teiletche",
-                "Paul Wambergue",
-                "Paula Kurylowicz",
-                "Pavankumar Reddy Muddireddy",
-                "Pavel Kuksa",
-                "Philippe Formont",
-                "Philippe Pinel",
-                "Philomène Chagniot",
-                "Pierre Stock",
-                "Pierre-André Savalle",
-                "Piotr Miłoś",
-                "Poojan Shah",
-                "Prateek Gupta",
-                "Pravesh Agrawal",
-                "Quentin Desreumaux",
-                "Quentin Selle",
-                "Quentin Torroba",
-                "Quentin Wargnier",
-                "Quercus Hernandez",
-                "Ram Ramrakhya",
-                "Randall Isenhour",
-                "Ranjit Parva",
-                "Raphaël Balouka",
-                "Raphael Rialland",
-                "Raul Perez Pelaez",
-                "Reinhard Sonnleitner",
-                "Rémi Delacourt",
-                "Richard Kurle",
-                "Rishi Shah",
-                "Rob Romijnders",
-                "Rohan Shah",
-                "Rohin Arora",
-                "Romain Réocreux",
-                "Romain Sauvestre",
-                "Roman Soletskyi",
-                "Ronan Riochet",
-                "Rosalie Millner",
-                "Samuel Barry",
-                "Samuel Belkadi",
-                "Samuel Humeau",
-                "Samuele Papa",
-                "Sanchit Gandhi",
-                "Sandeep Subramanian",
-                "Sandeep Suresh Cranganore",
-                "Sarthak Mittal",
-                "Saskia Marie Adaime",
-                "Scott Matthews",
-                "Sebastian Kaltenbach",
-                "Seungjae Jung",
-                "Shashwat Verma",
-                "Sherif Waly",
-                "Shrimai Prabhumoye",
-                "Shubham Gupta",
-                "Siddhant Ramesh Waghjale",
-                "Siddharth Gandhi",
-                "Simon Lepage",
-                "Siva Reddy Goli",
-                "Soham Ghosh",
-                "Sophie Marbach",
-                "Srijan Mishra",
-                "Stanislas Lange",
-                "Steve Hong",
-                "Sumukh Aithal",
-                "Szymon Antoniak",
-                "Tarun Kumar Vangani",
-                "Teddy Turquet",
-                "Teven Le Scao",
-                "Théo Cachet",
-                "Theo Simon Sorg",
-                "Thibaut Lavril",
-                "Thomas Chabal",
-                "Thomas Coste",
-                "Thomas Defard",
-                "Thomas Foubert",
-                "Thomas Loux",
-                "Thomas Robert",
-                "Thomas Wang",
-                "Tiancheng Chen",
-                "Tim Lawson",
-                "Tim Wallis",
-                "Tobias Kronlachner",
-                "Tom Bewley",
-                "Tom Edwards",
-                "Triantafyllos Afouras",
-                "Tuhin Das",
-                "Tyler Wang",
-                "Udit Saxena",
-                "Ulrick Blé",
-                "Umar Jamil",
-                "Valentin Macé",
-                "Van Phung",
-                "Vibha Masti",
-                "Victor Jouault",
-                "Victor Letzelter",
-                "Victor Paltz",
-                "Victor Poucheret",
-                "Vincent Maladière",
-                "Vincent Pfister",
-                "Virgile Richard",
-                "Vladislav Bataev",
-                "Wassim Bouaziz",
-                "Wen Ding Li",
-                "Will Flanagan",
-                "William Havard",
-                "William Marshall",
-                "Witold Jędrzejewski",
-                "Xiaofei Luo",
-                "Xing Han Lu",
-                "Xinghui Li",
-                "Xingran Guo",
-                "Xinyu Yang",
-                "Xuanyu Zhang",
-                "Yann Dreze",
-                "Yann Viegas",
-                "Yannic Neuhaus",
-                "Yassine El Ouahidi",
-                "Yassine Turki",
-                "Yassir Bendou",
-                "Yessin Moakher",
-                "Yi He",
-                "Yi Xu",
-                "Yihan Wang",
-                "Yimu Pan",
-                "Yuying Zhu",
-                "Yves Martin",
-                "Zaccharie Ramzi",
-                "Zhenlin Xu",
-                "Zsófia Csákány"
-              ],
-              "abstract": "Embedding images, videos and text in a shared space enables retrieval, curation and zero-shot classification over large media collections. Real collections are heterogeneous, with images and videos across a wide range of resolutions and descriptions that can be long and multilingual. Yet, no compact open model excels at both retrieval and classification across this full range. We introduce Clipstral, a 1.2B open-weight dual encoder built for this setting. The vision tower is a vision transformer that can process images at their native resolution and aspect ratio, and extends to video through a lightweight spatio-temporal encoder that attends jointly to the patch tokens of all frames; the text tower embeds text of any length in many languages. Under one zero-shot protocol covering 37 image and video benchmarks at four resolutions, we compare Clipstral with 13 open-weight encoders up to 4B parameters. Clipstral is the strongest image and video retriever, leading on long-caption and multilingual retrieval, and ranks second on image and video classification, behind models 1.7-2x larger. Accuracy holds across all tested resolutions (224-1036 px), and the model pushes the accuracy-size Pareto frontier for image and video classification and retrieval. We also introduce V*-classification, a zero-shot benchmark of small details in native high-resolution images. On full images, every evaluated model scores within 10 points of chance on this benchmark, exposing fine-detail recognition as an open problem. The model weights, inference code and benchmark are released under an open license.",
-              "categories": [
-                "cs.CV",
-                "cs.AI",
-                "cs.CL",
-                "cs.IR"
-              ],
-              "published": "2026-11-30T01:18:00Z",
-              "url": "https://arxiv.org/abs/2611.40240",
-              "pdf_url": "https://arxiv.org/pdf/2611.40240v1",
-              "comment": "Technical report. Model weights and inference code: https://huggingface.co/mistralai/mistral-multimodal-embed-1B",
-              "figure_url": "https://arxiv.org/html/2611.40240v1/concept_wide.png",
-              "figure_caption": "Figure 1: Clipstral overview. The text and vision towers map text in many languages, images at any resolution and aspect ratio, and videos into one shared embedding space, where matching text and visuals lie close together. On the right, use cases of Clipstral: text-to-image/video retrieval, zero-sh",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://huggingface.co/mistralai/mistral-multimodal-embed-1B"
-              }
-            }
-          ]
+          "papers": []
         },
         {
           "name": "Haoyang Weng",
@@ -11062,32 +10038,7 @@
         },
         {
           "name": "Alessandro Lazaric",
-          "papers": [
-            {
-              "id": "2612.12040",
-              "title": "Kinodynamic Motion Diffusion via Temporal-Difference Learning",
-              "authors": [
-                "Firas Al-Hafez",
-                "Matteo Pirotta",
-                "Jan Peters",
-                "Alessandro Lazaric"
-              ],
-              "abstract": "Autoregressive motion diffusion models act as kinematic world models, typically controlled through in-distribution conditioning such as a future pose of the same recorded trajectory. Such models must generalise to compose motions that do not appear together in one demonstration, and their plans ignore what a robot can execute. We introduce Temporal-Difference Motion Diffusion (TD-MD), which treats the world model as the transition of a goal-conditioned decision problem. Recorded motion provides reward only for goals that a clip itself reaches, and TD learning propagates this reward to the rest of the state space. The resulting value function steers the world model towards goals far beyond its prediction window, through its conditioning and through Rolling Value Guidance, a value-gradient step on its noisy frames. Since the value function carries the horizon, the world model can be small. Our kinematic world model, F$^2$OMO, has a fifth of the parameters of the state-of-the-art planner Ardy and 20 times lower latency, at comparable motion quality. Placing a whole-body tracker and the robot's physics inside the transition makes planning kinodynamic, since the value function is then learned on what the robot executes rather than on the generated plan. With start and goal drawn independently from BONES, a simulated Unitree G1 humanoid reaches 94.6% of the goals on flat ground within 10 cm and $10^\\circ$ and 85.7% within 5 cm and $5^\\circ$, against 85.0% and 54.6% for closed-loop Ardy with the same tracker. The gain holds across three trackers of different quality, and the method also learns to avoid obstacles in two furnished rooms and transfers to the real robot.",
-              "categories": [
-                "cs.RO",
-                "cs.LG"
-              ],
-              "published": "2026-12-07T20:26:29Z",
-              "url": "https://arxiv.org/abs/2612.12040",
-              "pdf_url": "https://arxiv.org/pdf/2612.12040v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2612.12040v1/x1.png",
-              "figure_caption": "Figure 1: Overview of TD Motion Diffusion ( TD-MD ). The agent, a critic and a request policy trained by TD learning, steers a frozen transition that consists of the kinematic world model F 2 OMO, the tracker and the robot. Its action a t a_{t} joins the request ℛ t \\mathcal{R}_{t} of the policy wit",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
-            }
-          ]
+          "papers": []
         },
         {
           "name": "Matteo Pirotta",
@@ -11255,61 +10206,11 @@
               "links": {
                 "project": "https://roboarc.embodied-first-exam.ai"
               }
-            },
-            {
-              "id": "2611.12177",
-              "title": "Embodied First Exam",
-              "authors": [
-                "Kangrui Wang",
-                "Qineng Wang",
-                "Changhe Chen",
-                "Pingyue Zhang",
-                "Chi Gui",
-                "Feishi Wang",
-                "Canyu Chen",
-                "Wenli Xiao",
-                "Xiaoyu Huang",
-                "Tonghe Zhang",
-                "Linjie Li",
-                "Zihan Wang",
-                "Minyeong Kim",
-                "Yiyou Sun",
-                "Mingkai Deng",
-                "Jinyu Hou",
-                "Qi Zhu",
-                "Han Liu",
-                "Eric P. Xing",
-                "Huaxiu Yao",
-                "Zhiwen Fan",
-                "Yuejiang Liu",
-                "Dawn Song",
-                "Pieter Abbeel",
-                "Li Fei-Fei",
-                "Jiajun Wu",
-                "Yuke Zhu",
-                "Guanya Shi",
-                "Ruohan Zhang",
-                "Manling Li"
-              ],
-              "abstract": "Early successes on agentic robotics point to a potential paradigm shift toward using coding agents to control robots. Existing robotics benchmarks are built around visuomotor policy learning, leaving it open whether coding agents can reliably control diverse robots under physical-world constraints. We therefore introduce the Embodied First Exam, a unified, comprehensive, and agent-native evaluation framework where coding agents can choose their own control approach: direct control, code to control, or train a policy to control. We hope it serves as a first exam for coding agents before they enter the physical world, with 1,156 tasks in 35 suites on 47 robots, including 9 new suites that go beyond pick-and-place to spatial puzzles, dexterous manipulation, multi-robot interaction, dynamic whole-body control, and sim-to-sim engineering. Each task can be run in up to three evaluation settings. The Standard Setting mimics the real world: the agent receives only sensor observations and, by default, cannot reset the environment. Its Realtime variant keeps the environment running while the agent reasons. The Privileged Setting gives the agent access to the full simulator state and unlimited resets, allowing it to search for an oracle solution for training purposes. Success rates in this setting serve as an approximate upper bound. On the 456 core tasks, the strongest of eight agents, GPT-6 Astra in Codex, achieves a success rate of 34% in the Standard Setting, leaving much room for improvement. To see where agents fail, we label the stage at which failed attempts go wrong and compare failures across agents, settings, and stage categories.",
-              "categories": [
-                "cs.RO",
-                "cs.AI"
-              ],
-              "published": "2026-11-09T10:29:19Z",
-              "url": "https://arxiv.org/abs/2611.12177",
-              "pdf_url": "https://arxiv.org/pdf/2611.12177v1",
-              "comment": "Preprint version",
-              "figure_url": "https://arxiv.org/html/2611.12177v1/fig4.png",
-              "figure_caption": "Figure 1 : Examples of the control approaches, each with an excerpt of the agent’s commands or code. Dark tabs mark the approaches used ( model is direct control), and the framed line is a policy.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         }
       ],
-      "total": 14
+      "total": 10
     },
     {
       "name": "RGMT 合作作者",
@@ -11345,6 +10246,33 @@
         {
           "name": "Han Yu",
           "papers": [
+            {
+              "id": "2612.38555",
+              "title": "AutoSandbox: Driving Logs as Sandboxes for Efficient Reinforcement Learning of End-to-End Driving",
+              "authors": [
+                "Zhidong Wang",
+                "Qihang Huang",
+                "Yangang Ren",
+                "Zirui Li",
+                "Zhan Chen",
+                "Han Yu",
+                "Chen Lv"
+              ],
+              "abstract": "End-to-end autonomous driving is dominated by imitation of expert logs, a paradigm that suffers from distribution shift, causal confusion, and imperfect demonstrations. Reinforcement learning (RL) promises closed-loop robustness without inheriting expert biases, but remains constrained by the cost of closed-loop interaction at scale. We instead close the loop on the logs themselves: AutoSandbox compiles annotated driving logs into validated tasks with reactive traffic, verifiable rewards, and resettable states, rendering observations in the feature space to make large-scale closed-loop RL affordable. DMR-PPO (Decisive-Moment Restart PPO) keeps the privileged annotations inside the learner: it restarts training before decisive moments in the logs and channels annotations to the critic, with a formal bound on the bias the restarts introduce. Evaluated on Bench2Drive with logs from two experts of different driving styles and two perception pre-training paradigms, RL from scratch on a pretrained perception-only backbone yields the first end-to-end policy trained without imitation to approach state-of-the-art performance (75.9% success rate and 90.4 driving score within 24 GPU-hours), while RL post-training of TransFuser++ raises its driving score from 84.2 to 89.8. Case studies further show that the RL policies can avoid failures the experts incur in certain scenarios.",
+              "categories": [
+                "cs.RO",
+                "cs.LG"
+              ],
+              "published": "2026-12-23T08:22:04Z",
+              "url": "https://arxiv.org/abs/2612.38555",
+              "pdf_url": "https://arxiv.org/pdf/2612.38555v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.38555v1/framework.png",
+              "figure_caption": "Figure 2 : Overview. (a) AutoSandbox compiles expert logs into a sandbox Σ \\Sigma : validated tasks, a traffic world, a rule-based reward, a state interface, and an observation model into perception features. (b) Stage 1 fits the observation model to the frozen perception; stage 2 trains the policy ",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.09536",
               "title": "Dual-Space Discrepancy Sampling for Explainable Federated Active Learning",
@@ -11503,6 +10431,31 @@
         {
           "name": "Chi Zhang",
           "papers": [
+            {
+              "id": "2612.38514",
+              "title": "Rolling the Dice in Parameter Space: Backpropagation-Free Alignment of Flow Models",
+              "authors": [
+                "Ruoyu Wang",
+                "Hao Zhong",
+                "Yanming Yang",
+                "Jiahao Tian",
+                "Chunhua Shen",
+                "Chi Zhang"
+              ],
+              "abstract": "Reward-based fine-tuning of text-to-image flow models typically relies on backpropagation through the generator. We introduce FlowDice, a method for aligning billion-parameter generators using forward passes alone. Holding the prompt and initial noise fixed, FlowDice perturbs the weights in opposite directions and uses the reward difference between the two resulting images to estimate an update. To find useful updates with just a few dozen probes, we restrict the search to the leading singular subspaces of the pretrained weight matrices. We calibrate the perturbation scale for each tensor by measuring its effect on the predicted flow velocity. In our main DrawBench comparison, FlowDice achieves the highest aggregate reward on SD3.5-Medium at both four and 40 sampling steps. In the four-step setting, FlowDice uses 44% of the H200 GPU-hours required to train RTDMD. On 5.6B-parameter FLUX.3, optimizing HPSv3++ alone also improves seven of the eight held-out metrics.",
+              "categories": [
+                "cs.LG"
+              ],
+              "published": "2026-12-23T07:51:40Z",
+              "url": "https://arxiv.org/abs/2612.38514",
+              "pdf_url": "https://arxiv.org/pdf/2612.38514v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.38514v1/fig/method_surfaces.jpg",
+              "figure_caption": "Figure 2 : Image rewards determine the update direction, and velocity changes limit the step size. Each pair of rollouts shares a prompt and noise. The score differences weight the probe directions. Before accepting the proposal, FlowDice checks the change in velocity at the same cached states.",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.33015",
               "title": "PRICE: Propagation-Risk-Informed Dynamic Diffusion Caching under Exact Compute Budgets",
@@ -12657,34 +11610,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.17194",
-              "title": "eDMD: Endpoint Distribution Matching for Few-Step Diffusion Distillation",
-              "authors": [
-                "Tong Zhao",
-                "Xianfang Zeng",
-                "Yucheng Han",
-                "Ruoyu Wang",
-                "Mingkun Lei",
-                "Gang Yu",
-                "Chi Zhang"
-              ],
-              "abstract": "Distribution matching distillation (DMD) has emerged as a leading paradigm for distilling diffusion models into few-step students, where an auxiliary fake score model tracks the student's distribution and the discrepancy between the teacher and fake predictions drives the student toward the teacher. In multi-step distillation, although only the student's final output is delivered, existing methods train the fake model on intermediate states or across all denoising steps. Consequently, the student's update signal becomes entangled with intermediate distributions, which can distort the matching direction and remain nonzero even after the student's final outputs already match the teacher distribution. To resolve this mismatch, we propose Endpoint Distribution Matching Distillation (eDMD), which trains a single shared fake model exclusively on the student's final outputs and uses it to correct every denoising step. Our theoretical analysis proves that this endpoint reference guarantees that the distribution matching term vanishes if and only if the student's final output distribution matches the teacher's, regardless of intermediate distributions. Beyond the fake reference, we further strengthen teacher supervision through a precise teacher (PT) that replaces single-step guided predictions with short multi-step trajectories on the final noise interval, paired with a calibrated query density for intermediate steps. Experiments on SD3-Medium, FLUX.2-klein (4B and 9B), and Qwen-Image-2.1 demonstrate that eDMD consistently outperforms existing distribution matching methods for 4-step generation.",
-              "categories": [
-                "cs.CV"
-              ],
-              "published": "2026-11-12T17:57:48Z",
-              "url": "https://arxiv.org/abs/2611.17194",
-              "pdf_url": "https://arxiv.org/pdf/2611.17194v2",
-              "comment": "Code Link: see https://github.com/Westlake-AGI-Lab/eDMD",
-              "figure_url": "https://arxiv.org/html/2611.17194v2/overview.png",
-              "figure_caption": "Figure 2 : Overview of eDMD on a 2D tree-structured toy distribution (gray). Left: a 4-step student denoises from noise ( σ = 1 \\sigma=1 ) to its final output ( σ = 0 \\sigma=0 , “delivered”); each update noises one step’s prediction to a level τ \\tau (green bar: its range) and compares the teacher a",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "code": "https://github.com/Westlake-AGI-Lab/eDMD"
-              }
             }
           ]
         },
@@ -12705,7 +11630,7 @@
           "papers": []
         }
       ],
-      "total": 36
+      "total": 37
     },
     {
       "name": "PGMT 合作作者",
@@ -12780,36 +11705,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.12111",
-              "title": "GAP: Generalized Adaptation Prior for Dexterous Piano Playing",
-              "authors": [
-                "Jinyi Chen",
-                "Hongyi Li",
-                "Lei Jiang",
-                "Xianwei Liu",
-                "Yanhong Liang",
-                "Yulin Chen",
-                "Yucheng Tao",
-                "Yongbin Jin",
-                "Hongtao Wang"
-              ],
-              "abstract": "Dexterous hands enable versatile manipulation, but policies trained in simulation often degrade on hardware owing to non-idealities, and the high-dimensional action space makes real-world adaptation costly. Piano playing, which requires precise and coordinated multifinger motion, offers a representative testbed. We propose GAP (Generalized Adaptation Prior for Dexterous Piano Playing), a sample-efficient adaptation framework that learns how to adapt, rather than how to act, during simulation pretraining and transfers this adaptation prior to hardware. Between repeated executions, GAP uses feedback to adjust the actions of the next one: a gradient guidance network learns from paired executions how adjusting actions affects playing performance, and its gradients guide these adjustments. In simulation, GAP yields approximately 2.4 times the F1 scores improvement of the existing fast-adaptation baseline for dexterous piano playing under the same interaction budget. The learned prior also generalizes to musical pieces held out from pretraining. On a physical dexterous hand, the same simulation-pretrained prior improves F1 scores by 3.6%-23% across three pieces of varying difficulty after approximately 7 min of adaptation each. These results suggest a practical route to reduce the real-world interaction needed to deploy dexterous hands.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-11-09T09:24:46Z",
-              "url": "https://arxiv.org/abs/2611.12111",
-              "pdf_url": "https://arxiv.org/pdf/2611.12111v1",
-              "comment": "See video at https://www.bilibili.com/video/BV1hbWx6QE9u",
-              "figure_url": "https://arxiv.org/html/2611.12111v1/first_page_figure.png",
-              "figure_caption": "Fig. 1: GAP pretrains a generalized adaptation prior in simulation on multiple pieces under different perturbations, including joint zero offsets, damping, actuator delays, and sensor noise (top), and uses it for fast adaptation on the physical hand (bottom). Green, red, and orange keys denote corre",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://www.bilibili.com/video/BV1hbWx6QE9u"
-              }
             }
           ]
         },
@@ -12858,38 +11753,7 @@
         },
         {
           "name": "Yucheng Tao",
-          "papers": [
-            {
-              "id": "2611.12111",
-              "title": "GAP: Generalized Adaptation Prior for Dexterous Piano Playing",
-              "authors": [
-                "Jinyi Chen",
-                "Hongyi Li",
-                "Lei Jiang",
-                "Xianwei Liu",
-                "Yanhong Liang",
-                "Yulin Chen",
-                "Yucheng Tao",
-                "Yongbin Jin",
-                "Hongtao Wang"
-              ],
-              "abstract": "Dexterous hands enable versatile manipulation, but policies trained in simulation often degrade on hardware owing to non-idealities, and the high-dimensional action space makes real-world adaptation costly. Piano playing, which requires precise and coordinated multifinger motion, offers a representative testbed. We propose GAP (Generalized Adaptation Prior for Dexterous Piano Playing), a sample-efficient adaptation framework that learns how to adapt, rather than how to act, during simulation pretraining and transfers this adaptation prior to hardware. Between repeated executions, GAP uses feedback to adjust the actions of the next one: a gradient guidance network learns from paired executions how adjusting actions affects playing performance, and its gradients guide these adjustments. In simulation, GAP yields approximately 2.4 times the F1 scores improvement of the existing fast-adaptation baseline for dexterous piano playing under the same interaction budget. The learned prior also generalizes to musical pieces held out from pretraining. On a physical dexterous hand, the same simulation-pretrained prior improves F1 scores by 3.6%-23% across three pieces of varying difficulty after approximately 7 min of adaptation each. These results suggest a practical route to reduce the real-world interaction needed to deploy dexterous hands.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-11-09T09:24:46Z",
-              "url": "https://arxiv.org/abs/2611.12111",
-              "pdf_url": "https://arxiv.org/pdf/2611.12111v1",
-              "comment": "See video at https://www.bilibili.com/video/BV1hbWx6QE9u",
-              "figure_url": "https://arxiv.org/html/2611.12111v1/first_page_figure.png",
-              "figure_caption": "Fig. 1: GAP pretrains a generalized adaptation prior in simulation on multiple pieces under different perturbations, including joint zero offsets, damping, actuator delays, and sensor noise (top), and uses it for fast adaptation on the physical hand (bottom). Green, red, and orange keys denote corre",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://www.bilibili.com/video/BV1hbWx6QE9u"
-              }
-            }
-          ]
+          "papers": []
         },
         {
           "name": "Ze Wang",
@@ -12998,38 +11862,7 @@
         },
         {
           "name": "Jinyi Chen",
-          "papers": [
-            {
-              "id": "2611.12111",
-              "title": "GAP: Generalized Adaptation Prior for Dexterous Piano Playing",
-              "authors": [
-                "Jinyi Chen",
-                "Hongyi Li",
-                "Lei Jiang",
-                "Xianwei Liu",
-                "Yanhong Liang",
-                "Yulin Chen",
-                "Yucheng Tao",
-                "Yongbin Jin",
-                "Hongtao Wang"
-              ],
-              "abstract": "Dexterous hands enable versatile manipulation, but policies trained in simulation often degrade on hardware owing to non-idealities, and the high-dimensional action space makes real-world adaptation costly. Piano playing, which requires precise and coordinated multifinger motion, offers a representative testbed. We propose GAP (Generalized Adaptation Prior for Dexterous Piano Playing), a sample-efficient adaptation framework that learns how to adapt, rather than how to act, during simulation pretraining and transfers this adaptation prior to hardware. Between repeated executions, GAP uses feedback to adjust the actions of the next one: a gradient guidance network learns from paired executions how adjusting actions affects playing performance, and its gradients guide these adjustments. In simulation, GAP yields approximately 2.4 times the F1 scores improvement of the existing fast-adaptation baseline for dexterous piano playing under the same interaction budget. The learned prior also generalizes to musical pieces held out from pretraining. On a physical dexterous hand, the same simulation-pretrained prior improves F1 scores by 3.6%-23% across three pieces of varying difficulty after approximately 7 min of adaptation each. These results suggest a practical route to reduce the real-world interaction needed to deploy dexterous hands.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-11-09T09:24:46Z",
-              "url": "https://arxiv.org/abs/2611.12111",
-              "pdf_url": "https://arxiv.org/pdf/2611.12111v1",
-              "comment": "See video at https://www.bilibili.com/video/BV1hbWx6QE9u",
-              "figure_url": "https://arxiv.org/html/2611.12111v1/first_page_figure.png",
-              "figure_caption": "Fig. 1: GAP pretrains a generalized adaptation prior in simulation on multiple pieces under different perturbations, including joint zero offsets, damping, actuator delays, and sensor noise (top), and uses it for fast adaptation on the physical hand (bottom). Green, red, and orange keys denote corre",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://www.bilibili.com/video/BV1hbWx6QE9u"
-              }
-            }
-          ]
+          "papers": []
         },
         {
           "name": "Yanyan Yuan",
@@ -13080,38 +11913,7 @@
         },
         {
           "name": "Yongbin Jin",
-          "papers": [
-            {
-              "id": "2611.12111",
-              "title": "GAP: Generalized Adaptation Prior for Dexterous Piano Playing",
-              "authors": [
-                "Jinyi Chen",
-                "Hongyi Li",
-                "Lei Jiang",
-                "Xianwei Liu",
-                "Yanhong Liang",
-                "Yulin Chen",
-                "Yucheng Tao",
-                "Yongbin Jin",
-                "Hongtao Wang"
-              ],
-              "abstract": "Dexterous hands enable versatile manipulation, but policies trained in simulation often degrade on hardware owing to non-idealities, and the high-dimensional action space makes real-world adaptation costly. Piano playing, which requires precise and coordinated multifinger motion, offers a representative testbed. We propose GAP (Generalized Adaptation Prior for Dexterous Piano Playing), a sample-efficient adaptation framework that learns how to adapt, rather than how to act, during simulation pretraining and transfers this adaptation prior to hardware. Between repeated executions, GAP uses feedback to adjust the actions of the next one: a gradient guidance network learns from paired executions how adjusting actions affects playing performance, and its gradients guide these adjustments. In simulation, GAP yields approximately 2.4 times the F1 scores improvement of the existing fast-adaptation baseline for dexterous piano playing under the same interaction budget. The learned prior also generalizes to musical pieces held out from pretraining. On a physical dexterous hand, the same simulation-pretrained prior improves F1 scores by 3.6%-23% across three pieces of varying difficulty after approximately 7 min of adaptation each. These results suggest a practical route to reduce the real-world interaction needed to deploy dexterous hands.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-11-09T09:24:46Z",
-              "url": "https://arxiv.org/abs/2611.12111",
-              "pdf_url": "https://arxiv.org/pdf/2611.12111v1",
-              "comment": "See video at https://www.bilibili.com/video/BV1hbWx6QE9u",
-              "figure_url": "https://arxiv.org/html/2611.12111v1/first_page_figure.png",
-              "figure_caption": "Fig. 1: GAP pretrains a generalized adaptation prior in simulation on multiple pieces under different perturbations, including joint zero offsets, damping, actuator delays, and sensor noise (top), and uses it for fast adaptation on the physical hand (bottom). Green, red, and orange keys denote corre",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://www.bilibili.com/video/BV1hbWx6QE9u"
-              }
-            }
-          ]
+          "papers": []
         },
         {
           "name": "Mingfeng Fan",
@@ -13290,41 +12092,10 @@
         },
         {
           "name": "Hongtao Wang",
-          "papers": [
-            {
-              "id": "2611.12111",
-              "title": "GAP: Generalized Adaptation Prior for Dexterous Piano Playing",
-              "authors": [
-                "Jinyi Chen",
-                "Hongyi Li",
-                "Lei Jiang",
-                "Xianwei Liu",
-                "Yanhong Liang",
-                "Yulin Chen",
-                "Yucheng Tao",
-                "Yongbin Jin",
-                "Hongtao Wang"
-              ],
-              "abstract": "Dexterous hands enable versatile manipulation, but policies trained in simulation often degrade on hardware owing to non-idealities, and the high-dimensional action space makes real-world adaptation costly. Piano playing, which requires precise and coordinated multifinger motion, offers a representative testbed. We propose GAP (Generalized Adaptation Prior for Dexterous Piano Playing), a sample-efficient adaptation framework that learns how to adapt, rather than how to act, during simulation pretraining and transfers this adaptation prior to hardware. Between repeated executions, GAP uses feedback to adjust the actions of the next one: a gradient guidance network learns from paired executions how adjusting actions affects playing performance, and its gradients guide these adjustments. In simulation, GAP yields approximately 2.4 times the F1 scores improvement of the existing fast-adaptation baseline for dexterous piano playing under the same interaction budget. The learned prior also generalizes to musical pieces held out from pretraining. On a physical dexterous hand, the same simulation-pretrained prior improves F1 scores by 3.6%-23% across three pieces of varying difficulty after approximately 7 min of adaptation each. These results suggest a practical route to reduce the real-world interaction needed to deploy dexterous hands.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-11-09T09:24:46Z",
-              "url": "https://arxiv.org/abs/2611.12111",
-              "pdf_url": "https://arxiv.org/pdf/2611.12111v1",
-              "comment": "See video at https://www.bilibili.com/video/BV1hbWx6QE9u",
-              "figure_url": "https://arxiv.org/html/2611.12111v1/first_page_figure.png",
-              "figure_caption": "Fig. 1: GAP pretrains a generalized adaptation prior in simulation on multiple pieces under different perturbations, including joint zero offsets, damping, actuator delays, and sensor noise (top), and uses it for fast adaptation on the physical hand (bottom). Green, red, and orange keys denote corre",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://www.bilibili.com/video/BV1hbWx6QE9u"
-              }
-            }
-          ]
+          "papers": []
         }
       ],
-      "total": 17
+      "total": 12
     },
     {
       "name": "SONIC 合作作者",
@@ -13726,38 +12497,6 @@
                 "code": "https://github.com/yuan-phd/jevmark",
                 "project": "https://huggingface.co/yuanphd/jevmark"
               }
-            },
-            {
-              "id": "2611.11558",
-              "title": "InfraRSI: Harnessing Recursive Self-Improvement for Training Infrastructure",
-              "authors": [
-                "InfraRSI Team",
-                "Yuchuan Tian",
-                "Haocheng Mei",
-                "Ye Yuan",
-                "Chao Xu",
-                "Boxun Li",
-                "Guohao Dai",
-                "Kai Han",
-                "Allen Chen",
-                "Yunhe Wang",
-                "Yu Wang"
-              ],
-              "abstract": "While Recursive Self-Improvement (RSI) accelerates isolated algorithm and kernel synthesis, distributed LLM training depends on tightly coupled launch settings, operator kernels, and communication schedules, where single edits often hit out-of-memory (OOM) boundaries, compiler conflicts, measurement jitter, or silent numerical drift. We present InfraRSI, the agentic harness that turns open-ended human commands into verified training optimizations via a five-stage workflow: init locks editable scope and a fixed task contract over workload, loss, and timing invariants to prevent reward hacking, doctor profiles baseline phases and calibrates cluster noise, run co-optimizes launch knobs and code patches before re-verifying top candidates against the baseline and logging findings to a cross-hardware experience bank, and report and apply audit source paths, track failed-trial costs, and commit promoted changes. Rather than stepping greedily from a single incumbent, InfraRSI initializes from diverse experience-seeded configurations and fits global execution-time and censored peak-memory models across all trials, including OOMs. Using these models, it prices per-setting memory costs, revises miscalibrated LLM priors from live runs, and pairs memory-hungry optimizations with memory savers and verified code patches. Across four single- and multi-node dense and Mixture-of-Experts (MoE) LLM workloads, InfraRSI achieves a speedup of up to $2.75\\times$ and lifts mean Model FLOPs Utilization (MFU) from $17.4%$ to $30.0%$, outperforming existing tuners and coding agents while transferring experience across GPUs. As it improves training infrastructure efficiency, InfraRSI forms a two-level Recursive Self-Improvement loop---revising priors online within runs and distilling experience across clusters---to push foundation model scaling.",
-              "categories": [
-                "cs.AI"
-              ],
-              "published": "2026-11-08T18:59:37Z",
-              "url": "https://arxiv.org/abs/2611.11558",
-              "pdf_url": "https://arxiv.org/pdf/2611.11558v1",
-              "comment": "22 pages, 5 figures, 8 tables. Project page and code: https://github.com/TokenRhythm/InfraRSI",
-              "figure_url": "thumbs/2611.11558.jpg",
-              "figure_caption": "论文首页预览",
-              "figure_source": "pdf",
-              "video_url": null,
-              "links": {
-                "code": "https://github.com/TokenRhythm/InfraRSI"
-              }
             }
           ]
         },
@@ -13776,6 +12515,31 @@
         {
           "name": "Sirui Chen",
           "papers": [
+            {
+              "id": "2612.39189",
+              "title": "MetaEnv: Learning to Build an Agent-Native World",
+              "authors": [
+                "Zihao Li",
+                "Sirui Chen",
+                "Xuying Ning",
+                "Tianxin Wei",
+                "Xiyuan Yang",
+                "Jingrui He"
+              ],
+              "abstract": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraints of AI agents. As an initial step toward realizing this paradigm in existing human-oriented environments, we introduce MetaEnv, an experience-guided framework that uses shared human-centered conventions to motivate experience transfer across environments. MetaEnv draws on adaptation experience at two complementary levels: it distills general principles reflecting differences between agents and humans in their capabilities and constraints, and retrieves environment-specific experiences based on similarity to the target environment, combining experience with local exploration to construct environment-specific adapters. Theoretically, we analyze the gain from experience transfer and the expressiveness of MetaEnv adapters. We evaluate MetaEnv across a diverse set of benchmarks spanning various real-world scenarios. Compared with a range of baselines, MetaEnv consistently achieves state-of-the-art performance.",
+              "categories": [
+                "cs.AI"
+              ],
+              "published": "2026-12-23T14:23:25Z",
+              "url": "https://arxiv.org/abs/2612.39189",
+              "pdf_url": "https://arxiv.org/pdf/2612.39189v1",
+              "comment": "Preprint, 45 pages",
+              "figure_url": "https://arxiv.org/html/2612.39189v1/Figure_1.png",
+              "figure_caption": "Figure 1 : From a human-oriented world to agentic world optimization. Left: The digital world has been shaped around human capabilities, while AI agents are largely expected to adapt to its existing conditions. Middle: Niche construction theory emphasizes that organisms are shaped by their environme",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.28965",
               "title": "Faster, lighter, better: compressed earth observation foundation models",
@@ -14521,56 +13285,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.12177",
-              "title": "Embodied First Exam",
-              "authors": [
-                "Kangrui Wang",
-                "Qineng Wang",
-                "Changhe Chen",
-                "Pingyue Zhang",
-                "Chi Gui",
-                "Feishi Wang",
-                "Canyu Chen",
-                "Wenli Xiao",
-                "Xiaoyu Huang",
-                "Tonghe Zhang",
-                "Linjie Li",
-                "Zihan Wang",
-                "Minyeong Kim",
-                "Yiyou Sun",
-                "Mingkai Deng",
-                "Jinyu Hou",
-                "Qi Zhu",
-                "Han Liu",
-                "Eric P. Xing",
-                "Huaxiu Yao",
-                "Zhiwen Fan",
-                "Yuejiang Liu",
-                "Dawn Song",
-                "Pieter Abbeel",
-                "Li Fei-Fei",
-                "Jiajun Wu",
-                "Yuke Zhu",
-                "Guanya Shi",
-                "Ruohan Zhang",
-                "Manling Li"
-              ],
-              "abstract": "Early successes on agentic robotics point to a potential paradigm shift toward using coding agents to control robots. Existing robotics benchmarks are built around visuomotor policy learning, leaving it open whether coding agents can reliably control diverse robots under physical-world constraints. We therefore introduce the Embodied First Exam, a unified, comprehensive, and agent-native evaluation framework where coding agents can choose their own control approach: direct control, code to control, or train a policy to control. We hope it serves as a first exam for coding agents before they enter the physical world, with 1,156 tasks in 35 suites on 47 robots, including 9 new suites that go beyond pick-and-place to spatial puzzles, dexterous manipulation, multi-robot interaction, dynamic whole-body control, and sim-to-sim engineering. Each task can be run in up to three evaluation settings. The Standard Setting mimics the real world: the agent receives only sensor observations and, by default, cannot reset the environment. Its Realtime variant keeps the environment running while the agent reasons. The Privileged Setting gives the agent access to the full simulator state and unlimited resets, allowing it to search for an oracle solution for training purposes. Success rates in this setting serve as an approximate upper bound. On the 456 core tasks, the strongest of eight agents, GPT-6 Astra in Codex, achieves a success rate of 34% in the Standard Setting, leaving much room for improvement. To see where agents fail, we label the stage at which failed attempts go wrong and compare failures across agents, settings, and stage categories.",
-              "categories": [
-                "cs.RO",
-                "cs.AI"
-              ],
-              "published": "2026-11-09T10:29:19Z",
-              "url": "https://arxiv.org/abs/2611.12177",
-              "pdf_url": "https://arxiv.org/pdf/2611.12177v1",
-              "comment": "Preprint version",
-              "figure_url": "https://arxiv.org/html/2611.12177v1/fig4.png",
-              "figure_caption": "Figure 1 : Examples of the control approaches, each with an excerpt of the agent’s commands or code. Dark tabs mark the approaches used ( model is direct control), and the framed line is a policy.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -14870,29 +13584,6 @@
               "comment": "",
               "figure_url": "https://arxiv.org/html/2611.25105v2/method_overview.png",
               "figure_caption": "Figure 2: Joint actions, shared consequences. Each robot’s actions change the scene for its teammates. Warm-up adapts the pretrained single-robot backbone one robot at a time; team training (a–c) then learns from synchronized team demonstrations. (a) Each robot’s stream carries its views, state, rol",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
-            },
-            {
-              "id": "2611.11692",
-              "title": "LocateAnyMesh: Grounding 3D Mesh Queries in 2D Images with Vision-Language Models",
-              "authors": [
-                "Chris Choy",
-                "Zhiding Yu",
-                "Jan Kautz"
-              ],
-              "abstract": "Textured 3D meshes specify object geometry and appearance, making them a natural query for finding a particular asset in an image. We introduce LocateAnyMesh, a vision-language model that uses the mesh itself as part of its prompt. A frozen 3D encoder maps colored surface points to a compact token sequence, which a learned connector places alongside image and instruction tokens. We evaluate two grounding models with PPAT mesh tokens: LAM-Select selects image-region proposals, while LAM-Direct predicts coordinates directly. Neither requires rendered query views or view-template matching. New objects require a single encoder pass and no object-specific fine-tuning. LAM-Select improves localization on the reported real-image suites and the official BOP YCB-V evaluation. Secondary experiments compare mesh encoders, and a LAM-Direct study isolates surface color. A single-seed LAM-Select continuation supplies pointing and mesh-only description evidence without replacing the reported localization model. The results support mesh tokens as a query representation, with remaining limitations in presence decisions, identity binding, proposal coverage, and descriptive fidelity.",
-              "categories": [
-                "cs.CV",
-                "cs.AI"
-              ],
-              "published": "2026-11-08T23:24:50Z",
-              "url": "https://arxiv.org/abs/2611.11692",
-              "pdf_url": "https://arxiv.org/pdf/2611.11692v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.11692v1/fig_architecture.png",
-              "figure_caption": "Figure 3 : LAM -Select , initialized from VLX-Seek-1.5-10B. A frozen 3D encoder and a trainable connector place mesh features alongside image, region, and instruction tokens. An image-only detector supplies candidate boxes. The Qwen3.5 decoder generates region IDs or an explicit refusal; selected ID",
               "figure_source": "html",
               "video_url": null,
               "links": {}
@@ -15512,61 +14203,11 @@
               "links": {
                 "project": "https://research.nvidia.com/labs/gear/grana/"
               }
-            },
-            {
-              "id": "2611.12177",
-              "title": "Embodied First Exam",
-              "authors": [
-                "Kangrui Wang",
-                "Qineng Wang",
-                "Changhe Chen",
-                "Pingyue Zhang",
-                "Chi Gui",
-                "Feishi Wang",
-                "Canyu Chen",
-                "Wenli Xiao",
-                "Xiaoyu Huang",
-                "Tonghe Zhang",
-                "Linjie Li",
-                "Zihan Wang",
-                "Minyeong Kim",
-                "Yiyou Sun",
-                "Mingkai Deng",
-                "Jinyu Hou",
-                "Qi Zhu",
-                "Han Liu",
-                "Eric P. Xing",
-                "Huaxiu Yao",
-                "Zhiwen Fan",
-                "Yuejiang Liu",
-                "Dawn Song",
-                "Pieter Abbeel",
-                "Li Fei-Fei",
-                "Jiajun Wu",
-                "Yuke Zhu",
-                "Guanya Shi",
-                "Ruohan Zhang",
-                "Manling Li"
-              ],
-              "abstract": "Early successes on agentic robotics point to a potential paradigm shift toward using coding agents to control robots. Existing robotics benchmarks are built around visuomotor policy learning, leaving it open whether coding agents can reliably control diverse robots under physical-world constraints. We therefore introduce the Embodied First Exam, a unified, comprehensive, and agent-native evaluation framework where coding agents can choose their own control approach: direct control, code to control, or train a policy to control. We hope it serves as a first exam for coding agents before they enter the physical world, with 1,156 tasks in 35 suites on 47 robots, including 9 new suites that go beyond pick-and-place to spatial puzzles, dexterous manipulation, multi-robot interaction, dynamic whole-body control, and sim-to-sim engineering. Each task can be run in up to three evaluation settings. The Standard Setting mimics the real world: the agent receives only sensor observations and, by default, cannot reset the environment. Its Realtime variant keeps the environment running while the agent reasons. The Privileged Setting gives the agent access to the full simulator state and unlimited resets, allowing it to search for an oracle solution for training purposes. Success rates in this setting serve as an approximate upper bound. On the 456 core tasks, the strongest of eight agents, GPT-6 Astra in Codex, achieves a success rate of 34% in the Standard Setting, leaving much room for improvement. To see where agents fail, we label the stage at which failed attempts go wrong and compare failures across agents, settings, and stage categories.",
-              "categories": [
-                "cs.RO",
-                "cs.AI"
-              ],
-              "published": "2026-11-09T10:29:19Z",
-              "url": "https://arxiv.org/abs/2611.12177",
-              "pdf_url": "https://arxiv.org/pdf/2611.12177v1",
-              "comment": "Preprint version",
-              "figure_url": "https://arxiv.org/html/2611.12177v1/fig4.png",
-              "figure_caption": "Figure 1 : Examples of the control approaches, each with an excerpt of the agent’s commands or code. Dark tabs mark the approaches used ( model is direct control), and the framed line is a policy.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         }
       ],
-      "total": 64
+      "total": 61
     }
   ]
 }
