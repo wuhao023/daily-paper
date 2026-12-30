@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-29T15:25:21+00:00",
-  "day": "2026-12-29",
+  "updated": "2026-12-30T14:41:40+00:00",
+  "day": "2026-12-30",
   "days_back": 45,
-  "total": 329,
+  "total": 332,
   "labs": [
     {
       "name": "UC Berkeley",
@@ -3269,32 +3269,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.19709",
-              "title": "Cache or Denoise Less? Residual Reuse in a Flow-Matching World Action Model",
-              "authors": [
-                "Abhinav Gupta",
-                "Nissan Pow"
-              ],
-              "abstract": "Flow-matching robot policies generate each action chunk through repeated network evaluations, one per denoising step. Cross-cycle caches such as C$^3$ache reuse computation from earlier replanning calls, but whether they beat simply taking fewer steps is unclear. We compare the two in Fast-WAM, a 6B-parameter world action model, on LIBERO-Goal. Two uncached steps keep the success of ten: on all 500 initial states they are non-inferior within two percentage points, for one checkpoint and noise seed. Under PyTorch's default compile mode, they also cut a replanning call on an RTX A6000 from 202 to 92 ms. This leaves little room for caching. A cache that keeps two fresh steps cannot be faster than two uncached steps: every call still encodes the images, runs the video expert and computes those two steps. Caching the first of two steps, refreshed every fourth call, saves at most 11--14% of a call by our cost model. Cached policies are also fragile. Their losses tracked the share of the flow path the cached steps cover: under Fast-WAM's current time shift, C$^3$ache's eight cached steps cover 80% of the path instead of 44%, and the cached policy succeeds on 63% of states against 95% uncached. Resampling the noise on every call cost caches covering 60% or more of the path 14--40 points. These results argue for fewer-step baselines and for testing reuse under the deployed sampler and noise settings. We release our evaluation harness, logs and a checklist.",
-              "categories": [
-                "cs.RO",
-                "cs.AI",
-                "cs.CV",
-                "cs.LG"
-              ],
-              "published": "2026-11-15T01:40:18Z",
-              "url": "https://arxiv.org/abs/2611.19709",
-              "pdf_url": "https://arxiv.org/pdf/2611.19709v1",
-              "comment": "Honorable Mention at the CoRL 2026 Workshop on Efficient Foundation Models for Real-Time Embodied AI (EEAI). Code and data available at https://github.com/gabhinav001/cache-or-denoise-less",
-              "figure_url": "thumbs/2611.19709.jpg",
-              "figure_caption": "论文首页预览",
-              "figure_source": "pdf",
-              "video_url": null,
-              "links": {
-                "code": "https://github.com/gabhinav001/cache-or-denoise-less"
-              }
             }
           ]
         },
@@ -3690,7 +3664,7 @@
           "papers": []
         }
       ],
-      "total": 16
+      "total": 15
     },
     {
       "name": "MIT",
@@ -4667,6 +4641,43 @@
           "name": "Yuke Zhu",
           "papers": [
             {
+              "id": "2612.46308",
+              "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+              "authors": [
+                "Peiran Wu",
+                "Yunze Liu",
+                "Jing Wang",
+                "Haonan Ge",
+                "Yuchao Gu",
+                "Jin Cao",
+                "Yunong Liu",
+                "Zhuoyang Zhang",
+                "Wenkun He",
+                "Yecheng Wu",
+                "Dantong Niu",
+                "Zhen Dong",
+                "Yuke Zhu",
+                "Linxi Fan",
+                "Song Han",
+                "Han Cai"
+              ],
+              "abstract": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from the same VLM family start from the same state. The teacher holds a privilege, either higher reasoning effort or simulator ground truth, and influences the student only through rewards and advantages. Robota-PD-Fast shortens the reasoning of an existing agent: low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn. Robota-PD-Lite trains a new agent through an explicit perception harness. From RGB alone, it reaches 72.7% on LIBERO three-suite in 4k+ GPU-hours, compared with 73.6% in 13k+ for the RL-trained agent PEAR. On all four suites, it reaches 71.3% in 6k+, compared with 74.4% in 20k+. It also lowers PEAR's 3D localization error on real images from 3.30 to 2.85 cm and preserves the general capabilities of the base model.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-29T09:52:21Z",
+              "url": "https://arxiv.org/abs/2612.46308",
+              "pdf_url": "https://arxiv.org/pdf/2612.46308v1",
+              "comment": "19 pages. Project page: https://robota-ai.github.io/robota-pd/",
+              "figure_url": "https://arxiv.org/html/2612.46308v1/method_dual_branch_distillation.png",
+              "figure_caption": "Figure 2: Training with Robota-PD, shown for Robota-PD-Lite. (a) Stage 1 trains teacher and student separately. In Stage 2, the teacher is frozen, and both roll out from the same initial state. (b) The student rollouts are scored, with the teacher rollouts as reference for the Trajectory reward. (c)",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://robota-ai.github.io/robota-pd/"
+              }
+            },
+            {
               "id": "2612.36538",
               "title": "Designing Accessible Oversight of Household Robots with Blind and Low-Vision People",
               "authors": [
@@ -5208,7 +5219,7 @@
           ]
         }
       ],
-      "total": 18
+      "total": 19
     },
     {
       "name": "ETH Zürich / TU Darmstadt",
@@ -6807,6 +6818,29 @@
           "name": "He Wang",
           "papers": [
             {
+              "id": "2612.45950",
+              "title": "From In-Distribution to Out-of-Distribution: Rethinking Inference and RoPE in World-Action Models",
+              "authors": [
+                "Jiahao Li",
+                "Tinghe Ding",
+                "He Wang"
+              ],
+              "abstract": "World-action models couple visual prediction and action generation through mixed video-action attention. We study two design choices governing this interaction: visual-token visibility and action-side positional encoding. Comparing the action-only, joint denoising (Joint), and inverse dynamics (IDM) training-inference conditioning paradigms, we find that access to noisy or denoised future tokens improves OOD robustness over observation-only conditioning. Matched masking and Gaussian future-value corruption further cause all evaluated future-aware variants to collapse when future-token access is blocked or replaced by noise, while removing direct observation access largely preserves performance. Together, these results establish functional dependence on predicted futures and their learned value representations under distribution shift. Beyond which visual tokens are visible, this reliance on spatiotemporal context makes positional alignment between action queries and the 3D video grid critical. Yet heterogeneous 1D action and 3D video RoPE does not guarantee cross-modal relative-position equivariance, motivating 3D Action RoPE in a shared rotary basis. By reshaping spatial attention over visual tokens, properly aligned 3D Action RoPE outperforms 1D RoPE in both Joint and IDM, achieving success rates of up to 99.0% on LIBERO, 70.6% on LIBERO-Plus, and 92.3% on RoboTwin 2.0.",
+              "categories": [
+                "cs.CV",
+                "cs.RO"
+              ],
+              "published": "2026-12-29T05:05:57Z",
+              "url": "https://arxiv.org/abs/2612.45950",
+              "pdf_url": "https://arxiv.org/pdf/2612.45950v1",
+              "comment": "Accepted to AAAI 2027. 9 pages, 3 figures, 4 tables",
+              "figure_url": "https://arxiv.org/html/2612.45950v1/rope_framework_comic.png",
+              "figure_caption": "Figure 1: World-action model overview. (a) MoT experts project video and action tokens before mixed masked attention. (b) Visual-token availability across the Action-only, Joint, and IDM conditioning paradigms; hatching denotes noisy tokens being denoised. (c) Video 3D ( t , h , w ) (t,h,w) RoPE and",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
+            {
               "id": "2612.32223",
               "title": "Act by Drawing: Robot Actions as Pixels for World Action Models",
               "authors": [
@@ -8236,6 +8270,95 @@
           "name": "Huazhe Xu",
           "papers": [
             {
+              "id": "2612.46224",
+              "title": "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications",
+              "authors": [
+                "Dahui Gao",
+                "Kewei Shi",
+                "Meishan Guo",
+                "Lu Liu",
+                "Ruonan Wu",
+                "Xiangrui Hou",
+                "Jiayi Zhou",
+                "Chaozhuo Li",
+                "Chenhao Yu",
+                "Yaodong Yang",
+                "Wei Cui",
+                "Bowen Qin",
+                "Xi Wang",
+                "Jiakang Liu",
+                "Wenxuan Song",
+                "Boyuan Chen",
+                "Yuhao Zhang",
+                "Huanran Wang",
+                "Huan Yang",
+                "Shaqi Luo",
+                "Guocai Yao",
+                "Pengwei Wang",
+                "Zhiwei Yu",
+                "Yance Jiao",
+                "Zhe Lin",
+                "Haoyu Zhu",
+                "Guozheng Li",
+                "Bingqing Wei",
+                "Yuanchen Su",
+                "Junyang Shu",
+                "Yuanzhi Liu",
+                "Shuo Zhang",
+                "Yuxuan Zhang",
+                "Ruining Chang",
+                "Tairan Peng",
+                "Jingbin Wang",
+                "Yufei Liao",
+                "Changwen Dong",
+                "Yongtao Wang",
+                "Kongming Liang",
+                "Zheqi He",
+                "Xuejing Li",
+                "Ying Liu",
+                "Jingshu Zheng",
+                "Haiyu Xu",
+                "Wenting Zhang",
+                "Borong Zhang",
+                "Tianlin Huo",
+                "Ziyuan He",
+                "Yuwan Liu",
+                "Zhaoxing Ren",
+                "Chenyang Zhao",
+                "Boning Zhao",
+                "Ruoxuan Feng",
+                "Di Hu",
+                "Wanyue Zhang",
+                "Shuo Ren",
+                "Han Dong",
+                "Zhi Lu",
+                "Yang Yang",
+                "Qiwei Ye",
+                "Chongxuan Li",
+                "Hongyang Li",
+                "Huazhe Xu",
+                "Bo An",
+                "Jun Wang",
+                "Yonghua Lin",
+                "Zhongyuan Wang",
+                "Tiejun Huang"
+              ],
+              "abstract": "High task success rates alone do not guarantee that Physical AI systems are ready for real-world deployment. Practical applications also demand high-quality task execution, efficiency, cost-effectiveness, safety, stability, and continual learning. We introduce REAL (Real-World Physical AI Evaluation Arena & Leaderboard), a unified framework for diagnosing Physical AI capabilities. REAL organizes 55 capabilities into 14 dimensions across five domains: Foundational Intelligence, Adaptive Learning, Human-Robot Coexistence, Safety and Reliability, and Practical Applicability. It explicitly maps capabilities to tasks and evaluation metrics, revealing strengths and weaknesses that aggregate scores can obscure. REAL supports evaluation of models, robotic systems, and applications in digital, simulated, physically replicated, and real-world environments. We introduce four benchmarks for world models (REAL-WM), embodied reasoning (REAL-ER), manipulation in simulation (REAL-MS), and manipulation on real robots (REAL-MR). We evaluate 59 distinct models, including 18 world models, and find substantial limitations in physical understanding and prediction, temporal reasoning, action execution, and generalization to novel tasks. Most models struggle to consistently satisfy safety constraints under the tested risk conditions. Vision-Language-Action (VLA) models and World Action Models (WAMs) often require substantial computation and prolonged post-training for task adaptation yet remain weak on unseen tasks. Control policies based on multimodal foundation models, exemplified by GPT-6 Astra, demonstrate strong generalization but still fall short of practical deployment requirements in task success rates, cost, efficiency, and safety.",
+              "categories": [
+                "cs.RO",
+                "cs.AI"
+              ],
+              "published": "2026-12-29T08:51:45Z",
+              "url": "https://arxiv.org/abs/2612.46224",
+              "pdf_url": "https://arxiv.org/pdf/2612.46224v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.46224v1/figures/teaser_rounded_en.png",
+              "figure_caption": "",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
+            {
               "id": "2612.31455",
               "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
               "authors": [
@@ -8506,7 +8629,7 @@
           ]
         }
       ],
-      "total": 81
+      "total": 83
     },
     {
       "name": "工业界研究团队",
@@ -8606,6 +8729,33 @@
         {
           "name": "Dhruv Shah",
           "papers": [
+            {
+              "id": "2612.47093",
+              "title": "MixWorld: Sim-and-Real Co-Training for Robotic World Models",
+              "authors": [
+                "Lei Huang",
+                "Abhay Deshpande",
+                "Samuel M. Batema",
+                "Edison Zhu",
+                "Muhammad Zubair Irshad",
+                "Sergey Zakharov",
+                "Zhengbo Zou",
+                "Dhruv Shah"
+              ],
+              "abstract": "Action-conditioned world models require training data spanning diverse interactions and camera viewpoints to generalize reliably, yet collecting such data at scale in the real world is challenging. Physics simulators offer a scalable alternative that can generate off-nominal interactions, such as retries and inter-object contacts, across diverse camera viewpoints. In this paper, we investigate whether large-scale simulation data can complement limited real-world data for training robotic world models. We present MixWorld, a family of world models jointly trained on real-world and simulated robot trajectories, where real-world data ground predictions in the deployment domain while simulation data expand coverage of off-nominal interactions and camera viewpoints. Across three real-world datasets, MixWorld improves video prediction quality, achieves higher overall WorldArena scores, and receives higher human preference scores than Ctrl-World. The most pronounced gains in human preference occur on the evaluation set featuring missed grasps, inter-object contacts, and randomized camera viewpoints. Compared with the base world model, MixWorld increases Spearman correlation in policy evaluation from 0.196 to 0.475 and increases average success rates under Best-of-N test-time search by 16.7 percentage points across four tasks.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-29T18:15:25Z",
+              "url": "https://arxiv.org/abs/2612.47093",
+              "pdf_url": "https://arxiv.org/pdf/2612.47093v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.47093v1/sections/01_introduction/teaser.png",
+              "figure_caption": "Figure 1 : Sim-and-real co-training improves action-conditioned world models for robotic manipulation. MixWorld is jointly trained on 95k real-world and 550k simulated robot trajectories. Compared with Ctrl-World, our model more faithfully predicts object interactions and missed grasps across divers",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.31577",
               "title": "Scaling Embodiments for Robot Manipulation",
@@ -8802,7 +8952,7 @@
           ]
         }
       ],
-      "total": 8
+      "total": 9
     },
     {
       "name": "AMP / SMP 合作作者",
@@ -9719,8 +9869,8 @@
               ],
               "published": "2026-12-26T12:48:51Z",
               "url": "https://arxiv.org/abs/2612.42781",
-              "pdf_url": "https://arxiv.org/pdf/2612.42781v1",
-              "comment": "Accepted at AAAI 2027",
+              "pdf_url": "https://arxiv.org/pdf/2612.42781v2",
+              "comment": "Accepted at AAAI 2027 poster",
               "figure_url": "https://arxiv.org/html/2612.42781v1/figure1.png",
               "figure_caption": "Figure 1: Comparison of question bank construction paradigms. (a) Human experts manually construct small-scale question banks. (b) LLM-based approaches reduce human effort in question generation but still require experts to perform knowledge planning. (c) Agent frameworks automate large-scale questi",
               "figure_source": "html",
@@ -10956,6 +11106,57 @@
           "name": "Chi Zhang",
           "papers": [
             {
+              "id": "2612.46967",
+              "title": "Mackey-SE(3)-RoPE: A Unitary Geometric Encoding for 3D Attention",
+              "authors": [
+                "Heyun Zhang",
+                "Yabo Chen",
+                "Haibin Huang",
+                "Chi Zhang",
+                "Yuan Shen",
+                "Xuelong Li"
+              ],
+              "abstract": "Encoding relative 3D camera motion in pose-separable bilinear attention faces a fundamental trilemma among (i) exact left-SE(3) invariance, (ii) write-once reusable key-value (KV) caches, and (iii) uniformly bounded pose-encoding operators. We prove an asymmetric impossibility theorem for continuous, translation-dependent kernels with finite-dimensional pose-separable bilinear factorizations. Exact left-SE(3) invariance forces both the query and key operators to be unbounded over SE(3). Guided by Mackey's induced unitary representations, we introduce Mackey-SE(3)-RoPE. It discretizes spherical plane waves on centrally symmetric spherical designs and exploits antipodal symmetry to pack complex waves into real-valued vectors. Using spherical quadrature of controllable order, our per-token encoding relaxes (i) only for continuous SO(3) rotations while preserving exact global $\\mathbb{R}^3$ translation invariance. It supports write-once KV caching with FlashAttention and FP8/INT8 and guarantees exact feature isometry (condition number 1). Experiments span camera-controlled video generation, view synthesis, wide-span 3D understanding, and streaming memory. By avoiding query-time re-encoding, Mackey reduces latency and workspace memory for frozen histories relative to query-dependent baselines, with task-dependent in-domain trade-offs. Compared with unbounded per-token encodings, it improves spatial extrapolation and low-precision stability. It also preserves finite predictions on real-world global-coordinate INT8 trajectories and enables zero-shot lifting of pretrained models under coordinate shifts.",
+              "categories": [
+                "cs.CV"
+              ],
+              "published": "2026-12-29T17:09:36Z",
+              "url": "https://arxiv.org/abs/2612.46967",
+              "pdf_url": "https://arxiv.org/pdf/2612.46967v1",
+              "comment": "34 pages, 11 figures, 21 tables, including appendices and references. Heyun Zhang and Yabo Chen contributed equally. Yuan Shen and Xuelong Li are corresponding authors. Project page: https://zhy-tdt.github.io/Mackey-SE3-RoPE/",
+              "figure_url": "https://arxiv.org/html/2612.46967v1/fig1_teaser_1x3_nature.png",
+              "figure_caption": "Figure 1: Why stable SE ⁡ ( 3 ) \\mathrm{SE}(3) attention is difficult (Theorem 1 ). (a) Geometric obstruction on S 2 S^{2} : Rotating any non-zero translation frequency ξ ∈ ℝ 3 \\xi\\in\\mathbb{R}^{3} sweeps an infinite 2-sphere S ‖ ξ ‖ 2 S^{2}_{\\|\\xi\\|} , so no finite non-zero frequency set Ω \\Omega i",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://zhy-tdt.github.io/Mackey-SE3-RoPE/"
+              }
+            },
+            {
+              "id": "2612.46637",
+              "title": "Understanding the Role of History in Time Series Foundation Models",
+              "authors": [
+                "Xilin Dai",
+                "Wanxu Cai",
+                "Boya Zhang",
+                "Chi Zhang",
+                "Qiang Xu"
+              ],
+              "abstract": "A time series foundation model can forecast across domains where the same recent trend calls for opposite predictions. Longer histories often help, but what does pretraining teach a model to do with them? We hypothesize that pretraining teaches a model to infer the current system's dynamics from past transitions. Its hidden states then guide forecasts at different current states. We test on intact histories from four held-out domains. Training a Transformer on three domains instead of one reduces mean error by 9.8% with paired histories and 13.6% after shuffling early segments during training. Pairing lowers error with both one and three training domains. In controlled systems, two groups of models learn from patterns with opposite correlations between pairs of states. The same history edit shifts the mean forecast difference at two other states in opposite directions. Regrouping the same training patterns changes both their span and their correlations. With explicit state bins, dense supervision and a shared lag, models trained on the wider sets cut next-step mean squared error by 22% on unseen patterns given 256 observations.",
+              "categories": [
+                "cs.LG"
+              ],
+              "published": "2026-12-29T14:01:52Z",
+              "url": "https://arxiv.org/abs/2612.46637",
+              "pdf_url": "https://arxiv.org/pdf/2612.46637v1",
+              "comment": "",
+              "figure_url": "thumbs/2612.46637.jpg",
+              "figure_caption": "论文首页预览",
+              "figure_source": "pdf",
+              "video_url": null,
+              "links": {}
+            },
+            {
               "id": "2612.44304",
               "title": "Paidex: Dense Interaction Caption is All You Need",
               "authors": [
@@ -12066,65 +12267,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.25774",
-              "title": "DS2Agent: Holistic Device Agents for Accelerated Embedded Board-Level Design",
-              "authors": [
-                "Hongbin Yang",
-                "Chi Zhang",
-                "Yinhao Xiao",
-                "Runyu Pan",
-                "Yanni Yang",
-                "Xiuzhen Cheng"
-              ],
-              "abstract": "Embedded board-level development demands extensive expertise, from component selection and device characteristics to interface configuration, driver writing, and system composition. Recently, LLM-based agents have shown strong capabilities, raising the prospect of automating board-level design tasks. However, existing agents either target chip-level design or treat datasheets as static text, offering little guidance on whether a specific component should---or even could---be used for a given board-level design. Moreover, without touching real hardware, they hallucinate incorrect details. To fill this gap, we present {\\setlength{\\fboxsep}{1pt}\\href{https://anonymous.4open.science/r/DS2Agent-9FE8/}{\\fcolorbox{blue}{white}{DS2Agent}}}, an open-source framework that constructs interactive agents from device datasheets. Each agent comprises three models: a knowledge model supporting retrieval and question answering; a digital-twin model capturing the physical functionality of the device; and an interface model supporting driver development and system integration. To suppress hallucinations, we also allow optional connections to real devices, so that the agent can calibrate its internalized knowledge against the device. We evaluate DS2Agent on ten devices spanning seven functional categories. Compared with the baseline, the DS2Agent-augmented agent improves the question-answering score from 87 to 97 out of 100 while using 44.8% fewer tokens. For driver generation, it reduces average token usage per device by 72.9%. For system integration, it reduces total token usage across three FreeRTOS applications by 29.7%.",
-              "categories": [
-                "cs.MA"
-              ],
-              "published": "2026-11-19T09:09:58Z",
-              "url": "https://arxiv.org/abs/2611.25774",
-              "pdf_url": "https://arxiv.org/pdf/2611.25774v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.25774v1/user_a.png",
-              "figure_caption": "Fig. 1: Conventional and DS2Agent-assisted workflows for board-level embedded design.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://anonymous.4open.science/r/DS2Agent-9FE8/}{\\fcolorbox{blue}{white}{DS2Agent}}}"
-              }
-            },
-            {
-              "id": "2611.22925",
-              "title": "Code World Model 2.0: Towards Infinite Controllable Video Generation",
-              "authors": [
-                "Ruoyu Wang",
-                "Hao Zhong",
-                "Yanming Yang",
-                "Jiahao Tian",
-                "Lin Liu",
-                "Biao Gong",
-                "Guoshan Lu",
-                "Yiding Tian",
-                "Chunhua Shen",
-                "Zhenzhong Lan",
-                "Chi Zhang"
-              ],
-              "abstract": "Visual proxies decouple explicit world-state simulation from photorealistic video synthesis, offering a controllable interface for both offline clip creation and real-time interactive streaming. Yet a practical renderer must address two challenges. Upstream proxies vary from coarse layouts to fine articulated geometry depending on the interaction, and streaming inference must operate in a few causal steps without accumulating drift across self-generated history. We present Invoker-Render, pairing a bidirectional creation model with a causal four-step streaming model under a shared conditioning interface over structural proxies, an appearance reference, and language. Trained on an aligned approximately 200-hour multi-granularity corpus, Invoker-Render honors fine geometric constraints when supplied while synthesizing plausible local motion under coarse proxies, enabling runtime selection of input detail. To bridge bidirectional creation and real-time streaming without compounding step compression and rollout drift, we introduce Progressive Forcing (ProForcing). ProForcing first trains a causal predictor and distills it into a four-step renderer using histories derived from training videos. Training then shifts to continuous self-generated rollouts. A pipelined serving stack supports efficient streaming inference. Experiments show versatile control across proxy families, granularities, and camera paths, consistent gains over recent streaming baselines, and stable 30-minute racing rollouts that preserve scene and subject appearance.",
-              "categories": [
-                "cs.CV"
-              ],
-              "published": "2026-11-17T15:23:57Z",
-              "url": "https://arxiv.org/abs/2611.22925",
-              "pdf_url": "https://arxiv.org/pdf/2611.22925v2",
-              "comment": "Project Page: https://www.inclusion-ai.org/CodeWorldModel/",
-              "figure_url": "https://arxiv.org/html/2611.22925v2/data_sources.png",
-              "figure_caption": "Figure 2: Source video frames and aligned structural conditions. (a) Public datasets pair RGB frames with Magpie white-box geometry, CARLA depth, OmniWorld-Game depth, and Virtual KITTI 2 semantic layouts [ 67 , 11 , 76 , 3 ] . (b) Self-collected GTA V and Cyberpunk 2077 examples pair each RGB sourc",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://www.inclusion-ai.org/CodeWorldModel/"
-              }
             }
           ]
         },
@@ -12646,32 +12788,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.19775",
-              "title": "Recovery-Guided Model-Based Diffusion for Safety-Critical Legged Locomotion",
-              "authors": [
-                "Lei Zheng",
-                "Shivam Sood",
-                "Mithun Vanniasinghe",
-                "Guillaume Sartoretti",
-                "Armin Lederer"
-              ],
-              "abstract": "Safety-critical high-speed legged locomotion requires motion planners to balance safety foresight with online computational efficiency. Although short prediction horizons reduce rollout costs, they provide limited safety foresight, and strict safety constraints severely restrict the feasible trajectory space. We propose a recovery-guided model-based diffusion (MBD) framework for safety-critical legged locomotion. It incorporates a learned terminal recovery critic into short-horizon trajectory optimization. Specifically, the critic approximates the worst-case future clearance margin along rollouts of a designated recovery policy. We introduce a feasibility-guided refinement strategy that combines within-horizon constraints and terminal recoverability at each sampling stage, while retaining feasible elites to mitigate sampling-support loss. Across 50 paired randomized Unitree Go2 obstacle-avoidance trials, our approach achieves zero collisions and 98% strict-clearance success, while requiring substantially less computation than long-horizon MBD baselines. A project page is available at https://zack4417.github.io/rg-mbd/.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-11-15T04:02:15Z",
-              "url": "https://arxiv.org/abs/2611.19775",
-              "pdf_url": "https://arxiv.org/pdf/2611.19775v1",
-              "comment": "12 pages, 4 figures",
-              "figure_url": "https://arxiv.org/html/2611.19775v1/Figures/fig_horizon_comparison_safety_evolution_1.png",
-              "figure_caption": "",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://zack4417.github.io/rg-mbd/"
-              }
             }
           ]
         },
@@ -12680,7 +12796,7 @@
           "papers": []
         }
       ],
-      "total": 13
+      "total": 12
     },
     {
       "name": "SONIC 合作作者",
@@ -13424,6 +13540,33 @@
         {
           "name": "Zi Wang",
           "papers": [
+            {
+              "id": "2612.45937",
+              "title": "Screening tables as supervision: a contemporary reaction benchmark and data-efficient condition recommendation",
+              "authors": [
+                "Lingli Ge",
+                "Fangyuan Li",
+                "Wei Liu",
+                "Pingsen Shi",
+                "Zi Wang",
+                "Hao Wei",
+                "Jiang Wu",
+                "Yuqiang Li"
+              ],
+              "abstract": "Organic chemistry is inherently a comparative science: reactivity is understood less from single outcomes than from how alternatives perform under a shared context. Screening tables preserve this structure by fixing a reaction while measuring competing conditions, including zero-yield failures, yet this rich source of empirical contrast remains largely untapped by AI. To bridge this gap, we introduce RxnScope, a four-task benchmark reconstructed exclusively from journal articles published in 2026, linking reactions directly to their screening tables. Evaluation reveals a fundamental divide: while leading models largely recover structure-constrained atomic correspondence, product prediction, retrosynthesis, and condition recommendation remain substantially open. To harness the predictive power of these empirical contrasts, we develop SCORank, which treats condition recommendation as contextual ranking. Rather than relying on fixed reagent vocabularies, SCORank prioritises candidates from any open-ended list. Across open-weight models, screening supervision outweighs parameter scale, enabling a compact model to match proprietary frontier models in top-three recommendations and outperform specialist predictors in accuracy and coverage. Ultimately, screening tables make the literature's experimental priorities directly learnable, pointing toward a new paradigm for data-efficient chemical discovery.",
+              "categories": [
+                "cs.LG"
+              ],
+              "published": "2026-12-29T04:51:46Z",
+              "url": "https://arxiv.org/abs/2612.45937",
+              "pdf_url": "https://arxiv.org/pdf/2612.45937v1",
+              "comment": "48 pages, 8 figures and 20 supplementary tables. Supplementary Information starts on page 22",
+              "figure_url": "thumbs/2612.45937.jpg",
+              "figure_caption": "论文首页预览",
+              "figure_source": "pdf",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.24352",
               "title": "Modality-View Collaborative Expert Learning for Multi-Modal Aerial Person Re-Identification: A New Benchmark",
@@ -14283,6 +14426,43 @@
           "name": "Yuke Zhu",
           "papers": [
             {
+              "id": "2612.46308",
+              "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+              "authors": [
+                "Peiran Wu",
+                "Yunze Liu",
+                "Jing Wang",
+                "Haonan Ge",
+                "Yuchao Gu",
+                "Jin Cao",
+                "Yunong Liu",
+                "Zhuoyang Zhang",
+                "Wenkun He",
+                "Yecheng Wu",
+                "Dantong Niu",
+                "Zhen Dong",
+                "Yuke Zhu",
+                "Linxi Fan",
+                "Song Han",
+                "Han Cai"
+              ],
+              "abstract": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from the same VLM family start from the same state. The teacher holds a privilege, either higher reasoning effort or simulator ground truth, and influences the student only through rewards and advantages. Robota-PD-Fast shortens the reasoning of an existing agent: low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn. Robota-PD-Lite trains a new agent through an explicit perception harness. From RGB alone, it reaches 72.7% on LIBERO three-suite in 4k+ GPU-hours, compared with 73.6% in 13k+ for the RL-trained agent PEAR. On all four suites, it reaches 71.3% in 6k+, compared with 74.4% in 20k+. It also lowers PEAR's 3D localization error on real images from 3.30 to 2.85 cm and preserves the general capabilities of the base model.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-29T09:52:21Z",
+              "url": "https://arxiv.org/abs/2612.46308",
+              "pdf_url": "https://arxiv.org/pdf/2612.46308v1",
+              "comment": "19 pages. Project page: https://robota-ai.github.io/robota-pd/",
+              "figure_url": "https://arxiv.org/html/2612.46308v1/method_dual_branch_distillation.png",
+              "figure_caption": "Figure 2: Training with Robota-PD, shown for Robota-PD-Lite. (a) Stage 1 trains teacher and student separately. In Stage 2, the teacher is frozen, and both roll out from the same initial state. (b) The student rollouts are scored, with the teacher rollouts as reference for the Trajectory reward. (c)",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://robota-ai.github.io/robota-pd/"
+              }
+            },
+            {
               "id": "2612.36538",
               "title": "Designing Accessible Oversight of Household Robots with Blind and Low-Vision People",
               "authors": [
@@ -14645,7 +14825,7 @@
           ]
         }
       ],
-      "total": 57
+      "total": 59
     }
   ]
 }
