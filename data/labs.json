@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-30T14:41:40+00:00",
-  "day": "2026-12-30",
+  "updated": "2026-12-31T14:52:22+00:00",
+  "day": "2026-12-31",
   "days_back": 45,
-  "total": 332,
+  "total": 334,
   "labs": [
     {
       "name": "UC Berkeley",
@@ -1564,6 +1564,56 @@
         {
           "name": "Chelsea Finn",
           "papers": [
+            {
+              "id": "2612.49083",
+              "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+              "authors": [
+                "Anikait Singh",
+                "Chelsea Finn",
+                "Aviral Kumar",
+                "Rémi Munos"
+              ],
+              "abstract": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first infer what constitutes success. This raises a central question: can an agent construct or widen such a gap at deployment time from a small amount of environment interaction and use this gap to aid policy adaptation? We formulate this as a reward discovery setting and propose a framework, Meta-Rubrics, which infers a reward function, represented as a natural-language rubric, which can accurately assign credit to guide policy behavior at deployment time. In this framework, a rubric generator infers task-specific evaluation criteria, and an LLM judge applies these criteria to produce scalar scores and criterion-level feedback for candidate trajectories. The generator and judge are jointly optimized with RL over branched rollouts so that induced scores recover oracle reward orderings on held-out trajectories. At deployment time, this inferred reward can rank candidate responses or supply a signal for lightweight policy optimization with RL. We evaluate Meta-Rubrics on user simulation in Human-LM and curating data for a language model for an unseen task with a fixed fine-tuning budget. In both settings, Meta-Rubrics outperforms the highest non-oracle adaptation approaches such as in-context learning, evolutionary search, and rubric-based fine-tuning baselines.",
+              "categories": [
+                "cs.LG",
+                "cs.AI",
+                "cs.CL",
+                "cs.MA"
+              ],
+              "published": "2026-12-30T18:41:28Z",
+              "url": "https://arxiv.org/abs/2612.49083",
+              "pdf_url": "https://arxiv.org/pdf/2612.49083v1",
+              "comment": "Accepted to ICLR 2027",
+              "figure_url": "https://arxiv.org/html/2612.49083v1/fig1_cleaner.png",
+              "figure_caption": "Figure 1: Overview of Meta-Rubrics . Given a small support set of interaction data for a new task, a rubric generator produces task-specific evaluation criteria. An LLM judge applies the rubric to score candidate trajectories. During training, the rubric generator and judge are optimized so that the",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
+            {
+              "id": "2612.48606",
+              "title": "MEMI: Reverse-Engineering What Robots Should Remember",
+              "authors": [
+                "Sooyoung Ryu",
+                "Yinpei Dai",
+                "Yilun Du",
+                "Chelsea Finn",
+                "Yuejiang Liu"
+              ],
+              "abstract": "Long-horizon robotic tasks often require memory, yet identifying what information should be remembered remains a fundamental challenge. Existing approaches typically rely on human-written or model-generated annotations, such as textual summaries or visual keyframes. Unlike demonstrated actions, however, the memories underlying them are not directly observable, making such prescribed annotations potentially suboptimal as training targets. To address this, we introduce MEMI, a framework that casts robot memory modeling as an inverse problem: reasoning backward from demonstrated actions to infer the memories that support them. We constrain this underdetermined problem with three principles: (i) sufficiency, preserving the information needed to reproduce demonstrated actions; (ii) predictability, ensuring that memory can be reliably reconstructed from experience; and (iii) necessity, excluding information irrelevant to downstream actions. We instantiate MEMI using reasoning models in two complementary roles, each guided by its own prompt. An annotator model infers memory targets from complete demonstrations, and a policy model updates memory and predicts actions from its previous memory and current observation. By iteratively refining both prompts from the prediction errors, MEMI enables robot memory to self-improve beyond its initial supervision. Across 16 RoboMME, 5 MIKASA, and 2 real-world tasks, MEMI substantially boosts the performance of reasoning models on history-critical robotic manipulation. MEMI with GPT-6 Astra achieves 97.0% end-to-end success on RoboMME without a low-level controller and 99.4% when paired with one, nearly solving the benchmark for the first time.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-30T15:09:38Z",
+              "url": "https://arxiv.org/abs/2612.48606",
+              "pdf_url": "https://arxiv.org/pdf/2612.48606v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.48606v1/forward-inverse.png",
+              "figure_caption": "Figure 2: Forward policy learning and inverse memory modeling. (a) Given memory annotations m ~ \\tilde{m} , the policy π θ \\pi_{\\theta} updates memory and predicts actions one step at a time. (b) Given the observations and actions from a complete demonstration, the annotator α ϕ \\alpha_{\\phi} infers",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.31577",
               "title": "Scaling Embodiments for Robot Manipulation",
@@ -3175,7 +3225,7 @@
           ]
         }
       ],
-      "total": 44
+      "total": 46
     },
     {
       "name": "Carnegie Mellon University",
@@ -4174,32 +4224,11 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.20202",
-              "title": "DAPPT: Domain-Aware Policies from Procedural Trajectories for Sim-to-Real Dexterous Tool Use",
-              "authors": [
-                "Beining Han",
-                "Jia Deng"
-              ],
-              "abstract": "Sim-to-real RL has achieved impressive results in dexterous manipulation but remains limited to tasks with accurate rigid-body simulation. However, these methods cannot be applied to skills that involve deformable and particles, with which the simulation speed will become too slow for large-scale RL learning. We present DAPPT, a sim-to-real framework for end-to-end dexterous tool-use manipulation skills, e.g., sand scooping, play-dough rod-rolling, without simulating non-rigid materials. Our method learns a domain-aware RL policy by tracking procedural trajectories parameterized by domain parameters, and distills it into an end-to-end domain-aware sensorimotor policy. Furthermore, explicit domain represen-tation enables fast selection of domain parameters that can maximize downstream task performance. We evaluate DAPPT end-to-end on six dexterous manipulation tasks, including sand scooping, play-dough rod-rolling, sand scraping, mouse-wheel scrolling, dispenser pressing, and spray triggering. Our method achieves 1.5-3.8x in task metrics through the best domain parameter and transfers zero-shot to the real world.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-11-15T18:58:02Z",
-              "url": "https://arxiv.org/abs/2611.20202",
-              "pdf_url": "https://arxiv.org/pdf/2611.20202v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.20202v1/figures/all_tasks_best.png",
-              "figure_caption": "Fig. 1 : DAPPT learns dexterous skills on the 19-dof hand-arm system in rigid-body simulation and zero-shot transfer to the real-world. We evaluate on 6 dexterous manipulation tasks. The left 3 skills are scraping sand, rod-rolling play-dough, and scooping sand. The right 3 are manipulating articula",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         }
       ],
-      "total": 17
+      "total": 16
     },
     {
       "name": "University of Washington",
@@ -5767,28 +5796,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.20452",
-              "title": "XMimic and XSoma: Learning Humanoid Motion Tracking and Locomotion in Under a Minute",
-              "authors": [
-                "Nico Bohlinger",
-                "Jan Peters"
-              ],
-              "abstract": "We present XMimic and XSoma, which learn humanoid motion tracking and locomotion on rough terrain in under a minute of training. Both follow SuperMimic, which learns a world model of the robot and optimizes the policy with analytic gradients through short rollouts imagined in this model. Existing implementations of this method do not make use of larger GPUs, as every training iteration is a long chain of small GPU operations that run one after another. XMimic and XSoma therefore shorten this chain and run the steps of every iteration at the same time on up to four GPUs. We compile the complete training loop with JAX, including the MuJoCo Warp simulator. For locomotion, XSoma leaves only the dynamics of the robot to the world model and computes everything else exactly, including the terrain height under the feet. It learns with a horizon of one second and without a critic. On four H100 GPUs, XMimic learns to track all 40 LAFAN1 clips with the Unitree G1 in 0.86 minutes, 3.7 times faster than BlinkMimic on one GPU. XSoma reaches the tracking target that Holosoma's tests set for FastSAC in 0.77 minutes, 12.3 times faster than FastSAC on one GPU, while needing only an eighth of its environment steps.",
-              "categories": [
-                "cs.RO",
-                "cs.LG"
-              ],
-              "published": "2026-11-16T03:22:51Z",
-              "url": "https://arxiv.org/abs/2611.20452",
-              "pdf_url": "https://arxiv.org/pdf/2611.20452v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.20452v1/images/xmimic_teaser.png",
-              "figure_caption": "Fig. 1: XMimic and XSoma train policies for the Unitree G1 in under a minute of training on four H100 GPUs. Top, an XMimic policy after 54 seconds of training, shown at five frames of a LAFAN1 dance clip. Bottom, an XSoma policy after 46 seconds of training, walking over Holosoma’s rough terrain whi",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -5966,7 +5973,7 @@
           ]
         }
       ],
-      "total": 26
+      "total": 25
     },
     {
       "name": "清华 / 北大 / 上交",
@@ -6817,6 +6824,43 @@
         {
           "name": "He Wang",
           "papers": [
+            {
+              "id": "2612.49157",
+              "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+              "authors": [
+                "Xuchuan Chen",
+                "Zekun Qi",
+                "Yintianrun Zhang",
+                "Ruixi Yu",
+                "Dairu Liu",
+                "Luyang Niu",
+                "Yuxuan Wan",
+                "Weiheng Liu",
+                "Zekai Li",
+                "Chenghuai Lin",
+                "Yingsheng Zhang",
+                "Zhuo Cao",
+                "He Wang",
+                "Li Yi"
+              ],
+              "abstract": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Since a task constrains the body only through hand-object contact and foot placement, its high-level policy, System 1 (S1), predicts only the poses of the wrists and ankles and is pretrained on about 50,000 hours of egocentric human video. Its whole-body tracker, System 0 (S0), is trained once on over 4,000 hours of human motion and generates human-like motion for the rest of the body. Because a walking robot predicts each action chunk in a body frame that keeps moving while the chunk is executed and continued, anchored real-time chunking (A-RTC) executes each chunk in the frame in which it was predicted and transitions to the next without pausing. We show that this requires localization to be consistent between training and deployment, not accurate, so that leg odometry suffices. On a Unitree G1, AnthroVLA completes four loco-manipulation tasks, learned from 200 robot and 1,000 human demonstrations each, with a mean success rate of 82.5% and chains all four in one episode. Its motion is smoother than human teleoperation of the same robot, and A-RTC transitions between chunks as smoothly as within them, whereas common execution schemes jump about ten times more in simulation.",
+              "categories": [
+                "cs.RO",
+                "cs.AI",
+                "cs.CV"
+              ],
+              "published": "2026-12-30T18:59:49Z",
+              "url": "https://arxiv.org/abs/2612.49157",
+              "pdf_url": "https://arxiv.org/pdf/2612.49157v1",
+              "comment": "Project Page: https://galaxygeneralrobotics.github.io/anthrovla/",
+              "figure_url": "https://arxiv.org/html/2612.49157v1/fig_teaser.png",
+              "figure_caption": "Figure 1 : AnthroVLA produces human-like whole-body loco-manipulation by learning only where the body interacts with the world. The policy, pretrained on egocentric human video, predicts only wrist and ankle poses, while a tracker trained on human motion moves the whole body. A-RTC executes each chu",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://galaxygeneralrobotics.github.io/anthrovla/"
+              }
+            },
             {
               "id": "2612.45950",
               "title": "From In-Distribution to Out-of-Distribution: Rethinking Inference and RoPE in World-Action Models",
@@ -8629,7 +8673,7 @@
           ]
         }
       ],
-      "total": 83
+      "total": 84
     },
     {
       "name": "工业界研究团队",
@@ -11106,6 +11150,33 @@
           "name": "Chi Zhang",
           "papers": [
             {
+              "id": "2612.48144",
+              "title": "Unified video compression for human and machine vision",
+              "authors": [
+                "Ruoke Yan",
+                "Yixin Gao",
+                "Fangqiu Yi",
+                "Yuanrong Wang",
+                "Jin Shang",
+                "Jiawei Shao",
+                "Chi Zhang",
+                "Xuelong Li"
+              ],
+              "abstract": "The same video is often viewed by humans and analyzed by machines. However, existing systems typically reconstruct images from compressed video before extracting visual features for machine understanding, introducing additional computation and latency. Here we show that compressed representations learned for video reconstruction retain rich semantic information even at ultra-low bitrates. Building on this finding, we present a unified video compression framework in which video understanding and reconstruction share the same spatial anchors. An adapted vision-language model answers questions directly from the compressed features of these anchors without first reconstructing images. The video is reconstructed by a single-step diffusion model that combines the same anchors with a compact representation of the changes between them. Across four video question-answering benchmarks, our method achieved accuracy within one percentage point of that of the original model operating on uncompressed frames. Across three video reconstruction datasets, it reduced bitrate by 97.2-98.6% relative to High Efficiency Video Coding (HEVC) at matched perceptual quality as measured by LPIPS-Alex. A single encoding can thus support both accurate video understanding and high-quality reconstruction at low bitrates.",
+              "categories": [
+                "cs.CV"
+              ],
+              "published": "2026-12-30T10:04:56Z",
+              "url": "https://arxiv.org/abs/2612.48144",
+              "pdf_url": "https://arxiv.org/pdf/2612.48144v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.48144v1/vru_joint.png",
+              "figure_caption": "Figure 1 : Video question answering and reconstruction on VRU-Accident . Panel a shows mean accuracy across six question types against the total bitrate for both tasks. The dashed line marks the original model’s accuracy on source frames. Source frames and reconstructions show a snow-covered roadsid",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
+            {
               "id": "2612.46967",
               "title": "Mackey-SE(3)-RoPE: A Unitary Geometric Encoding for 3D Attention",
               "authors": [
@@ -12242,31 +12313,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.30204",
-              "title": "Counterfactual Velocity Steering for World Action Models",
-              "authors": [
-                "Xufeng Zhan",
-                "Yuanzhi Liang",
-                "Ye Lu",
-                "Haibin Huang",
-                "Chi Zhang",
-                "Xuelong Li"
-              ],
-              "abstract": "Flow-based robot policies generate actions by repeatedly evaluating a conditional velocity field, so test-time bias correction seems simple: query the action expert under a task-agnostic condition and subtract that velocity from the task-conditioned prediction. We show this is often wrong. On Fast-WAM across 50 RoboTwin 2.0 tasks, mean-instruction predictions align strongly with task-conditioned velocities (cosine approximately 0.94-0.95). Averaging eight completed-state references barely cancels this direction: their mean norm is 98.3% of the mean individual norm. References thus contain a large shared transport component, not only harmful bias, and aggressive subtraction damages generation. We propose a same-state diagnostic and shrinkage analysis showing that the optimal correction scale depends on reference signal-to-noise. This motivates geometry-calibrated action debiasing, which removes only the component orthogonal to the task velocity and predicts a small task-dependent scale from instruction geometry. In controlled RoboTwin experiments, corrupting instructions still permits 25.1% success (50 tasks, 20 episodes), whereas dynamic visual corruption nearly eliminates success. A fixed centered orthogonal correction reaches 92.7% versus a 92.1% baseline in one randomized 1000-trial sweep, but gains are non-monotonic and within run-to-run variation. An angular scale pilot has an offline oracle-gated bound of 94.5%; its best learned online realization reaches 92.5%. These results identify shared flow and train-serve mismatch as central obstacles and provide a reproducible foundation for conditional correction.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-11-23T07:42:15Z",
-              "url": "https://arxiv.org/abs/2611.30204",
-              "pdf_url": "https://arxiv.org/pdf/2611.30204v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.30204v1/figures/method_overview_v5.png",
-              "figure_caption": "Figure 1 : Correction-aware fine-tuning for Fast-WAM. (a) Task and mean instruction contexts query the same WAM with identical observation o o , proprioception p p , noisy action x t x_{t} , and flow time t t . The mean context averages 8,192 cached training contexts. The no-op inset repeats the cur",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -12346,6 +12392,7 @@
                 "Daizong Liu",
                 "Shanliang Yao",
                 "Xiaohui Zhu",
+                "Hongde Qin",
                 "Ryan Wen Liu",
                 "Liye Zhang",
                 "Chun Pong Lau",
@@ -12359,7 +12406,7 @@
               ],
               "published": "2026-12-28T10:54:33Z",
               "url": "https://arxiv.org/abs/2612.44639",
-              "pdf_url": "https://arxiv.org/pdf/2612.44639v1",
+              "pdf_url": "https://arxiv.org/pdf/2612.44639v2",
               "comment": "60 pages, 21 figures",
               "figure_url": "https://arxiv.org/html/2612.44639v1/fig_sys_overview.png",
               "figure_caption": "Figure 1: WaterCraft fluid-coupled autonomy framework and dual-domain maritime evaluation. A , Onboard-ready autonomy pipeline combining natural-language commands, RGB and gravity-leveled lidar perception and 1.6 s hull thrust-to-motion proprioception across a simulated 4.85 m vessel (25 sea-state s",
@@ -12793,10 +12840,43 @@
         },
         {
           "name": "Hongtao Wang",
-          "papers": []
+          "papers": [
+            {
+              "id": "2612.48039",
+              "title": "Vibe Trading: Natural-Language Strategy Generation with Deterministic Execution Guardrails",
+              "authors": [
+                "Dongnuan Tian",
+                "Hongtao Wang",
+                "Wenjun Tang",
+                "Yong Lei",
+                "Yangfan Liu",
+                "Zheng Liu",
+                "Liyuan Sun",
+                "Xiang Wang",
+                "Sicong Liu",
+                "Yangyang Zhang",
+                "Shuanghong Li"
+              ],
+              "abstract": "The emergence of large language models (LLMs) and AI agents has enabled investors to develop quantitative trading strategies through natural-language interaction, a practice referred to as Vibe Trading. An important challenge is that the uncertainties introduced by LLMs into strategy formulation, financial computation and execution give rise to risks distinct from those inherent in financial markets. In this paper we propose Vibe-Trading GAOS, a dual-engine architecture that separates probabilistic reasoning from deterministic financial computation and execution through explicit privilege boundaries. The probabilistic reasoning engine translates investment intentions into structured strategy specifications, subject to verification and investor confirmation. The deterministic computation engine conducts quantitative research through controlled interactions with the financial data and computational tools of the agent, linking research outputs to their computational provenance. The framework integrates factor refinement, modular strategy construction and persistent research memory with multidimensional strategy evaluation to examine financial viability under varying market conditions and investment scales. The architecture further incorporates investor review and shadow testing to assess the readiness of strategies for trading, with live execution subject to explicit investor authorisation and applicable risk limits. Experimental results show that all nine end-to-end trials produced research outputs, with seven meeting the scored criteria. Behavioural verification detected all eight financial-logic errors missed by static checks, while all 23 computational-boundary tests passed and deterministic replay reproduced the eight output families across the selected strategies. The source code is available at https://github.com/openGildata/Vibe-Trading-GAOS",
+              "categories": [
+                "cs.AI"
+              ],
+              "published": "2026-12-30T09:01:58Z",
+              "url": "https://arxiv.org/abs/2612.48039",
+              "pdf_url": "https://arxiv.org/pdf/2612.48039v1",
+              "comment": "36 pages, 4 figures",
+              "figure_url": "https://arxiv.org/html/2612.48039v1/Vibe_trading_GAOS.png",
+              "figure_caption": "Figure 2 : The dual-engine architecture of Vibe-Trading GAOS: (a) probabilistic reasoning for strategy formulation; (b) deterministic computation for quantitative research; and (c) strategy review and deployment.",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "code": "https://github.com/openGildata/Vibe-Trading-GAOS"
+              }
+            }
+          ]
         }
       ],
-      "total": 12
+      "total": 13
     },
     {
       "name": "SONIC 合作作者",
@@ -12917,7 +12997,7 @@
               ],
               "published": "2026-12-19T03:26:22Z",
               "url": "https://arxiv.org/abs/2612.31885",
-              "pdf_url": "https://arxiv.org/pdf/2612.31885v1",
+              "pdf_url": "https://arxiv.org/pdf/2612.31885v2",
               "comment": "Accepted at AAAI 2027",
               "figure_url": "https://arxiv.org/html/2612.31885v1/intro.png",
               "figure_caption": "Figure 1: Comparison of document evidence acquisition paradigms. DFAR progressively acquires page-level and local evidence to close the recall-to-answer gap.",
